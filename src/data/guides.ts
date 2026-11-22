@@ -467,7 +467,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "A running toilet is almost always one of three cheap parts. Here's the test that tells you which, in fifteen minutes.",
     readMinutes: 6,
-    updated: "2026-10-25",
+    updated: "2026-11-22",
     body: [],
     sections: [
       {
@@ -570,6 +570,21 @@ export const GUIDES: Guide[] = [
         question: "Can I just replace the whole tank mechanism?",
         answer:
           "Yes, and it is often the sensible move on an older toilet. All-in-one repair kits replace the flapper, fill valve and overflow together for not much more than the individual parts, and they save you diagnosing it twice if a second component is close to failing.",
+      },
+      {
+        question: "How much does it cost to fix a running toilet?",
+        answer:
+          "Usually very little if you do it yourself. HomeGuide puts a new flapper at about $12 to $30 and fill, shut-off and flush valve parts at $12 to $60. If you hire a plumber, HomeGuide lists about $130 to fit a new flapper and chain, $70 to $150 for a simple valve replacement, and around $300 to rebuild the whole tank, plus a minimum call-out charge of $50 to $200.",
+      },
+      {
+        question: "How long does a toilet flapper last?",
+        answer:
+          "HomeGuide says a flapper should last 4 to 5 years, but harsh in-tank chemical cleaners can wear one out in under a year. If your toilet has started running and the flapper is that old, or feels stiff or warped, replace it rather than cleaning it.",
+      },
+      {
+        question: "How do I know if it's the flapper or the fill valve?",
+        answer:
+          "Use the dye test. Put a few drops of food colouring in the tank and wait fifteen minutes without flushing. Colour in the bowl means water is leaking past the flapper. No colour, but the tank still hisses or refills, points to the fill valve. Water spilling into the overflow tube means the water level is set too high.",
       },
       {
         question: "Why does my toilet run for a few seconds every so often?",
