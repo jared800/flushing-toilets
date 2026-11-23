@@ -909,7 +909,7 @@ export const GUIDES: Guide[] = [
     answer:
       "A toilet tank that won't fill, or fills slowly, is usually a partly closed shut-off valve, a fill valve clogged with sediment, a float set too low, or a kinked supply line. Open the valve behind the toilet fully, flush the fill valve to clear debris, and replace the fill valve if it still won't refill.",
     readMinutes: 5,
-    updated: "2026-10-25",
+    updated: "2026-11-23",
     body: [],
     sections: [
       {
@@ -974,9 +974,24 @@ export const GUIDES: Guide[] = [
         answer:
           "Most toilets refill within about a minute. If yours takes several minutes, start by flushing debris out of the fill valve.",
       },
+      {
+        question: "How much does it cost to replace a toilet fill valve?",
+        answer:
+          "The part is cheap: HomeGuide lists fill, shut-off and flush valves at $12 to $60. If a plumber does it, HomeGuide puts a simple toilet valve replacement at $70 to $150, and most plumbers have a minimum call-out charge of $50 to $200. Fill valves are close to universal, so it is one of the easier toilet repairs to do yourself.",
+      },
+      {
+        question: "How do I adjust the water level in my toilet tank?",
+        answer:
+          "Turn the adjustment screw or slide the clip on the fill valve until the water stops about an inch below the top of the overflow tube. Too low and the tank won't fill enough to flush well; too high and water runs into the overflow and the toilet keeps running. Older toilets with a float ball on a rod adjust at the rod; HomeGuide puts replacing the float ball and rod at about $110 if you hire it out.",
+      },
+      {
+        question: "Can a bad shut-off valve stop a toilet tank from filling?",
+        answer:
+          "Yes. If the oval valve behind the toilet is only partly open, or old and seized inside, the tank fills slowly or not at all. Turn it counter-clockwise until it stops. If it won't move, don't force it: old valves can snap or leak at the stem, which is a job for a plumber.",
+      },
     ],
     sources: [
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Toilet repair cost (re-checked 2026-11-23)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "HomeGuide: Toilet installation and repair costs", url: "https://homeguide.com/costs/toilet-installation-cost" },
     ],
   },
