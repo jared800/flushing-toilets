@@ -1005,7 +1005,7 @@ export const GUIDES: Guide[] = [
     answer:
       "A toilet that runs on its own for a few seconds every so often, called a phantom flush, is leaking water from the tank into the bowl. The usual cause is a worn flapper or a dirty flapper seat. Confirm it with a dye test, clean the seat, and replace the flapper if colour still reaches the bowl.",
     readMinutes: 4,
-    updated: "2026-10-25",
+    updated: "2026-11-24",
     body: [],
     sections: [
       {
@@ -1051,10 +1051,25 @@ export const GUIDES: Guide[] = [
         answer:
           "The seat the flapper sits on may be scratched or scaled, the new flapper may be the wrong size, or the refill tube may be siphoning water. Check those three. If the flush valve seat is damaged, the flush valve or the whole tank kit needs replacing.",
       },
+      {
+        question: "How much does it cost to fix a toilet that runs by itself?",
+        answer:
+          "Usually very little. A new flapper costs $12 to $30 if you fit it yourself, according to HomeGuide. If you hire a plumber, HomeGuide lists installing a new flapper and chain, adjusting the linkage and checking it at about $130, and most plumbers have a minimum call-out charge of $50 to $200.",
+      },
+      {
+        question: "How often should a toilet flapper be replaced?",
+        answer:
+          "EPA WaterSense says the rubber wears out, so the flapper should be checked from time to time and replaced at least every five years to keep a good seal. Replace it sooner if it feels stiff, warped or slimy, or if the dye test shows a leak.",
+      },
+      {
+        question: "How can I tell if my toilet is leaking silently?",
+        answer:
+          "Use EPA's dye test: put a few drops of food colouring in the tank and don't flush. If any colour shows up in the bowl after 10 minutes, the toilet is leaking. Flush right after the test so the dye doesn't stain the tank. EPA also suggests checking your water meter before and after a two-hour period when no water is being used; if it moves, there is a leak somewhere in the house.",
+      },
     ],
     sources: [
-      { label: "US EPA WaterSense: Fix a Leak Week (checking for leaks)", url: "https://www.epa.gov/watersense/fix-leak-week" },
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "US EPA WaterSense: Fix a Leak Week (dye test, meter test, replace flappers at least every five years; checked 2026-11-24)", url: "https://www.epa.gov/watersense/fix-leak-week" },
+      { label: "HomeGuide: Toilet repair cost (flapper $12-$30, flapper and chain installed about $130, $50-$200 minimum call-out; checked 2026-11-24)", url: "https://homeguide.com/costs/toilet-repair-cost" },
     ],
   },
   {
