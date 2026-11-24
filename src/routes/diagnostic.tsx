@@ -20,7 +20,7 @@ import {
 
 const TITLE = "Toilet problem diagnostic in 30 seconds";
 const DESCRIPTION =
-  "Answer two or three questions about what your toilet is doing and get a straight answer: what's causing it, whether you can fix it yourself, and when you actually need a plumber.";
+  "Answer two or three questions about your toilet and get a straight answer: what's causing it, whether you can fix it yourself, or if you need a plumber.";
 
 export const Route = createFileRoute("/diagnostic")({
   component: DiagnosticPage,
