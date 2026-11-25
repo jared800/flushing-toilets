@@ -4,7 +4,16 @@ import { PageHero } from "@/components/shared/page-hero";
 
 export const Route = createFileRoute("/terms")({
   component: TermsPage,
-  head: () => ({ meta: [{ title: "Terms — Flushing Toilets" }] }),
+  head: () => ({
+    meta: [
+      { title: "Terms — Flushing Toilets" },
+      {
+        name: "description",
+        content:
+          "Terms of use for Flushing Toilets, a free referral service that connects homeowners with independent plumbers. We do not perform plumbing work.",
+      },
+    ],
+  }),
 });
 
 function TermsPage() {

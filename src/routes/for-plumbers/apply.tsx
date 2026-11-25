@@ -13,7 +13,14 @@ import { submitApplicationFn } from "@/lib/marketplace.functions";
 export const Route = createFileRoute("/for-plumbers/apply")({
   component: ApplyPage,
   head: () => ({
-    meta: [{ title: "Plumber application — Flushing Toilets" }],
+    meta: [
+      { title: "Plumber application — Flushing Toilets" },
+      {
+        name: "description",
+        content:
+          "Plumbers: apply to get homeowner toilet and drain requests in your area. Free while we prove the leads are real. License and insurance required.",
+      },
+    ],
   }),
 });
 

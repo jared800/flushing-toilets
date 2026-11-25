@@ -8,7 +8,14 @@ import { getService } from "@/data/services";
 export const Route = createFileRoute("/search")({
   component: SearchPage,
   head: () => ({
-    meta: [{ title: "Search — Flushing Toilets" }],
+    meta: [
+      { title: "Search — Flushing Toilets" },
+      {
+        name: "description",
+        content:
+          "Find Flushing Toilets plumber referral coverage by city or ZIP code, then request a free referral for a clogged, running, or leaking toilet.",
+      },
+    ],
   }),
 });
 

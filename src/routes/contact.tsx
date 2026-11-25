@@ -6,7 +6,14 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/contact")({
   component: ContactPage,
   head: () => ({
-    meta: [{ title: "Contact — Flushing Toilets" }],
+    meta: [
+      { title: "Contact — Flushing Toilets" },
+      {
+        name: "description",
+        content:
+          "Contact Flushing Toilets: homeowners can request a free plumber referral or diagnose a toilet problem, and plumbers can apply for requests in their area.",
+      },
+    ],
   }),
 });
 

@@ -4,7 +4,16 @@ import { PageHero } from "@/components/shared/page-hero";
 
 export const Route = createFileRoute("/privacy")({
   component: PrivacyPage,
-  head: () => ({ meta: [{ title: "Privacy — Flushing Toilets" }] }),
+  head: () => ({
+    meta: [
+      { title: "Privacy — Flushing Toilets" },
+      {
+        name: "description",
+        content:
+          "How Flushing Toilets collects, uses, and deletes the details you send with a plumber referral request. Your information is never sold.",
+      },
+    ],
+  }),
 });
 
 function PrivacyPage() {
