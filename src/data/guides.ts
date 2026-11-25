@@ -607,7 +607,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "When nothing is blocked but the flush is weak, the cause is usually in the tank or under the rim — and both are things you can check yourself.",
     readMinutes: 6,
-    updated: "2026-11-12",
+    updated: "2026-11-25",
     body: [],
     sections: [
       {
@@ -699,10 +699,25 @@ export const GUIDES: Guide[] = [
         answer:
           "Usually not on its own — a weak flush with everything else in the house draining normally points at the toilet. But if the bowl also drains slowly, or a nearby tub or sink gurgles when you flush, that combination suggests a partial blockage or venting problem further down the line and is worth having looked at.",
       },
+      {
+        question: "How much does it cost to fix a toilet that won't flush?",
+        answer:
+          "Often nothing: adjusting the chain, the tank water level or the flapper, and clearing scale from the rim holes, are free fixes you can do yourself. If you call a plumber, HomeGuide puts toilet repair at $130 to $300 on average for parts and labor. If the same toilet needs repairs again and again, HomeGuide says replacing it may be more cost-effective; a new toilet installed runs about $350 to $800.",
+      },
+      {
+        question: "Should I replace an old toilet that flushes weakly?",
+        answer:
+          "Often, if it is a 1990s low-flow model that has always flushed badly. EPA says those early low-flow toilets were sometimes linked to problems like needing a double flush. WaterSense labeled toilets use 1.28 gallons per flush or less, 20 percent less than the federal standard of 1.6, and are independently certified for flush performance. HomeGuide says most toilets last 10 to 20 years.",
+      },
+      {
+        question: "Will a pressure-assisted toilet flush stronger?",
+        answer:
+          "Yes. HomeGuide says a pressure-assisted (power flush) toilet uses a pump concealed in the tank to create a more powerful flush, which helps prevent clogs and keeps the bowl cleaner. HomeGuide puts one at $350 to $1,500 before labor, or about $500 to $2,000 installed. The tradeoff: they are louder than standard toilets and can cost more to repair.",
+      },
     ],
     sources: [
-      { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
-      { label: "HomeGuide: Toilet installation and repair costs", url: "https://homeguide.com/costs/toilet-installation-cost" },
+      { label: "US EPA WaterSense: Residential toilets (1.28 gpf or less, 20% below the 1.6 gpf standard, 1990s low-flow double-flush issues; page last updated May 29, 2026, checked 2026-11-25)", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "HomeGuide: Toilet installation and repair costs (repair $130-$300, installed $350-$800, pressure-assisted $350-$1,500 before labor, toilets last 10-20 years; checked 2026-11-25)", url: "https://homeguide.com/costs/toilet-installation-cost" },
     ],
   },
   {
