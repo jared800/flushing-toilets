@@ -1097,7 +1097,7 @@ export const GUIDES: Guide[] = [
     answer:
       "If a toilet is overflowing, lift the tank lid and push the flapper down to stop water entering the bowl, then turn the shut-off valve behind the toilet clockwise. Don't flush again. Once the water stops, clear the clog with a flange plunger. If other drains are backing up too, call a plumber.",
     readMinutes: 4,
-    updated: "2026-11-13",
+    updated: "2026-11-26",
     body: [],
     sections: [
       {
@@ -1152,9 +1152,24 @@ export const GUIDES: Guide[] = [
         answer:
           "Yes. Turn the shut-off valve behind the toilet clockwise until it stops, and push the flapper closed in the tank to stop water entering the bowl right away. If the valve is stuck or there's no valve, shut off the main water valve to the house.",
       },
+      {
+        question: "How much does a plumber charge to fix an overflowing toilet?",
+        answer:
+          "Usually $100 to $275 to clear the clog, according to HomeGuide, and more if the blockage is farther down the sewer line and needs special equipment. Most plumbers also have a minimum call-out charge of $50 to $200. Stop the water first and try a flange plunger; if other drains are backing up too, it's likely a main-line problem and worth the call.",
+      },
+      {
+        question: "What if the shut-off valve behind the toilet won't turn?",
+        answer:
+          "Don't force it, because an old valve can snap or start leaking. Keep the flapper pushed closed, then shut off the main water valve to the house. Once the emergency is over, have the valve replaced: HomeGuide puts a simple toilet valve replacement at $70 to $150, and the valve part itself at $12 to $60.",
+      },
+      {
+        question: "Why does my toilet tank keep running and overflow into the bowl?",
+        answer:
+          "If the bowl isn't clogged but water keeps coming, the float or fill valve is usually set too high or stuck. Lift the float to stop the flow, then adjust or replace it. HomeGuide lists replacing a tank float ball and rod at about $110 with a plumber, and a fill valve replacement at $70 to $150.",
+      },
     ],
     sources: [
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Toilet repair cost (June 26, 2024; unclog $100-$275, $50-$200 minimum call-out, valve replacement $70-$150, valve part $12-$60, float ball and rod about $110; checked 2026-11-26)", url: "https://homeguide.com/costs/toilet-repair-cost" },
     ],
   },
   {
