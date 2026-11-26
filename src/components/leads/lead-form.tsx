@@ -149,6 +149,16 @@ export function LeadForm({
         },
       });
       setSubmittedId(lead.id);
+      // GA4 Key Event for a finished referral request (Tier 0 conversion).
+      if (typeof window !== "undefined") {
+        (
+          window as unknown as { gtag?: (...args: unknown[]) => void }
+        ).gtag?.("event", "generate_lead", {
+          service: service.slug,
+          urgency,
+          page: window.location.pathname,
+        });
+      }
     } catch (e) {
       setError(
         e instanceof Error ? e.message : "Could not save lead. Try again.",

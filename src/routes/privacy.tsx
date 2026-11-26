@@ -47,6 +47,14 @@ function PrivacyPage() {
           acted on are deleted after 12 months.
         </p>
         <p>
+          To see which pages help people and where they get stuck, this site
+          uses Google Analytics and Microsoft Clarity. They record pages
+          visited, clicks, scrolling, and general device and location
+          information, using cookies. They do not receive the details you type
+          into the request form. You can block them with your browser&apos;s
+          privacy settings or an ad blocker, and the site still works.
+        </p>
+        <p>
           If you are a resident of California, Colorado, Connecticut, Utah, or
           Virginia, you have the right to know what personal information we
           hold about you, to request its deletion, and to opt out of its sale —

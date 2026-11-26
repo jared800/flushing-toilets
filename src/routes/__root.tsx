@@ -108,6 +108,29 @@ function ClarityScript() {
   );
 }
 
+/**
+ * Google Analytics 4 (property 551928256, stream G-KVQGSWP065). Tier 0,
+ * Jared's standing instruction 2026-10-14. Enhanced measurement counts
+ * client-side route changes as page views. The lead form sends generate_lead.
+ */
+const GA4_ID = "G-KVQGSWP065";
+function GA4Script() {
+  return (
+    <>
+      <script
+        async
+        src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`}
+      />
+      <script
+        type="text/javascript"
+        dangerouslySetInnerHTML={{
+          __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA4_ID}');`,
+        }}
+      />
+    </>
+  );
+}
+
 function RootComponent() {
   return (
     <RootDocument>
@@ -123,6 +146,7 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
         <HeadContent />
         <CanonicalLink />
         <OrgJsonLd />
+        <GA4Script />
         <ClarityScript />
       </head>
       <body className="min-h-screen bg-bg text-fg antialiased">
