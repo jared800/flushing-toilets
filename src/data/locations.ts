@@ -366,3 +366,27 @@ export function cityServicePath(
 ) {
   return `/locations/${stateSlug}/${citySlug}/${serviceSlug}`;
 }
+
+// Nearest Utah cities for the "Nearby cities" links on city pages
+// (added 2026-11-27: six of these pages had only 2 internal links each).
+const NEARBY_CITY_SLUGS: Record<string, Record<string, string[]>> = {
+  utah: {
+    "salt-lake-city": ["west-jordan", "sandy", "ogden"],
+    provo: ["orem", "american-fork", "lehi"],
+    orem: ["provo", "american-fork", "lehi"],
+    lehi: ["american-fork", "orem", "sandy"],
+    "american-fork": ["lehi", "orem", "provo"],
+    sandy: ["west-jordan", "salt-lake-city", "lehi"],
+    "west-jordan": ["sandy", "salt-lake-city", "lehi"],
+    ogden: ["salt-lake-city", "west-jordan", "sandy"],
+  },
+};
+
+export function nearbyCities(stateSlug: string, citySlug: string): City[] {
+  const state = STATES.find((s) => s.slug === stateSlug);
+  const slugs = NEARBY_CITY_SLUGS[stateSlug]?.[citySlug] ?? [];
+  if (!state) return [];
+  return slugs
+    .map((slug) => state.cities.find((c) => c.slug === slug))
+    .filter((c): c is City => Boolean(c));
+}

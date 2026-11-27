@@ -7,7 +7,7 @@ import { PartnerCard } from "@/components/partners/partner-card";
 import { StickyMobileCta } from "@/components/shared/sticky-mobile-cta";
 import { CityTrustBlock } from "@/components/shared/city-trust";
 import { FaqSection } from "@/components/shared/faq-section";
-import { getCity } from "@/data/locations";
+import { getCity, nearbyCities } from "@/data/locations";
 import { partnersForCity } from "@/data/partners";
 import { SERVICES } from "@/data/services";
 import { cityFaqs } from "@/data/faqs";
@@ -66,6 +66,10 @@ function CityPage() {
     ? `${city.blurb} ${metro.heroExtra}`
     : city.blurb;
   const faqs = cityFaqs(city.name, state.abbr);
+  // Only link to cities whose pages are indexable (have unique local copy).
+  const nearby = nearbyCities(state.slug, city.slug).filter((c) =>
+    hasUniqueLocalContent(state.slug, c.slug),
+  );
 
   return (
     <SiteShell>
@@ -242,6 +246,29 @@ function CityPage() {
           <WhoRunsThis
             updated={pageUpdated(`/locations/${state.slug}/${city.slug}`)}
           />
+
+          {nearby.length > 0 && (
+            <section className="rounded-xl border border-border bg-bg-elevated p-5">
+              <h2 className="font-display text-lg font-semibold text-harbor">
+                Nearby cities
+              </h2>
+              <p className="mt-1 text-sm text-fg-muted">
+                Toilet plumber requests near {city.name}:
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {nearby.map((c) => (
+                  <Link
+                    key={c.slug}
+                    to="/locations/$state/$city"
+                    params={{ state: state.slug, city: c.slug }}
+                    className="rounded-md border border-border bg-surface px-2.5 py-1 text-sm font-semibold text-stream hover:underline"
+                  >
+                    Toilet plumbers in {c.name}
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           <section className="rounded-xl border border-border bg-bg-elevated p-5">
             <h2 className="font-display text-lg font-semibold text-harbor">
