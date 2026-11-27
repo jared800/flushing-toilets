@@ -1182,7 +1182,7 @@ export const GUIDES: Guide[] = [
     answer:
       "A toilet leaking from the tank is usually leaking at the tank bolts, the rubber tank-to-bowl gasket, or the supply line connection, and sometimes through a hairline crack. Dry the tank, run your hand under each bolt and the fill-valve nut, and look for the first drip. Worn bolts and gaskets come as an inexpensive kit.",
     readMinutes: 5,
-    updated: "2026-11-14",
+    updated: "2026-11-27",
     body: [],
     sections: [
       {
@@ -1234,11 +1234,26 @@ export const GUIDES: Guide[] = [
         answer:
           "Put a few drops of food colouring in the tank and don't flush. If colour shows up in the bowl, water is leaking past the flapper. EPA says worn flappers cause most toilet leaks, and HomeGuide puts a DIY flapper fix at about $12 to $30.",
       },
+      {
+        question: "How much does a plumber charge to fix a toilet leaking from the tank?",
+        answer:
+          "Usually a few hundred dollars at most. HomeGuide says most plumbers have a minimum call-out charge of $50 to $200, a simple toilet valve replacement costs $70 to $150, and a complete tank rebuild (flush handle, flush valve, flapper, fill valve and tank bolts) costs around $300. A new bolt-and-gasket kit is cheap if you do it yourself.",
+      },
+      {
+        question: "Can you replace just the tank on a toilet?",
+        answer:
+          "Often, yes. HomeGuide says a leaking tank can be replaced or repaired without buying a whole new toilet, for up to about $300, and that a replacement tank alone runs about $30 to $260 depending on the brand and style. The new tank has to match your bowl's make and model, so check the model number inside the tank first.",
+      },
+      {
+        question: "How do I check for a hidden toilet leak with my water meter?",
+        answer:
+          "EPA suggests reading your water meter before and after a two-hour period when no water is being used. If the reading changes at all, you probably have a leak. For the toilet itself, add a few drops of food colouring to the tank and check the bowl after 10 minutes, then flush so the dye doesn't stain.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
-      { label: "US EPA WaterSense: Fix a Leak Week (checking for leaks)", url: "https://www.epa.gov/watersense/fix-leak-week" },
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "US EPA WaterSense: Fix a Leak Week (meter and food colouring leak checks; checked 2026-11-27)", url: "https://www.epa.gov/watersense/fix-leak-week" },
+      { label: "HomeGuide: Toilet repair cost (2024; call-out $50-$200, valve $70-$150, tank rebuild about $300, tank $30-$260; checked 2026-11-27)", url: "https://homeguide.com/costs/toilet-repair-cost" },
     ],
   },
   {
