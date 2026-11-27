@@ -1,10 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { formatDate } from "@/data/page-dates";
+import { ChecklistSignup } from "@/components/shared/checklist-signup";
 
 /**
  * Plain statement of who publishes the site and what happens to a request.
  * Shown on the pages we most want people (and search engines) to trust.
  * Keep it factual: no invented names, credentials, phone numbers or partners.
+ * The checklist email signup sits just above it on every page that shows it (2026-11-27).
  */
 export function WhoRunsThis({
   updated,
@@ -14,6 +16,8 @@ export function WhoRunsThis({
   className?: string;
 }) {
   return (
+    <>
+    <ChecklistSignup className="mb-4" />
     <aside
       aria-label="Who runs this site"
       className={`rounded-xl border border-border bg-bg-elevated p-4 text-sm leading-relaxed text-fg-muted ${className}`}
@@ -38,5 +42,6 @@ export function WhoRunsThis({
         </p>
       )}
     </aside>
+    </>
   );
 }

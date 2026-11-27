@@ -55,6 +55,12 @@ function PrivacyPage() {
           privacy settings or an ad blocker, and the site still works.
         </p>
         <p>
+          If you ask for our free toilet fix checklist, we keep your email
+          address in Brevo, our email service, and send you the checklist, two
+          follow-up emails and occasional updates. Every email has a one-click
+          unsubscribe link. We do not sell or share your address.
+        </p>
+        <p>
           If you are a resident of California, Colorado, Connecticut, Utah, or
           Virginia, you have the right to know what personal information we
           hold about you, to request its deletion, and to opt out of its sale —
