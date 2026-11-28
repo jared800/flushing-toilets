@@ -211,6 +211,15 @@ const titleOf = (src, slug) => {
   return m ? m[1] : slug;
 };
 const guidesSrc = read("src/data/guides.ts");
+const servicesSrc = read("src/data/services.ts");
+const nameOf = (src, slug) => {
+  const m = src.match(new RegExp(`slug:\\s*"${slug}",\\s*\\n\\s*name:\\s*"([^"]+)"`));
+  return m ? m[1] : slug;
+};
+// Utah city pages with hand-written local copy (the indexable ones), added 2026-11-28.
+const utahCities = [...deepMetros]
+  .filter((k) => k.startsWith("utah/"))
+  .map((k) => k.split("/")[1]);
 const llms = [
   "# Flushing Toilets",
   "",
@@ -220,6 +229,13 @@ const llms = [
   "",
   "## Repair guides",
   ...guides.map((g) => `- [${titleOf(guidesSrc, g)}](${SITE}/guides/${g})`),
+  "",
+  "## Services",
+  ...services.map((s) => `- [${nameOf(servicesSrc, s)}](${SITE}/services/${s})`),
+  "",
+  "## Utah locations",
+  `- [Utah](${SITE}/locations/utah)`,
+  ...utahCities.map((c) => `- [Toilet plumbers in ${nameOf(locationsSrc, c)}, UT](${SITE}/locations/utah/${c})`),
   "",
   "## Tools",
   `- [Toilet diagnostic](${SITE}/diagnostic): answer a few questions to find the likely cause`,
