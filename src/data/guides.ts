@@ -43,7 +43,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Recurring clogs usually mean something specific is wrong, not just too much paper. Here's how to work out which, in order of likelihood.",
     readMinutes: 7,
-    updated: "2026-11-16",
+    updated: "2026-11-29",
     body: [],
     sections: [
       {
@@ -122,9 +122,31 @@ export const GUIDES: Guide[] = [
         answer:
           "If you've ruled out objects in the trap, the tank fill, the rim jets and the main line, and the toilet is an older weak-flushing model, replacement usually makes sense. A modern WaterSense toilet uses less water per flush and is performance-tested to clear the bowl.",
       },
+      {
+        question: "How much does it cost to fix a toilet that keeps clogging?",
+        answer:
+          "HomeGuide puts a plumber's cost to unclog a toilet at $100 to $275. The price climbs when the clog is farther down the line: HomeGuide says pulling the toilet to reach a blockage adds labor and materials, snaking a main line or a blockage across several fixtures runs $175 to $600, and severe main line clogs that need hydro jetting run $600 to $1,400.",
+      },
+      {
+        question: "Is a toilet auger worth buying if my toilet keeps clogging?",
+        answer:
+          "Usually, yes. HomeGuide lists a toilet auger at $10 to $50: a hand crank pushes a spring wire through the toilet to break up or hook the clog. A plunger ($4 to $20) only works on clogs close to the drain opening, so an auger is the better tool for an object stuck in the trap, and it costs less than one service call.",
+      },
+      {
+        question: "Can chemical drain cleaner stop a toilet from clogging?",
+        answer:
+          "It's the wrong tool for a toilet. HomeGuide notes that some older or damaged pipes can't handle harsh chemical drain cleaners, and that enzyme cleaners work slowly on paper and waste without harming the pipe. Neither will remove a toy or a wad of wipes caught in the trap, which is the usual cause of repeat clogs. Use a closet auger instead.",
+      },
+      {
+        question: "When does a recurring toilet clog need hydro jetting?",
+        answer:
+          "When the problem is in the main line, not the toilet. HomeGuide says snakes and power augers handle clogs from toilet paper, hygiene products and small roots, while hydro jetting costs more but is often needed for large tree roots, compacted sewer sludge, grease and oil. A plumber can run a camera first to see which one you have.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "HomeGuide: Toilet repair cost (plumber cost to unclog a toilet $100-$275; costs rise when the clog is farther down the sewer line; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Drain cleaning cost (toilet auger $10-$50, plunger $4-$20 for clogs near the inlet; main line or multiple fixtures $175-$600; hydro jetting $600-$1,400; harsh chemical cleaners vs enzyme cleaners; snakes vs hydro jetting by clog type; checked 2026-11-29)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
     ],
   },
   {
