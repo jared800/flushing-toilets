@@ -767,7 +767,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Four different faults look identical on the floor. Ten minutes with paper towel tells you which one you have.",
     readMinutes: 6,
-    updated: "2026-11-17",
+    updated: "2026-11-30",
     body: [],
     sections: [
       {
@@ -847,9 +847,24 @@ export const GUIDES: Guide[] = [
         answer:
           "Typically decades if the toilet is stable and never moves. They fail early when a toilet rocks, when it has been reset without replacing the ring, or when the flange sits too low relative to a floor that has had tile added on top of it.",
       },
+      {
+        question: "How much does it cost to replace a toilet flange?",
+        answer:
+          "HomeGuide puts a toilet flange replacement at $85 to $350 on average with a plumber. Doing it yourself, a flange kit, wax ring and spacers run about $10 to $50. The flange is the pipe fitting that bolts the toilet to the floor and connects it to the drain, so a toilet that rocks or leaks again after a new wax ring is the usual reason to check it.",
+      },
+      {
+        question: "How much does a plumber charge to reseat a toilet?",
+        answer:
+          "HomeGuide says a plumber charges about $200 to reseat a toilet, and that price includes a new wax ring, bolts and a supply line. A plain wax ring replacement, which means pulling the toilet, replacing the ring and setting it back down, is around $230 in the same guide. If a plumber also finds a damaged flange, that is a separate $85 to $350.",
+      },
+      {
+        question: "What does it cost to fix a leaking toilet tank?",
+        answer:
+          "HomeGuide says a leaking tank can often be repaired or replaced without buying a new toilet, for up to about $300, and that a complete rebuild of the tank parts (handle, flush valve, flapper, ballcock (fill valve) and tank bolts) is around $300. The simplest fix, a new flapper, is about $12 to $30, and a plumber service call is $50 to $200 plus parts. If the water is coming from between the tank and bowl, see the tank bolt and gasket section above.",
+      },
     ],
     sources: [
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Toilet repair cost (2024; wax ring, flange, reseat, tank and flapper prices; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
     ],
   },
   {
@@ -1252,7 +1267,7 @@ export const GUIDES: Guide[] = [
         heading: "What the fix usually costs",
         paragraphs: [
           "EPA says most toilet leaks come from old or worn-out flappers, and that a few drops of food colouring in the tank will show a leak into the bowl. HomeGuide puts a flapper fix at about $12 to $30 if you do it yourself.",
-          "If the leak is from the tank bolts or the tank-to-bowl gasket instead, HomeGuide says a full tank rebuild (handle, flush valve, flapper, fill valve and tank bolts) by a plumber costs around $300. A cracked tank can't be reliably repaired and should be replaced.",
+          "If the leak is from the tank bolts or the tank-to-bowl gasket instead, HomeGuide says a full tank rebuild (handle, flush valve, flapper, ballcock (fill valve) and tank bolts) by a plumber costs around $300. A cracked tank can't be reliably repaired and should be replaced.",
         ],
       },
     ],
@@ -1275,7 +1290,7 @@ export const GUIDES: Guide[] = [
       {
         question: "How much does a plumber charge to fix a toilet leaking from the tank?",
         answer:
-          "Usually a few hundred dollars at most. HomeGuide says most plumbers have a minimum call-out charge of $50 to $200, a simple toilet valve replacement costs $70 to $150, and a complete tank rebuild (flush handle, flush valve, flapper, fill valve and tank bolts) costs around $300. A new bolt-and-gasket kit is cheap if you do it yourself.",
+          "Usually a few hundred dollars at most. HomeGuide says most plumbers have a minimum call-out charge of $50 to $200, a simple toilet valve replacement costs $70 to $150, and a complete tank rebuild (flush handle, flush valve, flapper, ballcock (fill valve) and tank bolts) costs around $300. A new bolt-and-gasket kit is cheap if you do it yourself.",
       },
       {
         question: "Can you replace just the tank on a toilet?",
