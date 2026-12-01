@@ -1320,7 +1320,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Sourced national price ranges for installing or replacing a toilet, what's included, the extras that change a quote, and how to get an accurate price.",
     readMinutes: 8,
-    updated: "2026-11-18",
+    updated: "2026-12-01",
     body: [],
     sections: [
       {
@@ -1348,6 +1348,17 @@ export const GUIDES: Guide[] = [
           "Damaged flooring under the old toilet, usually from a slow leak: $8-$24 per square foot for bathroom flooring (Angi). HomeGuide puts tile and grout repair at $10-$50 per square foot.",
           "Moving the toilet to a new spot: about $3,000 on average, because the drain and vent have to move too (Angi).",
           "After-hours or emergency service: HomeGuide says this sometimes doubles or triples the cost. If your only toilet is broken, a same-day weekday appointment is much cheaper than a Sunday night.",
+        ],
+      },
+      {
+        heading: "Installed cost by toilet type",
+        paragraphs: [
+          "HomeGuide's 2026 cost guide (checked 2026-12-01) gives these average installed prices, toilet plus labor, by type. Use them to sanity-check a quote once you know which toilet you want.",
+          "Two-piece toilet, the most common type: $250-$950 installed ($100-$500 for the toilet alone). One-piece toilet: $350-$1,400 installed ($200-$900 for the toilet).",
+          "Dual-flush toilet: $250-$1,500 installed. Pressure-assisted (power flush) toilet: $500-$2,000 installed.",
+          "Upflush (macerating) toilet for a basement without a floor drain: $1,000-$2,000 installed. Wall-mounted toilet: $600-$2,400 installed, because of the extra work inside the wall.",
+          "Smart toilet: $750-$2,500 installed, and HomeGuide says some cost more to install because they need electrical work. Bidet toilet: $650-$2,100 installed.",
+          "HomeGuide notes that installing a toilet upstairs or in a tight spot costs more than an easy first-floor swap, and that plumbers charge about $75-$150 an hour to relocate a toilet or install one where there wasn't one before.",
         ],
       },
       {
@@ -1404,6 +1415,21 @@ export const GUIDES: Guide[] = [
           "Not always. Removing and disposing of the old toilet adds $50-$200 according to both Angi and HomeGuide, while Angi's full replacement figure of about $275-$480 already includes removal. Ask whether removal, a new wax ring, closet bolts and a supply line are included before you compare quotes.",
       },
       {
+        question: "How long after installing a toilet can you use it?",
+        answer:
+          "Technically right away, but HomeGuide says professionals recommend waiting 48 to 72 hours for sealants to dry completely. Some caulk dries in a few hours and some takes 24 hours or more, so ask your installer which they used.",
+      },
+      {
+        question: "How long do toilets last?",
+        answer:
+          "HomeGuide says most toilets last 10 to 20 years, and some last 50 or more. Parts such as the flapper, chain and wax seal can need replacing sooner. Signs it may be time for a new toilet include frequent clogs or leaks, a wobbling tank, cracks in the bowl or tank, and a toilet that keeps running even after a new flapper.",
+      },
+      {
+        question: "How much does it cost to install a smart toilet or bidet toilet?",
+        answer:
+          "HomeGuide puts a smart toilet at $750-$2,500 installed ($600-$2,000 for the toilet alone) and a bidet toilet at $650-$2,100 installed. HomeGuide notes that some smart toilets cost more to install because of added electrical requirements, so ask whether you need a new outlet near the toilet.",
+      },
+      {
         question: "Can I install a toilet myself?",
         answer:
           "Many homeowners do. It's mostly lifting, leveling and making a good seal. The risks are a cracked bowl from overtightened bolts, a wax ring that doesn't seal, and a seized shut-off valve that breaks. If the flange is damaged or the floor is soft, call a plumber.",
@@ -1411,7 +1437,7 @@ export const GUIDES: Guide[] = [
     ],
     sources: [
       { label: "Angi: How much does toilet installation cost? (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
-      { label: "HomeGuide: How much does toilet installation cost?", url: "https://homeguide.com/costs/toilet-installation-cost" },
+      { label: "HomeGuide: How much does toilet installation cost? (installed cost by type, sealant wait, lifespan; checked 2026-12-01)", url: "https://homeguide.com/costs/toilet-installation-cost" },
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
     ],
   },
