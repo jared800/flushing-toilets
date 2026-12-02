@@ -876,7 +876,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Knowing the difference tells you whether to grab the plunger or stop using water and call a plumber, before wastewater spreads.",
     readMinutes: 8,
-    updated: "2026-11-19",
+    updated: "2026-12-02",
     body: [],
     sections: [
       {
@@ -925,6 +925,14 @@ export const GUIDES: Guide[] = [
           "If it keeps happening, ask for a camera inspection. It shows whether you have roots, grease, a belly or a break, so you're paying to fix the cause rather than clearing the same clog every few months.",
         ],
       },
+      {
+        heading: "Snake, hydro jetting or camera: which one and what it costs",
+        paragraphs: [
+          "Most main line clogs are cleared one of two ways. Snaking runs a flexible metal cable through the cleanout to punch through the blockage; HomeGuide puts a sewer line snake at $200 to $500. Hydro jetting blasts the pipe walls clean with high-pressure water and removes grease and roots more completely; HomeGuide puts it at $600 to $1,400, about $1,000 on average. Snaking is cheaper, but HomeGuide notes it only opens a hole in the clog, so it tends to come back sooner.",
+          "A sewer camera inspection shows what is actually in the pipe: roots, grease, a belly or a break. HomeGuide puts it at $125 to $500 (about $280 on average) when the house has a cleanout, and $175 to $750 when the plumber has to pull a toilet to get in. Inspection alone doesn't include snaking or repairs.",
+          "If the camera finds damage, HomeGuide puts sewer line repair at $150 to $3,800 on average, and a full sewer line replacement at $2,000 to $10,000 ($50 to $250 per linear foot). These are national averages, not quotes; get the camera footage and a written quote before agreeing to dig.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -957,10 +965,27 @@ export const GUIDES: Guide[] = [
         answer:
           "National guides put emergency sewer line work at $500 to $3,800 (HomeGuide), and Angi lists main sewer line clog repair at $1,325 to $5,000. A root clog cleared with a snake through the cleanout sits at the low end; a broken or collapsed pipe that has to be dug up sits at the high end. If it keeps coming back, ask for a camera inspection so you fix the cause.",
       },
+      {
+        question: "Should I snake or hydro jet a main sewer line clog?",
+        answer:
+          "Snaking ($200 to $500, HomeGuide) is usually enough to open a simple clog. Hydro jetting ($600 to $1,400) cleans grease, sludge and roots off the pipe walls, so it lasts longer and suits clogs that keep coming back. On older pipes, HomeGuide says a camera inspection first can show whether the pipe can handle high-pressure water.",
+      },
+      {
+        question: "How much does a sewer camera inspection cost?",
+        answer:
+          "HomeGuide puts a sewer camera inspection at $125 to $500, about $280 on average, if your home has a cleanout. Without one, the plumber may need to pull a toilet to get the camera in, which raises it to $175 to $750. Snaking and repairs cost extra.",
+      },
+      {
+        question: "How much does it cost to replace a main sewer line?",
+        answer:
+          "HomeGuide puts a full sewer line replacement at $2,000 to $10,000, or $50 to $250 per linear foot, while spot repairs average $150 to $3,800. These are national averages; get camera footage and a written quote before agreeing to dig.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Emergency plumber cost", url: "https://homeguide.com/costs/emergency-plumber-cost" },
       { label: "Angi: Emergency plumber cost (2026)", url: "https://www.angi.com/articles/emergency-plumber-cost.htm" },
+      { label: "HomeGuide: Sewer camera inspection cost (checked 2026-12-02)", url: "https://homeguide.com/costs/sewer-camera-inspection-cost" },
+      { label: "HomeGuide: Hydro jetting cost (checked 2026-12-02)", url: "https://homeguide.com/costs/hydro-jetting-cost" },
     ],
   },
   // ---------------------------------------------------------------------
