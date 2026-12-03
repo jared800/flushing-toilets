@@ -158,7 +158,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "A quiet runner can waste a lot of water before you notice. Here's how to estimate what yours is costing, and the cheap part that usually fixes it.",
     readMinutes: 6,
-    updated: "2026-11-20",
+    updated: "2026-12-03",
     body: [],
     sections: [
       {
@@ -196,6 +196,14 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Running toilet repair cost, part by part",
+        paragraphs: [
+          "HomeGuide's toilet repair cost guide (written June 26, 2024) breaks the usual running-toilet fixes down like this. A replacement flapper costs $12 to $30 for the part, and fill, shut-off and flush valves run $12 to $60. If a plumber does it, installing a new flapper and chain and adjusting the linkage is about $130, a simple toilet valve replacement is $70 to $150, and a complete tank rebuild (flush handle, flush valve, flapper, fill valve and tank bolts) is around $300.",
+          "Most plumbers also have a minimum call-out charge of $50 to $200, and hourly rates run $45 to $150 before parts, according to the same guide. That is why a running toilet is one of the best do-it-yourself plumbing jobs: the part costs less than the trip charge.",
+          "Why it's worth fixing now: EPA says the average household's leaks waste more than 9,300 gallons a year, that 9 percent of homes have leaks wasting 50 gallons or more a day, and that fixing easy household leaks can save about 10 percent on a water bill. EPA's quick check: if a family of four uses more than 12,000 gallons in a winter month such as January or February, there is probably a serious leak.",
+        ],
+      },
+      {
         heading: "When the running toilet is a sign to replace",
         paragraphs: [
           "If you've replaced the flapper and it still runs, the flush valve seat underneath may be pitted or scaled. That's common with hard water, and an all-in-one tank rebuild kit or a new toilet fixes it. Older toilets can use as much as 6 gallons per flush, according to EPA, while WaterSense models use 1.28 or less. EPA estimates a family can save nearly 13,000 gallons a year by replacing old toilets, and many utilities offer rebates.",
@@ -228,10 +236,22 @@ export const GUIDES: Guide[] = [
         answer:
           "Usually under twenty dollars if you do it yourself, because the fix is most often a new flapper or fill valve from a hardware store. If you hire a plumber, HomeGuide puts typical toilet repair at $130 to $300 for parts and labor.",
       },
+      {
+        question: "How much does a plumber charge to fix a running toilet?",
+        answer:
+          "About $130 to replace the flapper and chain and adjust the linkage, $70 to $150 for a fill or flush valve replacement, and around $300 for a complete tank rebuild, according to HomeGuide. Most plumbers also have a $50 to $200 minimum call-out charge, so doing a flapper yourself for $12 to $30 saves most of the bill.",
+      },
+      {
+        question: "How often should a toilet flapper be replaced?",
+        answer:
+          "EPA says to check the flapper periodically and replace it at least every five years, because the rubber wears out and can leak thousands of gallons a year without a sound. HomeGuide puts a flapper's life at 4 to 5 years, and says some chemical cleaners can shorten that to under a year.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
       { label: "HomeGuide: Toilet installation and repair costs", url: "https://homeguide.com/costs/toilet-installation-cost" },
+      { label: "HomeGuide: Toilet repair cost (flapper, valve and tank rebuild prices, call-out charge, flapper lifespan; written June 26, 2024, checked 2026-12-03)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "US EPA WaterSense: Fix a Leak Week (household leak figures, flapper replacement every five years; page last updated March 13, 2026, checked 2026-12-03)", url: "https://www.epa.gov/watersense/fix-leak-week" },
     ],
   },
   {
