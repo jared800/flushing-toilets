@@ -363,7 +363,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "The plunger technique most people get wrong, what to do when it fails, and the one product to keep away from your toilet.",
     readMinutes: 7,
-    updated: "2026-11-28",
+    updated: "2026-12-04",
     body: [],
     sections: [
       {
@@ -434,6 +434,19 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "Before you spend another hour on this, check the rest of the house. Run the bathroom sink and the tub. Flush a toilet on another floor if you have one.",
           "If flushing this toilet makes a nearby tub gurgle, or other drains have gone slow, the blockage is not in the toilet — it is in the line that both fixtures share, downstream of everything. Plunging cannot help with that and can make the mess worse. Stop using water in the house and get a plumber out, because the next stage is usually wastewater coming up through the lowest drain in the building.",
+        ],
+      },
+      {
+        heading: "Unstopping a toilet yourself: what the tools cost",
+        paragraphs: [
+          "A stopped-up toilet is the same problem as a clogged one, and it usually clears with tools that cost less than a single plumber visit. HomeGuide lists a plunger at $4 to $20 and a toilet auger at $10 to $50, and says plungers are the cheapest option and work on clogs close to the drain inlet. Buy the flange style of plunger and an auger with a rubber boot, as described above.",
+          "HomeGuide also lists liquid drain cleaner at $5 to $70, but keep it out of the toilet for the reasons above. Snake rental, $30 to $80 a day, is for main sewer line clogs and is past a toilet job. If you are tempted to call a plumber late at night, know that HomeGuide says after-hours emergency rates are often 2 to 3 times standard pricing. If the toilet is not overflowing and you have another one, waiting for normal hours is usually the cheaper call.",
+        ],
+        steps: [
+          "Flange plunger: $4 to $20 (HomeGuide). First tool to try on any toilet clog.",
+          "Toilet (closet) auger: $10 to $50 (HomeGuide). Next step when plunging fails twice.",
+          "Plumber, normal hours: $100 to $275 to unclog a toilet (HomeGuide), often a flat price of about $220.",
+          "Plumber, after hours: often 2 to 3 times standard pricing (HomeGuide).",
         ],
       },
       {
@@ -510,10 +523,20 @@ export const GUIDES: Guide[] = [
         answer:
           "Check the other drains. HomeGuide says several drains backing up at once is a common sign of a main line stoppage. If flushing makes the tub gurgle, or sinks and tubs are slow too, stop using water and call a plumber. HomeGuide puts main sewer drain cleaning at $175 to $800, about $200 to $500 on average.",
       },
+      {
+        question: "How do you fix a stopped-up toilet?",
+        answer:
+          "Stop flushing, wait for the water level to drop, then use a flange plunger: one slow push to set the seal, then 10 to 15 firm strokes, repeated two or three times. If that fails twice, use a closet auger. A plunger costs $4 to $20 and an auger $10 to $50 (HomeGuide), far less than the $100 to $275 a plumber typically charges to unclog a toilet.",
+      },
+      {
+        question: "How much does a toilet auger cost?",
+        answer:
+          "HomeGuide lists a toilet auger at $10 to $50. Get one with a rubber boot that protects the porcelain; a bare drain snake can scratch or crack the bowl. Renting a larger drain snake, $30 to $80 a day, is only worth it for a main sewer line clog, not a toilet.",
+      },
     ],
     sources: [
-      { label: "HomeGuide: Toilet repair cost (2024; unclog $100-$275, fixed price about $220 for simple jobs, call-out $50-$200; checked 2026-11-28)", url: "https://homeguide.com/costs/toilet-repair-cost" },
-      { label: "HomeGuide: Drain cleaning cost (plungers for clogs near the drain inlet, manual snake vs power auger, main line $175-$800, average $200-$500, multiple backed-up drains signal a main line stoppage; checked 2026-11-28)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
+      { label: "HomeGuide: Toilet repair cost (2024; unclog $100-$275, fixed price about $220 for simple jobs, call-out $50-$200; written June 26, 2024; checked 2026-12-04)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Drain cleaning cost (plungers for clogs near the drain inlet, manual snake vs power auger, main line $175-$800, average $200-$500, multiple backed-up drains signal a main line stoppage; DIY tool prices: plunger $4-$20, toilet auger $10-$50, liquid cleaner $5-$70, snake rental $30-$80/day; after-hours rates often 2-3x; written Dec 19, 2025; checked 2026-12-04)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
     ],
   },
   {
