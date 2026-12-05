@@ -262,8 +262,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "Repair or Replace a Toilet? How to Decide (With Costs)",
     excerpt:
       "Cracks, rocking bases and endless part swaps are signs it may be time for a new toilet. Here's a straight way to decide, with sourced costs.",
-    readMinutes: 7,
-    updated: "2026-11-21",
+    readMinutes: 8,
+    updated: "2026-12-05",
     body: [],
     sections: [
       {
@@ -295,6 +295,16 @@ export const GUIDES: Guide[] = [
         heading: "What replacing costs",
         paragraphs: [
           "National cost guides put a professional toilet replacement at roughly $224-$533 for installation (Angi, 2026; average about $374), or $350-$800 including a standard toilet (HomeGuide; average about $600). Removal and disposal of the old one adds $50-$200, and a damaged flange or floor adds more. Our toilet installation cost guide breaks these numbers down.",
+        ],
+      },
+      {
+        heading: "Repair price vs. a new toilet, problem by problem",
+        paragraphs: [
+          "Put the repair quote next to the price of a new toilet before you approve it. HomeGuide puts a plumber's toilet repair at $130 to $300 (about $220 on average), plus a minimum call-out charge of $50 to $200 at many plumbers. A new toilet installed runs $350 to $800 (about $600), with labor alone at $150 to $450 or more.",
+          "Small part, repair it: HomeGuide lists a new flapper and chain installed at about $130 and a fill, shut-off or flush valve replacement at $70 to $150. The parts themselves are $12 to $60.",
+          "Bigger repairs, compare first: pulling the toilet to reseat it on a new wax ring and bolts costs about $230, and a complete tank rebuild (handle, flush valve, flapper, ballcock and tank bolts) about $300. On an old or weak-flushing toilet, that is half or more of a new installed toilet, so ask for both prices.",
+          "Cracked bowl, replace it: HomeGuide puts a replacement bowl with labor at $220 to $430 and notes that the toilet has to come up and be reset either way, so a whole new toilet can save money in the long run.",
+          "Old high-volume toilet, replacing pays you back: EPA says older inefficient toilets can use as much as 6 gallons per flush, while WaterSense models use 1.28 gallons or less, 20 percent below the 1.6-gallon federal standard. EPA estimates an average family saves nearly 13,000 gallons and more than $170 a year in water costs by switching.",
         ],
       },
       {
@@ -336,11 +346,22 @@ export const GUIDES: Guide[] = [
         answer:
           "Not because of age alone. HomeGuide says most toilets last 10 to 20 years and some 50 or more, and the worn parts inside are meant to be replaced. If the porcelain is sound and it flushes well, repair it. If it is an older high-volume or weak-flushing model, a WaterSense toilet uses 1.28 gallons per flush or less.",
       },
+      {
+        question: "Should I repair or replace a toilet that leaks at the base?",
+        answer:
+          "Usually repair it. A leak at the base is most often a failed wax ring, and HomeGuide puts pulling the toilet and resetting it with a new seal and bolts at about $230. Replace instead if the flange or floor underneath is damaged, the porcelain is cracked, or it is an old weak-flushing toilet, since a new one installed runs $350 to $800.",
+      },
+      {
+        question: "Is it worth replacing just the toilet bowl or tank?",
+        answer:
+          "Rarely. HomeGuide puts a replacement bowl with labor at $220 to $430 and a replacement tank at up to $300, against $350 to $800 for a whole new toilet installed. Because the toilet has to come up and be reset anyway, a complete new toilet often makes more sense, especially with a 1.28-gallon WaterSense model.",
+      },
     ],
     sources: [
       { label: "Angi: Toilet installation cost (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
-      { label: "HomeGuide: Toilet installation cost", url: "https://homeguide.com/costs/toilet-installation-cost" },
-      { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "HomeGuide: Toilet installation cost (written Sep 22, 2025; checked 2026-12-05)", url: "https://homeguide.com/costs/toilet-installation-cost" },
+      { label: "HomeGuide: Toilet repair cost (written June 26, 2024; checked 2026-12-05)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "US EPA WaterSense: Residential toilets (checked 2026-12-05)", url: "https://www.epa.gov/watersense/residential-toilets" },
     ],
   },
 
