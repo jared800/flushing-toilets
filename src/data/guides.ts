@@ -568,8 +568,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "Why Is My Toilet Running? The 15-Minute Fix (and the Dye Test)",
     excerpt:
       "A running toilet is almost always one of three cheap parts. Here's the test that tells you which, in fifteen minutes.",
-    readMinutes: 6,
-    updated: "2026-11-22",
+    readMinutes: 7,
+    updated: "2026-12-06",
     body: [],
     sections: [
       {
@@ -641,6 +641,18 @@ export const GUIDES: Guide[] = [
           "The part is cheap. HomeGuide puts a flapper fix at about $12 to $30 if you do it yourself, and about $130 for a plumber to fit a new flapper and chain. HomeGuide says flappers usually last 4 to 5 years, less if you use harsh in-tank cleaners.",
         ],
       },
+      {
+        heading: "Running toilet symptoms at a glance",
+        paragraphs: [
+          "Match what you see to the likely part before you shop. The dye test above confirms it.",
+          "Colour reaches the bowl, or the toilet refills by itself every so often: the flapper is leaking. EPA says an old or worn flapper can make a toilet flush on its own or silently leak thousands of gallons a year. HomeGuide puts a new flapper at $12 to $30 to do yourself, or about $130 for a plumber to fit a flapper and chain.",
+          "Constant hiss with no colour in the bowl: the fill valve is not shutting off. Fill, shut-off and flush valve parts run $12 to $60 (HomeGuide), and a plumber's simple valve replacement $70 to $150.",
+          "Water spilling into the overflow tube: the level is set too high. Lower the float; it costs nothing. If the valve will not hold a setting, replace it.",
+          "Several parts worn at once on an old toilet: HomeGuide puts a complete tank rebuild (flush handle, flush valve, flapper, ballcock and tank bolts) at around $300 with a plumber, plus a minimum call-out of $50 to $200.",
+          "Two EPA tips for the test and the fix: colour in the bowl after 10 minutes means a leak, and flush right after the test so the dye does not stain the tank. When you buy a flapper, bring the old one or a photo, check its width and whether it has a foam float, and plan to replace it at least every five years.",
+          "Not sure a toilet is leaking at all? EPA suggests checking your water use in a cold month such as January or February: a family of four using more than 12,000 gallons a month probably has a serious leak somewhere.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -666,7 +678,7 @@ export const GUIDES: Guide[] = [
       {
         question: "How much water does a running toilet waste?",
         answer:
-          "It depends entirely on how badly it is leaking, from a slow seep past a flapper to a continuous flow into the overflow. Because the water goes straight to the drain there is no visible sign, which is why the first indication is usually an unexpected bill. If your dye test showed colour in the bowl, it is leaking around the clock.",
+          "It depends on how badly it is leaking. EPA says an old or worn flapper can silently leak thousands of gallons a year, that the average household's leaks add up to more than 9,300 gallons a year, and that 9 percent of homes have leaks wasting 50 gallons or more a day. HomeGuide estimates a minor leak in one toilet can cost about $1,000 a year in water charges, and that a toilet that is always running can double that. If your dye test showed colour in the bowl, it is leaking around the clock.",
       },
       {
         question: "Can I just replace the whole tank mechanism?",
@@ -689,6 +701,16 @@ export const GUIDES: Guide[] = [
           "Use the dye test. Put a few drops of food colouring in the tank and wait fifteen minutes without flushing. Colour in the bowl means water is leaking past the flapper. No colour, but the tank still hisses or refills, points to the fill valve. Water spilling into the overflow tube means the water level is set too high.",
       },
       {
+        question: "How long should the dye test take?",
+        answer:
+          "EPA says to put a few drops of food colouring in the tank and check the bowl after 10 minutes; any colour means a leak. Waiting fifteen minutes, as in our steps, catches slower leaks too. Flush as soon as you are done so the dye does not stain the tank.",
+      },
+      {
+        question: "How much does a running toilet add to my water bill?",
+        answer:
+          "HomeGuide estimates a minor leak in one toilet can cost about $1,000 a year in water charges, and a toilet that is always running can double that. EPA says fixing easy household leaks like worn flappers can save about 10 percent on a water bill.",
+      },
+      {
         question: "Why does my toilet run for a few seconds every so often?",
         answer:
           "That is called phantom flushing, and it is a slow flapper leak. The tank level drops gradually as water seeps past into the bowl, and when it drops far enough the fill valve kicks in to top it up. It is the same fix as a continuously running toilet: replace the flapper.",
@@ -696,8 +718,8 @@ export const GUIDES: Guide[] = [
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
-      { label: "US EPA WaterSense: Fix a Leak Week (checking for leaks)", url: "https://www.epa.gov/watersense/fix-leak-week" },
-      { label: "HomeGuide: Toilet repair cost (2024)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "US EPA WaterSense: Fix a Leak Week (checking for leaks; checked 2026-12-06)", url: "https://www.epa.gov/watersense/fix-leak-week" },
+      { label: "HomeGuide: Toilet repair cost (written June 26, 2024; checked 2026-12-06)", url: "https://homeguide.com/costs/toilet-repair-cost" },
     ],
   },
   {
