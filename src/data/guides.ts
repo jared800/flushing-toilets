@@ -1087,8 +1087,8 @@ export const GUIDES: Guide[] = [
       "A tank that won't refill, or takes minutes to do it, is nearly always the supply valve, the fill valve, or debris in the valve. Here's the order to check.",
     answer:
       "A toilet tank that won't fill, or fills slowly, is usually a partly closed shut-off valve, a fill valve clogged with sediment, a float set too low, or a kinked supply line. Open the valve behind the toilet fully, flush the fill valve to clear debris, and replace the fill valve if it still won't refill.",
-    readMinutes: 5,
-    updated: "2026-11-23",
+    readMinutes: 6,
+    updated: "2026-12-07",
     body: [],
     sections: [
       {
@@ -1122,6 +1122,22 @@ export const GUIDES: Guide[] = [
         heading: "Look at the supply line",
         paragraphs: [
           "The flexible hose from the valve to the tank can kink when a toilet is pushed back, and older plastic or metal lines narrow inside over time. A new braided supply line is a cheap part and a quick swap.",
+        ],
+      },
+      {
+        heading: "What the fill valve maker says to try, in order",
+        paragraphs: [
+          "Fluidmaster, which makes one of the most common replacement fill valves, says the main reason a tank won't fill or fills slowly is the fill valve itself: usually debris, or a valve that has simply been in service a long time. Debris can build up anywhere in the path, including the valve body, the supply line and the shut-off valve at the wall, and it says valves in use for 7 years or more can start to wear out inside.",
+          "Its order of repair: flush debris out of the valve first. If that doesn't fix it, replace the seal or the top cap assembly. If that still doesn't help, replace the whole fill valve. Its installation instructions also say to replace the water supply connector if it is worn or more than 5 years old, to prevent flooding.",
+          "One thing to stop doing: Fluidmaster warns that drop-in tank cleaners containing bleach or chlorine damage tank parts, may cause flooding, and void its warranty. If you use tablets in the tank and the fill valve keeps failing, that may be why.",
+          "Parts are cheap. HomeGuide lists fill, shut-off and flush valves at $12 to $60, a plumber's simple valve replacement at $70 to $150, and a minimum call-out charge of $50 to $200 (re-checked 2026-12-07).",
+        ],
+        steps: [
+          "Turn off the water at the wall and flush to empty the tank.",
+          "Lift and hold the float cup up so the valve shaft can't turn.",
+          "Unlock the top cap (on Fluidmaster's 400A, an eighth of a turn counter-clockwise) and lift it off. Check the rubber seal for grit.",
+          "Hold a cup upside down over the open valve and turn the water on full for 10 to 15 seconds to blow debris out.",
+          "Refit the cap, turn the water on and time the refill.",
         ],
       },
       {
@@ -1168,9 +1184,21 @@ export const GUIDES: Guide[] = [
         answer:
           "Yes. If the oval valve behind the toilet is only partly open, or old and seized inside, the tank fills slowly or not at all. Turn it counter-clockwise until it stops. If it won't move, don't force it: old valves can snap or leak at the stem, which is a job for a plumber.",
       },
+      {
+        question: "How long does a toilet fill valve last?",
+        answer:
+          "Fluidmaster says fill valves in use for 7 years or more can have their working parts start to wear out, which shows up as a slow or incomplete fill. If flushing debris out of the valve and replacing the seal or cap doesn't fix it, replace the valve. Its instructions also say to replace the supply connector if it is over 5 years old.",
+      },
+      {
+        question: "Can toilet tank cleaner tablets stop a tank from filling?",
+        answer:
+          "They can damage the parts that fill it. Fluidmaster warns that in-tank drop-in cleaners containing bleach or chlorine damage tank components, may cause flooding and property damage, and void its warranty. If your fill valve keeps failing and you use bleach tablets, stop using them and replace the damaged parts.",
+      },
     ],
     sources: [
-      { label: "HomeGuide: Toilet repair cost (re-checked 2026-11-23)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "HomeGuide: Toilet repair cost (re-checked 2026-12-07)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Fluidmaster: Toilet tank not filling or fills slowly (checked 2026-12-07)", url: "https://fluidmaster.com/toilet-problems/toilet-wont-fill-slow-filling-tank-remove-fill-valve-cap-replace-seal/" },
+      { label: "Fluidmaster: 400A fill valve instructions, supply connector and in-tank cleaner warnings (checked 2026-12-07)", url: "https://fluidmaster.com/wp-content/uploads/2016/12/400a_installation_instructions_english.pdf" },
       { label: "HomeGuide: Toilet installation and repair costs", url: "https://homeguide.com/costs/toilet-installation-cost" },
     ],
   },
