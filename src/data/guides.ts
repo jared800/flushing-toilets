@@ -1211,8 +1211,8 @@ export const GUIDES: Guide[] = [
       "A toilet that refills on its own for a few seconds is leaking water from the tank into the bowl. It's a slow, silent leak and usually a cheap fix.",
     answer:
       "A toilet that runs on its own for a few seconds every so often, called a phantom flush, is leaking water from the tank into the bowl. The usual cause is a worn flapper or a dirty flapper seat. Confirm it with a dye test, clean the seat, and replace the flapper if colour still reaches the bowl.",
-    readMinutes: 4,
-    updated: "2026-11-24",
+    readMinutes: 6,
+    updated: "2026-12-08",
     body: [],
     sections: [
       {
@@ -1237,6 +1237,28 @@ export const GUIDES: Guide[] = [
           "Turn off the water and flush to empty the tank. Wipe the ring the flapper lands on; mineral scale or grit there stops even a new flapper from sealing. If the flapper is stiff, warped or slimy, replace it with one the same size (2-inch or 3-inch). Take the old one to the store.",
           "Check the chain too. If it's too short it holds the flapper slightly open. About half an inch of slack is right.",
           "Finally, clip the refill tube so its end sits above the top of the overflow pipe, not down inside it.",
+        ],
+      },
+      {
+        heading: "Find exactly where it's leaking: the pencil-mark test",
+        paragraphs: [
+          "Fluidmaster, the fill valve and flapper maker, says the refill sound can come every few minutes or every few hours, and it means the toilet is losing water, either inside the tank or outside it. Before buying parts, check the refill tube first: if it is pushed too far into the overflow pipe, pull it out and clip it to the outside of the pipe. That alone often stops a phantom flush.",
+          "Fluidmaster also notes a dye test confirms a faster leak but doesn't always catch a slow one, and doesn't show where the water is getting out. Its test for finding the leak point:",
+        ],
+        steps: [
+          "With a full tank, turn the water off at the shut-off valve. Don't flush.",
+          "Make a pencil mark inside the tank at the water level.",
+          "Wait 15 minutes. If the level has dropped, make a new mark; if it hasn't moved much, wait longer.",
+          "Repeat until the level stops dropping. The water stops at the height of the leak.",
+          "If it stops just below the flapper, the flapper is worn or the seat it rests on is damaged. If the tank drains almost completely, the gasket that seals the flush valve to the tank is likely leaking.",
+        ],
+      },
+      {
+        heading: "What Fluidmaster says to replace, and when",
+        paragraphs: [
+          "Flapper: if it is more than 5 years old, just replace it. If it is newer, wipe slime and debris off the underside and the seat. A warped flapper needs replacing, and Fluidmaster says chlorine tablets in the tank cause that warping. Leave 1/4 to 1/2 inch of slack in the chain.",
+          "Flush valve: if the seat has nicks, corrosion or an uneven rim you can feel with a finger, or a new flapper doesn't fix it, replace the whole flush valve. On a new install that leaks at the flush valve gasket, the lock nut should go no more than 1/2 turn past hand tight.",
+          "Leaks outside the tank also cause refills. Check that the fill valve lock nut under the tank is snug, look at the supply line (Fluidmaster suggests replacing one older than 5 years), and watch for water running down the back of the bowl, which points to failed tank-to-bowl seals.",
         ],
       },
       {
@@ -1273,10 +1295,22 @@ export const GUIDES: Guide[] = [
         answer:
           "Use EPA's dye test: put a few drops of food colouring in the tank and don't flush. If any colour shows up in the bowl after 10 minutes, the toilet is leaking. Flush right after the test so the dye doesn't stain the tank. EPA also suggests checking your water meter before and after a two-hour period when no water is being used; if it moves, there is a leak somewhere in the house.",
       },
+      {
+        question: "Can a toilet phantom flush if the leak is outside the tank?",
+        answer:
+          "Yes. Fluidmaster says the refill sound means the toilet is losing water internally or externally. Outside the tank, check the fill valve lock nut under the tank, the water supply line (replace it if it is older than 5 years), and the tank-to-bowl seals if water runs down the back of the bowl.",
+      },
+      {
+        question: "How do I find where my toilet tank is leaking?",
+        answer:
+          "Use Fluidmaster's pencil-mark test: with a full tank, shut off the water without flushing, mark the water level, and re-mark every 15 minutes until it stops dropping. If it stops just below the flapper, the flapper or its seat is the problem; if the tank drains almost empty, the flush valve gasket is likely leaking.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Fix a Leak Week (dye test, meter test, replace flappers at least every five years; checked 2026-11-24)", url: "https://www.epa.gov/watersense/fix-leak-week" },
       { label: "HomeGuide: Toilet repair cost (flapper $12-$30, flapper and chain installed about $130, $50-$200 minimum call-out; checked 2026-11-24)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Fluidmaster: Toilet ghost flushing and refill sounds (refill tube first, internal vs external leaks, 5-year supply line; checked 2026-12-08)", url: "https://fluidmaster.com/toilet-problems/solutions-toilet-making-refill-sounds/" },
+      { label: "Fluidmaster: Leaking toilet flapper (pencil-mark leak test, 5-year flapper, chain slack, chlorine tablet warping, flush valve lock nut; checked 2026-12-08)", url: "https://fluidmaster.com/toilet-problems/identify-fix-toilet-flapper-leaks/" },
     ],
   },
   {
