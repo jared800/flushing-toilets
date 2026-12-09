@@ -730,8 +730,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "Toilet Won't Flush But Isn't Clogged? Here's What to Check",
     excerpt:
       "When nothing is blocked but the flush is weak, the cause is usually in the tank or under the rim — and both are things you can check yourself.",
-    readMinutes: 6,
-    updated: "2026-11-25",
+    readMinutes: 7,
+    updated: "2026-12-09",
     body: [],
     sections: [
       {
@@ -767,6 +767,30 @@ export const GUIDES: Guide[] = [
           "Pour white vinegar down the overflow tube in the tank — it distributes around the rim channel rather than running straight out.",
           "Leave it an hour, then clear each hole gently with a bent piece of stiff wire or a small Allen key.",
           "Turn the water back on and flush several times to clear the debris.",
+        ],
+      },
+      {
+        heading: "What the parts makers say: deep-cleaning the rim and the siphon jet",
+        paragraphs: [
+          "Fluidmaster, which makes replacement flappers and fill valves, says calcium, lime and rust particles commonly build up in the rim feed holes and jet hole of older toilets and are a common cause of a lazy or incomplete flush. Kohler adds a second cause on new toilets: small pieces of the porcelain can shake loose during shipping and settle in the rim holes.",
+          "Both makers send the cleaner in through the flush valve opening, the hole under the flapper, rather than pouring it into the bowl, so it runs through the channel that feeds the rim and jet.",
+        ],
+        steps: [
+          "Turn off the water supply valve and hold the flapper open so most of the tank water drains out (Fluidmaster).",
+          "Optional, from Kohler: block the rim holes with wet paper towel held in place with plumber's putty so the cleaner stays in the rim channel.",
+          "Hold the flapper open and pour 1 to 2 cups of a lime-dissolving toilet bowl cleaner down the flush valve opening. Wipe up any that spills into the tank right away (Fluidmaster).",
+          "Let it sit unused for several hours or overnight (Fluidmaster); Kohler says 8 to 24 hours for hard-water deposits.",
+          "Work a wire hanger, paper clip or finishing nail in and out of each rim hole to break up what's left.",
+          "For the jet at the bottom of the bowl, bend a small hook in the end of the hanger, push it up into the jet hole and fish out any trapped paper or waste (Fluidmaster).",
+          "Turn the water back on and flush several times to clear the cleaner and loosened deposits.",
+        ],
+      },
+      {
+        heading: "Adjustable flappers: find the lowest setting that still clears the bowl",
+        paragraphs: [
+          "Fluidmaster explains why modern flappers drop so fast: toilets made from 1994 on are designed to flush with less water, so their flappers close sooner, while toilets from 1984 and earlier were built to use the whole tank. Fluidmaster says a toilet that uses 5 gallons per flush or more needs a non-adjustable flapper; on a 3.5 or 1.6 gallon toilet, check whether the flapper has an adjustable setting.",
+          "On an adjustable flapper such as Fluidmaster's 502, the number in front of the chain is the setting. Higher numbers hold the flapper open longer and send more water into the bowl. To set it, drop 2 or 3 squares of toilet paper in the bowl and flush. If the bowl clears, turn it down one number and try again; when the bowl fails to clear, go back up one setting. That is the most water-efficient flush that still works.",
+          "Fluidmaster also says the chain should have about half an inch of slack from the lever to the top of the flapper, and that tank water more than an inch below the top of the overflow pipe may not be enough for a good flush.",
         ],
       },
       {
@@ -838,10 +862,23 @@ export const GUIDES: Guide[] = [
         answer:
           "Yes. HomeGuide says a pressure-assisted (power flush) toilet uses a pump concealed in the tank to create a more powerful flush, which helps prevent clogs and keeps the bowl cleaner. HomeGuide puts one at $350 to $1,500 before labor, or about $500 to $2,000 installed. The tradeoff: they are louder than standard toilets and can cost more to repair.",
       },
+      {
+        question: "What setting should an adjustable toilet flapper be on?",
+        answer:
+          "The lowest one that still clears the bowl. Fluidmaster's method: drop 2 or 3 squares of toilet paper in the bowl and flush, turn the dial down one number each time the bowl clears, and when it fails, set it one number higher. Higher numbers keep the flapper open longer for a stronger flush.",
+      },
+      {
+        question: "How do I clean toilet rim holes clogged with lime?",
+        answer:
+          "Shut off the water, drain the tank, and pour 1 to 2 cups of a lime-dissolving bowl cleaner down the flush valve opening under the flapper, not into the bowl (Fluidmaster). Let it sit several hours or overnight; Kohler says 8 to 24 hours and suggests blocking the rim holes with wet paper towel and plumber's putty. Then clear each hole with a wire or paper clip and flush several times.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets (1.28 gpf or less, 20% below the 1.6 gpf standard, 1990s low-flow double-flush issues; page last updated May 29, 2026, checked 2026-11-25)", url: "https://www.epa.gov/watersense/residential-toilets" },
       { label: "HomeGuide: Toilet installation and repair costs (repair $130-$300, installed $350-$800, pressure-assisted $350-$1,500 before labor, toilets last 10-20 years; checked 2026-11-25)", url: "https://homeguide.com/costs/toilet-installation-cost" },
+      { label: "Fluidmaster: How to fix a weak or incomplete toilet flush (rim and jet cleaning through the flush valve, 1-2 cups of cleaner, overnight soak, jet hook, water level within 1 inch of the overflow, 1/2 inch chain slack, flapper type by gallons per flush, 502 dial setting test; checked 2026-12-09)", url: "https://fluidmaster.com/toilet-problems/weak-toilet-flush/" },
+      { label: "Fluidmaster: 502 adjustable flapper FAQs (1994-and-later toilets close the flapper sooner, 1/2 inch chain slack, holding the handle down; checked 2026-12-09)", url: "https://fluidmaster.com/products/toilet/flapper/fix-weak-toilet-flush-502-fluidmaster-2-flapper/" },
+      { label: "Kohler Assist: Poor toilet rim wash (porcelain debris from shipping and hard water deposits, clear holes with a paper clip or finishing nail, block holes with wet paper towel and putty, 8-24 hour soak; checked 2026-12-09)", url: "https://assist.kohler.com/en/toilets-and-seats/Poor-toilet-rim-wash" },
     ],
   },
   {
