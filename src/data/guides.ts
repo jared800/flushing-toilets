@@ -1529,8 +1529,8 @@ export const GUIDES: Guide[] = [
       "Nationally, professional toilet installation typically costs about $224-$533 (Angi, 2026; average about $374). HomeGuide puts it at $350-$800 including a standard toilet (average about $600), with labor alone at $150-$450. Removing the old toilet adds $50-$200, and a broken flange or damaged floor adds more.",
     excerpt:
       "Sourced national price ranges for installing or replacing a toilet, what's included, the extras that change a quote, and how to get an accurate price.",
-    readMinutes: 8,
-    updated: "2026-12-01",
+    readMinutes: 9,
+    updated: "2026-12-10",
     body: [],
     sections: [
       {
@@ -1572,6 +1572,15 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Does a new toilet pay for itself? What EPA's WaterSense numbers say",
+        paragraphs: [
+          "Short answer: if you're replacing an older, inefficient toilet, the water savings can cover a good part of the installation cost. EPA says that replacing old toilets with WaterSense labeled models can cut the water a family uses for toilets by 20 to 60 percent, nearly 13,000 gallons a year, and save more than $170 a year in water costs and $3,400 over the life of the toilets (EPA WaterSense, checked 2026-12-10).",
+          "Why the savings are that large: EPA says toilets are the main source of water use in the home, nearly 30 percent of an average home's indoor water use, and older toilets can use as much as 6 gallons per flush. WaterSense labeled toilets use 1.28 gallons per flush or less, which is 20 percent less than the current federal standard of 1.6 gallons per flush, and they are independently certified for flushing performance as well as efficiency.",
+          "Two money tips from the same EPA page: many utilities offer rebates or vouchers that lower the price of a WaterSense labeled toilet, so check with your water utility before you buy. And if the old toilet is only running or leaking, EPA notes most toilet leaks come from a worn flapper, an inexpensive part that's quick to replace. That can be cheaper than a new toilet.",
+          "Our rough math: at EPA's figure of more than $170 a year, a mid-range installed price of around $600 (HomeGuide's national average, above) would take a few years to pay back on water alone. Your water rates, how old the toilet is and how many people use it change that a lot.",
+        ],
+      },
+      {
         heading: "Before you get quotes",
         paragraphs: [
           "A few minutes of checking makes quotes more accurate and avoids buying the wrong toilet.",
@@ -1589,6 +1598,7 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "Is this a flat price or hourly? Does it include a new wax ring or seal, new closet bolts and a new supply line? Does it include removing and hauling away the old toilet? What happens to the price if the flange is broken? Do you warranty the installation? How long should we wait before using it?",
           "A detailed written quote that answers these is worth more than the lowest number. Leaks from rushed installs often show up weeks later, under the floor.",
+          "Buying the toilet and the installation from a home improvement store? Ask the same questions before you pay: whether the wax ring, closet bolts and supply line are included or you need to buy them, whether hauling away the old toilet is part of the price, and what happens to the price if the flange or shut-off valve needs replacing.",
         ],
       },
       {
@@ -1640,6 +1650,16 @@ export const GUIDES: Guide[] = [
           "HomeGuide puts a smart toilet at $750-$2,500 installed ($600-$2,000 for the toilet alone) and a bidet toilet at $650-$2,100 installed. HomeGuide notes that some smart toilets cost more to install because of added electrical requirements, so ask whether you need a new outlet near the toilet.",
       },
       {
+        question: "Is it worth replacing an old toilet to save water?",
+        answer:
+          "Often, yes. EPA says replacing old, inefficient toilets with WaterSense labeled models can cut toilet water use by 20 to 60 percent, nearly 13,000 gallons a year for an average family, and save more than $170 a year in water costs. Older toilets can use up to 6 gallons per flush.",
+      },
+      {
+        question: "How many gallons per flush does a WaterSense toilet use?",
+        answer:
+          "1.28 gallons per flush or less, according to EPA. That is 20 percent less than the current federal standard of 1.6 gallons per flush. WaterSense labeled toilets are independently certified for flushing performance as well as water use, and many utilities offer rebates on them.",
+      },
+      {
         question: "Can I install a toilet myself?",
         answer:
           "Many homeowners do. It's mostly lifting, leveling and making a good seal. The risks are a cracked bowl from overtightened bolts, a wax ring that doesn't seal, and a seized shut-off valve that breaks. If the flange is damaged or the floor is soft, call a plumber.",
@@ -1648,7 +1668,7 @@ export const GUIDES: Guide[] = [
     sources: [
       { label: "Angi: How much does toilet installation cost? (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
       { label: "HomeGuide: How much does toilet installation cost? (installed cost by type, sealant wait, lifespan; checked 2026-12-01)", url: "https://homeguide.com/costs/toilet-installation-cost" },
-      { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "US EPA WaterSense: Residential toilets (water savings, 1.28 gpf, utility rebates; checked 2026-12-10)", url: "https://www.epa.gov/watersense/residential-toilets" },
     ],
   },
 ];
