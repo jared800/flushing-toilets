@@ -383,8 +383,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "How to Unclog a Toilet (Without a Plumber, in Most Cases)",
     excerpt:
       "The plunger technique most people get wrong, what to do when it fails, and the one product to keep away from your toilet.",
-    readMinutes: 7,
-    updated: "2026-12-04",
+    readMinutes: 9,
+    updated: "2026-12-11",
     body: [],
     sections: [
       {
@@ -471,6 +471,26 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "What never to flush: Salt Lake City's 3P rule",
+        paragraphs: [
+          "Salt Lake City Public Utilities says only three things should be flushed: pee, poo and paper. It warns that items such as feminine hygiene products and baby wipes can cause backups in sewer mains and laterals, damage the city's sewer pumps, and lead to expensive plumbing problems on your own property.",
+          "Its never-flush list: baby or personal wipes, cotton swabs and pads, menstrual products, condoms, diapers, dental floss, paper towels and tissues, medication, cigarette butts, cat litter, hair, gum, cooking grease, fish, food and bleach. Central Valley Water Reclamation Facility adds that wipes and kitty litter labeled \"flushable\" should not be flushed either, and shows baby wipes still intact after 24 hours of mixing in a lab test (Orange County Sanitation District, 2012).",
+        ],
+        steps: [
+          "If the same toilet keeps clogging, check whether anyone is flushing wipes, paper towels or cotton products. Those are the usual repeat offenders, and none of them break down like toilet paper.",
+          "Put a small lidded bin next to the toilet so wipes and hygiene products have somewhere to go.",
+          "Grease and food belong in the trash, not the toilet or the sink: both can build up in the line the toilet drains into.",
+        ],
+      },
+      {
+        heading: "If drain cleaner is already in the toilet",
+        paragraphs: [
+          "Poison Control (National Capital Poison Center) says liquid drain cleaners contain strong acids such as sulfuric or hydrochloric acid, or alkalis such as sodium or potassium hydroxide, and can cause serious burns. It warns that injuries happen when drain cleaner splashes back, especially when too much is poured into a completely blocked drain.",
+          "So if someone already poured drain cleaner into a toilet that won't drain, don't plunge it: plunging is exactly how it splashes. Wear rubber gloves and eye protection if you have to work near the bowl, keep children and pets out of the bathroom, and tell the plumber which product went in before they start. If it gets on skin or in eyes, or someone inhales the fumes, Poison Control says to use its free webPOISONCONTROL tool online or call your local poison center.",
+          "The baking soda and vinegar trick is not a substitute. Poison Control explains that the carbon dioxide it makes escapes because drains are not airtight, so it generally does not build enough pressure to dislodge a clog, and the mix is unlikely to be strong enough for tough clogs.",
+        ],
+      },
+      {
         heading: "What a plumber charges if you can't clear it",
         paragraphs: [
           "HomeGuide puts the typical plumber cost to unclog a toilet at $100 to $275, and notes that the price goes up when the clog is further down the sewer line and needs bigger equipment. Most plumbers also have a minimum call-out charge, which HomeGuide lists at $50 to $200.",
@@ -479,6 +499,16 @@ export const GUIDES: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Does baking soda and vinegar unclog a toilet?",
+        answer:
+          "Rarely. Poison Control explains that the carbon dioxide from baking soda and vinegar escapes because drains are not airtight, so it generally does not build enough pressure to push a clog through, and the mix is unlikely to be strong enough for tough clogs. A flange plunger or closet auger is the better fix.",
+      },
+      {
+        question: "What should I do if drain cleaner is sitting in a clogged toilet?",
+        answer:
+          "Don't plunge it, because plunging can splash caustic liquid. Poison Control warns that drain cleaners can cause serious burns and that splashback is a common way people get hurt. Wear rubber gloves and eye protection near the bowl, keep kids and pets away, and tell the plumber which product was used. For skin or eye contact, use Poison Control's webPOISONCONTROL tool or call your local poison center.",
+      },
       {
         question: "What is the fastest way to clear a clogged toilet?",
         answer:
@@ -556,6 +586,9 @@ export const GUIDES: Guide[] = [
       },
     ],
     sources: [
+      { label: "Salt Lake City Public Utilities: What not to flush (3P rule: pee, poo, paper; 16-item never-flush list; checked 2026-12-11)", url: "https://www.slc.gov/utilities/wastewaterpretreatment/what-not-to-flush/" },
+      { label: "Central Valley Water Reclamation Facility: What not to flush (\"flushable\" wipes and kitty litter; wipes intact after 24 hours of mixing; checked 2026-12-11)", url: "https://cvwrfut.gov/what-not-to-flush/" },
+      { label: "Poison Control (National Capital Poison Center): What's in drain cleaner (acids and alkalis, splashback burns, baking soda and vinegar; checked 2026-12-11)", url: "https://www.poison.org/articles/whats-in-drain-cleaner" },
       { label: "HomeGuide: Toilet repair cost (2024; unclog $100-$275, fixed price about $220 for simple jobs, call-out $50-$200; written June 26, 2024; checked 2026-12-04)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "HomeGuide: Drain cleaning cost (plungers for clogs near the drain inlet, manual snake vs power auger, main line $175-$800, average $200-$500, multiple backed-up drains signal a main line stoppage; DIY tool prices: plunger $4-$20, toilet auger $10-$50, liquid cleaner $5-$70, snake rental $30-$80/day; after-hours rates often 2-3x; written Dec 19, 2025; checked 2026-12-04)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
     ],
