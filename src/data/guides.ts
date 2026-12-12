@@ -922,8 +922,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "Toilet Leaking at the Base? Find the Source Before You Fix It",
     excerpt:
       "Four different faults look identical on the floor. Ten minutes with paper towel tells you which one you have.",
-    readMinutes: 6,
-    updated: "2026-11-30",
+    readMinutes: 7,
+    updated: "2026-12-12",
     body: [],
     sections: [
       {
@@ -967,6 +967,20 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "A toilet should not move at all when you sit on it or push it side to side. Rocking means the flange it bolts to has broken, corroded, or pulled out of the floor.",
           "Do not fix a rocking toilet with shims alone. Shims stop the wobble you can feel while the flange keeps deteriorating underneath, and each rock works the wax seal a little looser — so a rocking toilet reliably becomes a leaking toilet. Check whether the closet bolts at the base are simply loose first, but if the movement is coming from the flange, that needs proper repair.",
+        ],
+      },
+      {
+        heading: "Picking the right seal when the toilet goes back down",
+        paragraphs: [
+          "Short answer: match the seal to where the flange sits. Danco's wax ring sizing guide says a standard-thickness ring is usually right when the flange is level with the finished floor, and an extra-thick ring when it sits below floor level, which is common after new tile goes down over the old floor. Most toilets take a 3-inch or 4-inch ring; measure the drain opening on the bottom of the toilet to check.",
+          "Fluidmaster's instructions for its 7530 toilet seal kit sort flanges three ways: above the floor, even with or up to 1/4 inch below, and more than 1/4 inch below. For a flange sitting more than 1/2 inch below the floor, Fluidmaster says a flange extender is required, so a thicker seal alone is not the fix.",
+          "Never reuse wax. Danco says traditional wax rings are one-time use and must be replaced whenever the toilet comes up. A wax-free seal may be reusable if it is still in good condition, and Danco suggests wax-free on heated floors, because heat can soften wax over time.",
+        ],
+        steps: [
+          "Warm the ring first: Fluidmaster's instructions for its extra-thick 7513 ring (which it says carries 40% more wax for tall flooring) say the wax should be at least 70\u00b0F so it flows.",
+          "Press the ring onto the horn outlet on the bottom of the bowl, set the bowl in place, and use your body weight to compress the ring.",
+          "Twist the bowl slightly to spread the wax, and make sure the toilet sits level before you tighten anything (Danco). Don't lift or reposition it once the wax is compressed.",
+          "Tighten the flange bolts carefully, alternating sides, so you don't crack the bowl. Then turn the water on and check the base for leaks.",
         ],
       },
       {
@@ -1018,9 +1032,22 @@ export const GUIDES: Guide[] = [
         answer:
           "HomeGuide says a leaking tank can often be repaired or replaced without buying a new toilet, for up to about $300, and that a complete rebuild of the tank parts (handle, flush valve, flapper, ballcock (fill valve) and tank bolts) is around $300. The simplest fix, a new flapper, is about $12 to $30, and a plumber service call is $50 to $200 plus parts. If the water is coming from between the tank and bowl, see the tank bolt and gasket section above.",
       },
+      {
+        question: "Can I reuse a toilet wax ring?",
+        answer:
+          "No. Danco says traditional wax rings are designed for one-time use and should be replaced every time the toilet is removed, because a compressed ring will not reseal. A wax-free seal may be reusable if it is still in good condition. A new ring is cheap next to a slow leak into the subfloor.",
+      },
+      {
+        question: "What wax ring do I need after installing new tile?",
+        answer:
+          "New tile raises the floor, so the flange often ends up below the finished surface. Danco says a flange below floor level usually needs an extra-thick wax ring, and Fluidmaster's seal kit instructions treat more than 1/4 inch below the floor as its own case and say a flange more than 1/2 inch below needs a flange extender. Measure the gap before you buy.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Toilet repair cost (2024; wax ring, flange, reseat, tank and flapper prices; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Danco: How to choose the right toilet wax ring size (standard vs extra-thick by flange height, 3- or 4-inch rings, one-time use, wax-free for heated floors, set level before tightening; checked 2026-12-12)", url: "https://www.danco.com/news/determine-wax-ring-size-toilet/" },
+      { label: "Fluidmaster 7530 toilet seal kit instructions (flange above, even with or up to 1/4 in below, more than 1/4 in below; flange extender required beyond 1/2 in; checked 2026-12-12)", url: "https://www.fluidmaster.com/wp-content/uploads/2020/08/7-1338_Grev3_7530_Instr_060319_web.pdf" },
+      { label: "Fluidmaster 7513 extra-thick wax ring: instruction sheet (wax at least 70°F, compress with body weight, twist slightly, tighten bolts carefully) and product page (40% more wax for tall flooring; checked 2026-12-12)", url: "https://www.fluidmaster.com/wp-content/uploads/2016/12/7513_installation_instructions_english.pdf" },
     ],
   },
   {
