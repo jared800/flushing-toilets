@@ -601,8 +601,8 @@ export const GUIDES: Guide[] = [
     metaTitle: "Why Is My Toilet Running? The 15-Minute Fix (and the Dye Test)",
     excerpt:
       "A running toilet is almost always one of three cheap parts. Here's the test that tells you which, in fifteen minutes.",
-    readMinutes: 7,
-    updated: "2026-12-06",
+    readMinutes: 8,
+    updated: "2026-12-13",
     body: [],
     sections: [
       {
@@ -649,7 +649,7 @@ export const GUIDES: Guide[] = [
         steps: [
           "Shut off the supply and flush, then sponge out the last inch of water so it doesn't end up on the floor.",
           "Disconnect the supply line and undo the lock nut underneath the tank.",
-          "Lift the old valve out and fit the new one, setting its height so shut-off lands about an inch below the top of the overflow tube.",
+          "Lift the old valve out and fit the new one, setting its height so the top of the valve sits about 3 inches above the overflow tube (Fluidmaster's instruction for its 400A valve).",
           "Reconnect, turn the water on slowly, and watch one full cycle.",
         ],
       },
@@ -657,7 +657,21 @@ export const GUIDES: Guide[] = [
         heading: "If water is pouring into the overflow tube",
         paragraphs: [
           "Nothing has failed. The tank is simply filling past the point where it can hold, so the excess spills into the central overflow tube and the toilet runs forever trying to reach a level it can never keep.",
-          "Find the adjustment on your fill valve — a plastic screw on top on modern ones, a clip on a metal rod on older ball-float designs — and lower the shut-off until the water stops about an inch below the top of that tube. If it will not hold any setting, the valve itself is worn and should be replaced.",
+          "Find the adjustment on your fill valve — a plastic screw on top on modern ones, a clip on a metal rod on older ball-float designs — and lower the shut-off until the water stops about half an inch below the top of that tube, the level Fluidmaster recommends. If it will not hold any setting, the valve itself is worn and should be replaced.",
+        ],
+      },
+      {
+        heading: "Setting the water level the way the fill valve maker says",
+        paragraphs: [
+          "Short answer: Fluidmaster's instructions for its 400A fill valve say to set the tank water about 1/2 inch below the top of the overflow pipe, and to place the valve so its C.L. (critical level) mark sits at least 1 inch above the top of the overflow pipe, which it says is a plumbing code requirement. A level set higher than that is a classic cause of a toilet that never stops running.",
+          "If the fill valve turns on and off by itself, Fluidmaster says the tank is losing water and the valve is just refilling it: clean the flapper and the drain seat it sits on, and if the leak continues, replace the flapper or flush valve. That is the same answer the dye test gives you. If the valve hisses or the float cup won't drop when you flush, Fluidmaster says to take the top cap off and check for debris, and to replace the valve seal on a valve that has been in use for some time.",
+          "Two more things from the same instructions: don't push the small refill tube down inside the overflow pipe, because Fluidmaster warns it can waste a lot of water, and don't use in-tank drop-in cleaners containing bleach or chlorine, which it says can damage tank parts and may cause flooding. While the water is off, Fluidmaster also suggests replacing the supply connector if it is worn or more than 5 years old.",
+        ],
+        steps: [
+          "Flush, then adjust while the tank refills. On a 400A-style valve, turn the water level adjustment screw clockwise to raise the level and counterclockwise to lower it.",
+          "Go slowly: Fluidmaster says 8 turns of the screw moves the float about 1/2 inch.",
+          "Flush again and check that the water stops about 1/2 inch below the top of the overflow pipe.",
+          "Clip the refill tube to the overflow pipe so it sprays into the pipe from above, with a slight arch, and leave about 1/2 inch of slack in the flapper chain.",
         ],
       },
       {
@@ -748,11 +762,23 @@ export const GUIDES: Guide[] = [
         answer:
           "That is called phantom flushing, and it is a slow flapper leak. The tank level drops gradually as water seeps past into the bowl, and when it drops far enough the fill valve kicks in to top it up. It is the same fix as a continuously running toilet: replace the flapper.",
       },
+      {
+        question: "How far below the overflow tube should the toilet tank water be?",
+        answer:
+          "About half an inch. Fluidmaster's instructions for its 400A fill valve recommend setting the water level 1/2 inch below the top of the overflow pipe, with the valve's C.L. mark at least 1 inch above the top of the pipe. Turning the adjustment screw 8 times moves the float about 1/2 inch, clockwise to raise and counterclockwise to lower.",
+      },
+      {
+        question: "Can bleach tablets make a toilet keep running?",
+        answer:
+          "They can contribute. Fluidmaster warns that in-tank drop-in cleaners containing bleach or chlorine can damage tank components and may cause flooding, and HomeGuide says harsh in-tank cleaners can wear out a flapper in under a year. If your toilet started running after you began using tablets, check the flapper first.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
       { label: "US EPA WaterSense: Fix a Leak Week (checking for leaks; checked 2026-12-06)", url: "https://www.epa.gov/watersense/fix-leak-week" },
       { label: "HomeGuide: Toilet repair cost (written June 26, 2024; checked 2026-12-06)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Fluidmaster 400A fill valve installation instructions (water level 1/2 in below overflow pipe, C.L. mark 1 in above, 8 turns = 1/2 in, refill tube not down the overflow, valve cycling = tank losing water, debris and seal, no bleach/chlorine drop-ins, supply connector over 5 years; checked 2026-12-13)", url: "https://www.fluidmaster.com/wp-content/uploads/2016/12/400a_installation_instructions_english.pdf" },
+      { label: "Fluidmaster 400A quick install guide (top of valve about 3 in above overflow pipe; water about 1/2 in below; checked 2026-12-13)", url: "https://www.fluidmaster.com/wp-content/uploads/2017/12/400A_Instructions_Booklet_FM91623_Grev4_ENGLISH_122017_HR.pdf" },
     ],
   },
   {
