@@ -65,7 +65,7 @@ function CityPage() {
   const description = metro
     ? `${city.blurb} ${metro.heroExtra}`
     : city.blurb;
-  const faqs = cityFaqs(city.name, state.abbr);
+  const faqs = [...cityFaqs(city.name, state.abbr), ...(metro?.localFaqs ?? [])];
   // Only link to cities whose pages are indexable (have unique local copy).
   const nearby = nearbyCities(state.slug, city.slug).filter((c) =>
     hasUniqueLocalContent(state.slug, c.slug),
@@ -144,6 +144,81 @@ function CityPage() {
                   </span>
                 ))}
               </div>
+            </section>
+          )}
+
+          {metro?.localGuide && (
+            <section
+              id={metro.localGuide.id}
+              className="rounded-xl border border-border bg-surface p-5 shadow-sm"
+            >
+              <h2 className="font-display text-xl font-semibold text-harbor">
+                {metro.localGuide.heading}
+              </h2>
+              {metro.localGuide.paragraphs.map((para) => (
+                <p key={para.slice(0, 40)} className="mt-3 leading-relaxed text-fg">
+                  {para}
+                </p>
+              ))}
+              {metro.localGuide.table && (
+                <div className="mt-4 overflow-x-auto">
+                  <table className="w-full text-left text-sm">
+                    <thead>
+                      <tr>
+                        {metro.localGuide.table.head.map((h) => (
+                          <th key={h} className="border-b border-border py-2 pr-3 font-semibold text-harbor">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {metro.localGuide.table.rows.map((row) => (
+                        <tr key={row[0]}>
+                          {row.map((cell, i) => (
+                            <td key={i} className="border-b border-border py-2 pr-3 align-top text-fg-muted">
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {metro.localGuide.links && metro.localGuide.links.length > 0 && (
+                <p className="mt-4 text-sm">
+                  {metro.localGuide.links.map((l, i) => (
+                    <span key={l.guideSlug}>
+                      {i > 0 && " · "}
+                      <Link
+                        to="/guides/$slug"
+                        params={{ slug: l.guideSlug }}
+                        className="font-semibold text-stream hover:underline"
+                      >
+                        {l.label}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              )}
+              <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-fg-subtle">
+                Sources
+              </p>
+              <ul className="mt-2 space-y-1">
+                {metro.localGuide.sources.map((s) => (
+                  <li key={s.url} className="text-xs text-fg-muted">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:underline"
+                    >
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 

@@ -18,6 +18,17 @@ export type MetroContent = {
   localFactors: string[];
   neighborhoods: string[];
   services: Record<string, MetroServiceContent>;
+  /** Optional sourced local section (city hub page only). */
+  localGuide?: {
+    id: string;
+    heading: string;
+    paragraphs: string[];
+    table?: { head: [string, string, string]; rows: [string, string, string][] };
+    links?: { label: string; guideSlug: string }[];
+    sources: { label: string; url: string }[];
+  };
+  /** Extra city FAQs; appended to the generic city FAQs (and FAQPage schema). */
+  localFaqs?: { question: string; answer: string }[];
 };
 
 export const METRO_CONTENT: MetroContent[] = [
@@ -493,6 +504,43 @@ export const METRO_CONTENT: MetroContent[] = [
       "Requests from Salt Lake City ZIPs are reviewed by a person and passed to an independent Utah plumber who covers your area, when one is available.",
     localFactors: ["Finished basements turn small leaks into ceiling and drywall damage", "Older neighborhoods still have original clay or cast-iron sewer laterals", "Winter cold snaps add frozen and burst pipes to the same week"],
     neighborhoods: ["Sugar House", "The Avenues", "Rose Park", "Liberty Wells", "Capitol Hill", "East Bench"],
+    localGuide: {
+      id: "toilet-rebate",
+      heading: "Replacing a toilet in Salt Lake City: the rebate has ended",
+      paragraphs: [
+        "Short answer: Utah's toilet rebate is over. The Utah Water Savers Toilet Replacement Program, which paid eligible residents up to $150 per toilet for up to two toilets per property, closed to new applications on November 1, 2026, according to Salt Lake City Public Utilities and the Utah Division of Water Resources. Don't count on a rebate when you budget for a new toilet.",
+        "The program was built for homes built before 1994, when federal low-flow standards took effect. The state says it helped more than 4,500 Utah households replace nearly 6,000 older toilets since 2019, and that its funding is shifting to outdoor water conservation, where it sees the biggest remaining savings.",
+        "Replacing an old toilet can still pay off in water. Salt Lake City Public Utilities says toilets account for nearly a quarter of indoor home water use and that many Salt Lake area homes were built before 1994; to see when yours was made, it suggests looking on the underside of the tank lid or inside the tank. EPA says older toilets can use as much as 6 gallons per flush, WaterSense labeled models use 1.28 gallons or less, and replacing old toilets can save the average family nearly 13,000 gallons a year.",
+      ],
+      table: {
+        head: ["What", "Details", "Source"],
+        rows: [
+          ["Utah Water Savers toilet rebate", "Closed to new applications November 1, 2026 (it paid up to $150 per toilet, two per property, for homes built before 1994)", "Utah Division of Water Resources; SLC Public Utilities"],
+          ["How to date your toilet", "Look on the underside of the tank lid or inside the tank for the manufacture date", "SLC Public Utilities"],
+          ["Water per flush", "Older toilets: up to 6 gallons. WaterSense labeled: 1.28 gallons or less", "US EPA WaterSense"],
+        ],
+      },
+      links: [
+        { label: "What a new toilet costs installed", guideSlug: "toilet-installation-cost" },
+        { label: "Repair or replace your toilet?", guideSlug: "when-to-replace-vs-repair" },
+      ],
+      sources: [
+        { label: "Utah Division of Water Resources: One Last Flush: Utah Retires Toilet Rebate Program (published Aug 28, 2026; checked 2026-12-14)", url: "https://water.utah.gov/one-last-flush-utah-retires-toilet-rebate-program/" },
+        { label: "Salt Lake City Public Utilities: Toilet rebate ending November 1, 2026 (checked 2026-12-14)", url: "https://www.slc.gov/utilities/toilet-rebate/" },
+        { label: "Slow The Flow: Toilet Replacement (program ended November 1, 2026; checked 2026-12-14)", url: "https://slowtheflow.org/toilet-replacement/" },
+        { label: "US EPA WaterSense: Residential toilets (checked 2026-12-14)", url: "https://www.epa.gov/watersense/residential-toilets" },
+      ],
+    },
+    localFaqs: [
+      {
+        question: "Is there a toilet rebate in Salt Lake City?",
+        answer: "Not anymore. The Utah Water Savers Toilet Replacement Program, which offered up to $150 per WaterSense toilet for up to two toilets per property, stopped taking applications on November 1, 2026, and the state says no exceptions will be granted. A new toilet can still cut your water bill: EPA says replacing old toilets can save the average family nearly 13,000 gallons a year.",
+      },
+      {
+        question: "How do I tell how old my toilet is?",
+        answer: "Salt Lake City Public Utilities suggests checking the underside of the tank lid or inside the tank for the date it was made. A toilet from before 1994 was made before federal low-flow standards, and EPA says older toilets can use as much as 6 gallons per flush, compared with 1.28 gallons or less for a WaterSense labeled model.",
+      },
+    ],
     services: {
       "clogged-toilet": {
         headline: "Clogged toilet help in Salt Lake City",
