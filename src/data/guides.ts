@@ -1616,7 +1616,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Sourced national price ranges for installing or replacing a toilet, what's included, the extras that change a quote, and how to get an accurate price.",
     readMinutes: 9,
-    updated: "2026-12-10",
+    updated: "2026-12-15",
     body: [],
     sections: [
       {
@@ -1663,7 +1663,17 @@ export const GUIDES: Guide[] = [
           "Short answer: if you're replacing an older, inefficient toilet, the water savings can cover a good part of the installation cost. EPA says that replacing old toilets with WaterSense labeled models can cut the water a family uses for toilets by 20 to 60 percent, nearly 13,000 gallons a year, and save more than $170 a year in water costs and $3,400 over the life of the toilets (EPA WaterSense, checked 2026-12-10).",
           "Why the savings are that large: EPA says toilets are the main source of water use in the home, nearly 30 percent of an average home's indoor water use, and older toilets can use as much as 6 gallons per flush. WaterSense labeled toilets use 1.28 gallons per flush or less, which is 20 percent less than the current federal standard of 1.6 gallons per flush, and they are independently certified for flushing performance as well as efficiency.",
           "Two money tips from the same EPA page: many utilities offer rebates or vouchers that lower the price of a WaterSense labeled toilet, so check with your water utility before you buy. And if the old toilet is only running or leaking, EPA notes most toilet leaks come from a worn flapper, an inexpensive part that's quick to replace. That can be cheaper than a new toilet.",
+          "In Utah, don't count on a rebate. The Utah Division of Water Resources says the statewide Utah Water Savers toilet replacement program, designed for homes built before 1994, closed to new applications on November 1, 2026, with no exceptions. Salt Lake City Public Utilities, which listed the rebate at up to $150 per toilet for up to two toilets per property, gives the same end date (both checked 2026-12-15). Budget the full installed price, and check your own water utility in case it runs a separate program.",
           "Our rough math: at EPA's figure of more than $170 a year, a mid-range installed price of around $600 (HomeGuide's national average, above) would take a few years to pay back on water alone. Your water rates, how old the toilet is and how many people use it change that a lot.",
+        ],
+      },
+      {
+        heading: "Home Depot toilet installation cost: what its own guide says",
+        paragraphs: [
+          "Short answer: The Home Depot's toilet installation cost guide says you can expect to pay a plumber $185 to $400 for labor, and $350 to $800 in total once you include a mid-range toilet. It says plumbers usually charge a flat rate or an hourly rate for the job, which takes about 1 to 3 hours (read 2026-12-15).",
+          "How that compares: Home Depot's labor range sits inside HomeGuide's $150-$450 for installation labor and close to Angi's $224-$533, and its $350-$800 total matches HomeGuide's toilet-plus-labor range exactly. In other words, a store-arranged install is priced like a typical plumber visit, not at a discount. Home Depot says its installers will install toilets you've already bought from it.",
+          "What moves a Home Depot quote: the guide lists the condition of the existing hardware (it says the most common reason a quote goes up is what the plumber finds under the old toilet, such as a compromised floor flange or a faulty shut-off valve), the type of toilet, local labor rates, and removal, haul-away and floor leveling. It also says many plumbing services now add separate line items for travel and logistics.",
+          "Our advice: before you pay, get the price in writing and ask the same questions you'd ask any plumber (see below): is haul-away included, are the wax ring, bolts and supply line included, and what happens to the price if the flange or valve needs replacing. Toilet prices on Home Depot's guide run from about $100 for a basic model to $3,000 or more for a smart toilet, so pick the toilet first.",
         ],
       },
       {
@@ -1716,6 +1726,16 @@ export const GUIDES: Guide[] = [
           "Angi puts professional toilet installation at about $224-$533, with most homeowners paying around $374 (2026). HomeGuide puts installation labor alone at $150-$450, or $350-$800 if the plumber supplies a standard toilet. Removing the old toilet, a broken flange or after-hours service adds to that, so ask for a flat written price.",
       },
       {
+        question: "How much does Home Depot charge to install a toilet?",
+        answer:
+          "The Home Depot's own cost guide puts plumber labor for a toilet installation at $185 to $400, or $350 to $800 including a mid-range toilet, for a job that takes about 1 to 3 hours. A damaged flange, a bad shut-off valve, haul-away and travel fees can raise the final price, so ask for a written quote that lists them.",
+      },
+      {
+        question: "Is there still a toilet rebate in Utah?",
+        answer:
+          "Not from the state. The Utah Division of Water Resources says the Utah Water Savers toilet replacement program, designed for homes built before 1994, closed to new applications on November 1, 2026, with no exceptions. Salt Lake City Public Utilities, which listed it at up to $150 per toilet, gives the same end date. Check your own water utility before you buy in case it offers something separate.",
+      },
+      {
         question: "Does toilet installation cost include removing the old toilet?",
         answer:
           "Not always. Removing and disposing of the old toilet adds $50-$200 according to both Angi and HomeGuide, while Angi's full replacement figure of about $275-$480 already includes removal. Ask whether removal, a new wax ring, closet bolts and a supply line are included before you compare quotes.",
@@ -1753,6 +1773,9 @@ export const GUIDES: Guide[] = [
     ],
     sources: [
       { label: "Angi: How much does toilet installation cost? (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
+      { label: "The Home Depot: Toilet Installation Cost Guide (labor $185-$400, $350-$800 with a mid-range toilet, 1-3 hours, quote factors; read 2026-12-15)", url: "https://www.homedepot.com/services/c/cost-install-toilet/55af3b94a" },
+      { label: "Utah Division of Water Resources: One Last Flush: Utah Retires Toilet Rebate Program (closed to new applications Nov 1, 2026; checked 2026-12-15)", url: "https://water.utah.gov/one-last-flush-utah-retires-toilet-rebate-program/" },
+      { label: "Salt Lake City Public Utilities: Toilet rebate ending November 1, 2026 (checked 2026-12-15)", url: "https://www.slc.gov/utilities/toilet-rebate/" },
       { label: "HomeGuide: How much does toilet installation cost? (installed cost by type, sealant wait, lifespan; checked 2026-12-01)", url: "https://homeguide.com/costs/toilet-installation-cost" },
       { label: "US EPA WaterSense: Residential toilets (water savings, 1.28 gpf, utility rebates; checked 2026-12-10)", url: "https://www.epa.gov/watersense/residential-toilets" },
     ],
