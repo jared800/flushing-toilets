@@ -1,20 +1,33 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 
 /**
  * Email signup for the free toilet fix checklist (site-checklist-enforcer 2026-11-27).
- * Posts to the Brevo form for list 22 "FlushingToilets - Toilet Fix Checklist";
+ * Posts to this site's own /api/signup (bot check added 2026-12-14: same-site origin,
+ * page-source field, honeypot, one-time ticket, 3 per IP per hour, 25 per day), which forwards the
+ * email server-side to the Brevo form for list 22 "FlushingToilets - Toilet Fix Checklist";
  * Brevo automation 6 sends the checklist (/toilet-fix-checklist) and two follow-ups.
  * Honeypot field email_address_check must stay empty. Fires GA4 sign_up on submit.
- * Without JavaScript the form posts to Brevo directly.
+ * Needs JavaScript: the one-time ticket is only issued after a real click or key press.
  */
-const BREVO_ACTION =
-  "https://b9efc0f0.sibforms.com/serve/MUIFAOFhMHu7-eeHLDk6McCQS9dFYIKiwqXBtQAZrOWM3dIe1YeDFhhj5bAXPOg1L0sBeJUtdsvyBS_dxaszSfMhUXHZPsKrLnJYNCfQ-dOa9fTIW1tf1h191UQ5WvxQG-YeqOVfL-A8SbBu18V4TVuhaMSb7YBE-Tap_PkQqAg_b4r34rqQqpak14Seeo5lVbRGtd38kvb3lg2ZdQ==";
+const SIGNUP_ACTION = "/api/signup";
 
 export function ChecklistSignup({ className = "" }: { className?: string }) {
-  const [state, setState] = useState<"idle" | "sending" | "done" | "error">(
+  const [state, setState] = useState<"idle" | "sending" | "done" | "error" | "failed">(
     "idle",
   );
+  const ticket = useRef<Promise<{ t: string; at: number }> | null>(null);
+
+  /** Asks for a one-time ticket, only after a real click, tap or key press in the box. */
+  function wantTicket(e: React.SyntheticEvent) {
+    if (!e.nativeEvent.isTrusted || navigator.webdriver || ticket.current) return;
+    const body = new FormData();
+    body.set("ticket", "new");
+    ticket.current = fetch(SIGNUP_ACTION, { method: "POST", body })
+      .then((r) => r.json())
+      .then((d: { t?: string }) => ({ t: d.t ?? "", at: Date.now() }))
+      .catch(() => ({ t: "", at: 0 }));
+  }
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -31,7 +44,19 @@ export function ChecklistSignup({ className = "" }: { className?: string }) {
     }
     setState("sending");
     try {
-      await fetch(BREVO_ACTION, { method: "POST", mode: "no-cors", body: data });
+      const got = await ticket.current;
+      ticket.current = null;
+      if (!got?.t) throw new Error("signup: no ticket");
+      // The server refuses tickets used within 3 seconds (a script, not a person).
+      await new Promise((r) => setTimeout(r, Math.max(0, 3500 - (Date.now() - got.at))));
+      data.set("tk", got.t);
+      data.set("src", window.location.href);
+      const res = await fetch(SIGNUP_ACTION, {
+        method: "POST",
+        headers: { accept: "application/json" },
+        body: data,
+      });
+      if (!res.ok) throw new Error(`signup ${res.status}`);
       (
         window as unknown as { gtag?: (...args: unknown[]) => void }
       ).gtag?.("event", "sign_up", {
@@ -40,7 +65,7 @@ export function ChecklistSignup({ className = "" }: { className?: string }) {
       });
       setState("done");
     } catch {
-      form.submit();
+      setState("failed");
     }
   }
 
@@ -65,8 +90,11 @@ export function ChecklistSignup({ className = "" }: { className?: string }) {
       ) : (
         <form
           method="POST"
-          action={BREVO_ACTION}
+          action={SIGNUP_ACTION}
           onSubmit={onSubmit}
+          onPointerDown={wantTicket}
+          onKeyDown={wantTicket}
+          onClick={wantTicket}
           className="mt-3 flex flex-wrap gap-2"
         >
           <label
@@ -100,6 +128,11 @@ export function ChecklistSignup({ className = "" }: { className?: string }) {
           >
             Send me the checklist
           </button>
+          {state === "failed" && (
+            <p role="alert" className="basis-full text-sm text-red-700">
+              That did not go through. Please try again.
+            </p>
+          )}
           {state === "error" && (
             <p role="alert" className="basis-full text-sm text-red-700">
               Please enter a valid email address.
