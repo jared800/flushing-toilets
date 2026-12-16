@@ -384,7 +384,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "The plunger technique most people get wrong, what to do when it fails, and the one product to keep away from your toilet.",
     readMinutes: 9,
-    updated: "2026-12-11",
+    updated: "2026-12-16",
     body: [],
     sections: [
       {
@@ -491,6 +491,19 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Unclogging a low-flow toilet",
+        paragraphs: [
+          "Short answer: unclog a low-flow toilet the same way as any other, with a flange plunger and then a closet auger, but expect less water in the bowl to work with. Add water from a bucket so the plunger cup is covered, because it is the water, not air, that pushes the clog through.",
+          "Why some low-flow toilets clog: the EPA's WaterSense program says the \"low-flow\" toilets of the 1990s were sometimes associated with performance problems such as needing to flush twice. Federal law now caps new toilets at 1.6 gallons per flush, and WaterSense labeled models use 1.28 gallons or less while giving equal or better performance, because EPA added a test of how well a toilet clears waste from the bowl. That performance test has since been written into the national plumbing standard (ASME A112.19.2/CSA B45.1).",
+          "So if a newer WaterSense toilet clogs, look at what is being flushed or at the drain line first. If it's an early 1990s low-flow model that clogs every week, the fixture itself may be the problem, and replacing it can cost less than repeated plumber visits.",
+        ],
+        steps: [
+          "Find the flush volume: look for a gallons-per-flush (gpf) marking on the toilet. 1.6 gpf is the federal maximum; 1.28 gpf or less with a WaterSense label means it passed EPA's flush-performance test.",
+          "Plunge with the bowl topped up: add water until the flange cup is covered, set the seal with a slow first push, then 10 to 15 firm strokes.",
+          "If an old low-flow toilet keeps clogging, compare the cost of a new WaterSense toilet in our toilet installation cost guide before booking another drain call.",
+        ],
+      },
+      {
         heading: "What a plumber charges if you can't clear it",
         paragraphs: [
           "HomeGuide puts the typical plumber cost to unclog a toilet at $100 to $275, and notes that the price goes up when the clog is further down the sewer line and needs bigger equipment. Most plumbers also have a minimum call-out charge, which HomeGuide lists at $50 to $200.",
@@ -499,6 +512,16 @@ export const GUIDES: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "How do you unclog a low-flow toilet?",
+        answer:
+          "The same way as any toilet: stop flushing, add water from a bucket until the plunger cup is covered, then use a flange plunger, one slow push to set the seal and 10 to 15 firm strokes. If that fails twice, use a closet auger. Low-flow bowls hold less water, so topping up the bowl is the step people miss.",
+      },
+      {
+        question: "Do low-flow toilets clog more often?",
+        answer:
+          "Older ones can. EPA's WaterSense program says the low-flow toilets of the 1990s were sometimes associated with performance problems such as needing a double flush. Modern WaterSense labeled toilets use 1.28 gallons per flush or less and are independently certified for flush performance, and that performance test is now part of the national plumbing standard. A newer toilet that clogs often usually points to what is being flushed or to the drain line.",
+      },
       {
         question: "Does baking soda and vinegar unclog a toilet?",
         answer:
@@ -591,6 +614,7 @@ export const GUIDES: Guide[] = [
       { label: "Poison Control (National Capital Poison Center): What's in drain cleaner (acids and alkalis, splashback burns, baking soda and vinegar; checked 2026-12-11)", url: "https://www.poison.org/articles/whats-in-drain-cleaner" },
       { label: "HomeGuide: Toilet repair cost (2024; unclog $100-$275, fixed price about $220 for simple jobs, call-out $50-$200; written June 26, 2024; checked 2026-12-04)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "HomeGuide: Drain cleaning cost (plungers for clogs near the drain inlet, manual snake vs power auger, main line $175-$800, average $200-$500, multiple backed-up drains signal a main line stoppage; DIY tool prices: plunger $4-$20, toilet auger $10-$50, liquid cleaner $5-$70, snake rental $30-$80/day; after-hours rates often 2-3x; written Dec 19, 2025; checked 2026-12-04)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
+      { label: "EPA WaterSense: Residential toilets (1.28 gpf or less vs 1.6 gpf federal standard, older toilets up to 6 gpf, 1990s low-flow performance issues, flush-performance test now in ASME A112.19.2/CSA B45.1; checked 2026-12-16)", url: "https://www.epa.gov/watersense/residential-toilets" },
     ],
   },
   {
