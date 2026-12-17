@@ -973,7 +973,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Four different faults look identical on the floor. Ten minutes with paper towel tells you which one you have.",
     readMinutes: 7,
-    updated: "2026-12-12",
+    updated: "2026-12-17",
     body: [],
     sections: [
       {
@@ -1031,6 +1031,19 @@ export const GUIDES: Guide[] = [
           "Press the ring onto the horn outlet on the bottom of the bowl, set the bowl in place, and use your body weight to compress the ring.",
           "Twist the bowl slightly to spread the wax, and make sure the toilet sits level before you tighten anything (Danco). Don't lift or reposition it once the wax is compressed.",
           "Tighten the flange bolts carefully, alternating sides, so you don't crack the bowl. Then turn the water on and check the base for leaks.",
+        ],
+      },
+      {
+        heading: "Will insurance cover water damage from a leaking toilet base?",
+        paragraphs: [
+          "Short answer: often not, if the leak has been going on for a while. Home insurance is built for sudden, accidental water damage, and a wax ring that has been seeping under the toilet for weeks is the textbook gradual leak that most policies exclude. A supply line that bursts and floods the bathroom is the kind of event that is usually covered, if you report it quickly.",
+          "Washington State's Office of the Insurance Commissioner, a state regulator, explains the split in plain terms: policies often cover sudden, accidental water damage, such as a water supply line bursting beneath a sink, but most don't cover gradual leaks that have continued for long, even if you had no way of knowing they started. Its examples include a leaky pipe under the floor and damage that develops over more than a couple of days; insurers treat those as maintenance problems. It adds that insurance won't cover water damage if you delay repairs, and that mold coverage is usually limited to mold from a covered loss.",
+          "The Insurance Information Institute lists accidental discharge or overflow of water from within a plumbing system or household appliance among the perils standard homeowners policies cover, and says standard policies do not cover gradual wear and tear or mold, with insurers increasingly denying claims over neglected maintenance. Policies differ, so your own policy wording decides; the practical lesson is to fix a base leak the week you find it.",
+        ],
+        steps: [
+          "Stop the water first: turn off the shut-off valve behind the toilet and stop using it.",
+          "Photograph the floor, the base and any stain on the ceiling below before anything is cleaned up or removed.",
+          "If water poured out suddenly (a burst supply line or an overflow), call your insurer promptly and follow its instructions for repairs; if it is a slow seep from the wax ring, budget for the repair yourself and get it fixed quickly so the damage stops growing.",
         ],
       },
       {
@@ -1092,12 +1105,24 @@ export const GUIDES: Guide[] = [
         answer:
           "New tile raises the floor, so the flange often ends up below the finished surface. Danco says a flange below floor level usually needs an extra-thick wax ring, and Fluidmaster's seal kit instructions treat more than 1/4 inch below the floor as its own case and say a flange more than 1/2 inch below needs a flange extender. Measure the gap before you buy.",
       },
+      {
+        question: "Does homeowners insurance cover a toilet leaking at the base?",
+        answer:
+          "Usually not if it is a slow leak. Washington State's insurance regulator says most homeowners policies don't cover gradual leaks that have continued for long, even if you didn't know they started, and treats damage that develops over more than a couple of days as a maintenance problem. A failing wax ring that seeps a little with every flush fits that description. Read your own policy, and fix the seal promptly so the damage doesn't keep growing.",
+      },
+      {
+        question: "Is a burst toilet supply line covered by insurance?",
+        answer:
+          "Often, yes. A supply line that suddenly bursts is the kind of sudden, accidental water damage home insurance is meant for; Washington State's insurance regulator gives a burst supply line under a sink as an example, and the Insurance Information Institute lists accidental discharge of water from a plumbing system as a covered peril. Report it to your insurer quickly and follow its repair instructions. Replacing an old rubber hose with a braided stainless line ahead of time is cheap insurance of its own.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Toilet repair cost (2024; wax ring, flange, reseat, tank and flapper prices; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "Danco: How to choose the right toilet wax ring size (standard vs extra-thick by flange height, 3- or 4-inch rings, one-time use, wax-free for heated floors, set level before tightening; checked 2026-12-12)", url: "https://www.danco.com/news/determine-wax-ring-size-toilet/" },
       { label: "Fluidmaster 7530 toilet seal kit instructions (flange above, even with or up to 1/4 in below, more than 1/4 in below; flange extender required beyond 1/2 in; checked 2026-12-12)", url: "https://www.fluidmaster.com/wp-content/uploads/2020/08/7-1338_Grev3_7530_Instr_060319_web.pdf" },
       { label: "Fluidmaster 7513 extra-thick wax ring: instruction sheet (wax at least 70°F, compress with body weight, twist slightly, tighten bolts carefully) and product page (40% more wax for tall flooring; checked 2026-12-12)", url: "https://www.fluidmaster.com/wp-content/uploads/2016/12/7513_installation_instructions_english.pdf" },
+      { label: "Washington State Office of the Insurance Commissioner: Leaks, water damage, and mold (sudden and accidental vs gradual leaks, burst supply line example, damage over more than a couple of days treated as maintenance, delayed repairs, limited mold coverage; checked 2026-12-17)", url: "https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold" },
+      { label: "Insurance Information Institute: Which disasters are covered by homeowners insurance? (accidental discharge or overflow of water from plumbing or a household appliance is a covered peril; gradual wear and tear and mold excluded; checked 2026-12-17)", url: "https://www-legacy.iii.org/article/which-disasters-are-covered-by-homeowners-insurance" },
     ],
   },
   {
