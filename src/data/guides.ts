@@ -626,7 +626,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "A running toilet is almost always one of three cheap parts. Here's the test that tells you which, in fifteen minutes.",
     readMinutes: 8,
-    updated: "2026-12-13",
+    updated: "2026-12-18",
     body: [],
     sections: [
       {
@@ -696,6 +696,19 @@ export const GUIDES: Guide[] = [
           "Go slowly: Fluidmaster says 8 turns of the screw moves the float about 1/2 inch.",
           "Flush again and check that the water stops about 1/2 inch below the top of the overflow pipe.",
           "Clip the refill tube to the overflow pipe so it sprays into the pipe from above, with a slight arch, and leave about 1/2 inch of slack in the flapper chain.",
+        ],
+      },
+      {
+        heading: "Why your toilet runs for a few seconds every 15 minutes (ghost flushing)",
+        paragraphs: [
+          "Short answer: a toilet that kicks on by itself every 15 to 30 minutes is doing what Korky calls 'ghost flushing.' Even though the fill valve is the part you hear, the valve is usually doing its job\u2014a worn flapper or flush-valve seal is letting water slowly seep from the tank into the bowl until the float drops far enough to trigger a short refill.",
+          "If you do not have food coloring on hand for the dye test, Korky recommends a simple pencil-line tank test that confirms a slow flapper or seal leak without buying anything.",
+        ],
+        steps: [
+          "Flush the toilet and let the tank refill completely.",
+          "Mark the standing water level on the inside wall of the tank with a pencil.",
+          "Turn the water supply valve behind the toilet clockwise to shut off the water, and wait at least 25 minutes.",
+          "Check the line. If the water dropped below your pencil mark, leave the supply off for a couple of hours to see where it stops\u2014if it stops down at the flapper or flush-valve seal, replace that seal rather than the fill valve.",
         ],
       },
       {
@@ -796,6 +809,14 @@ export const GUIDES: Guide[] = [
         answer:
           "They can contribute. Fluidmaster warns that in-tank drop-in cleaners containing bleach or chlorine can damage tank components and may cause flooding, and HomeGuide says harsh in-tank cleaners can wear out a flapper in under a year. If your toilet started running after you began using tablets, check the flapper first.",
       },
+      {
+        question: "What is ghost flushing and why does my toilet refill on its own?",
+        answer: "Ghost flushing is when a toilet briefly refills on its own without anyone touching the handle. Korky notes that while you hear the fill valve turn on, the usual culprit is a worn flapper or flush-valve seal slowly leaking tank water into the bowl until the float drops and triggers a refill.",
+      },
+      {
+        question: "How can I test for a leaking toilet flapper without food coloring?",
+        answer: "Use Korky's pencil-line test: flush and let the tank fill, mark the water level inside the tank with a pencil, shut off the water supply valve behind the toilet, and wait at least 25 minutes. If the water drops below the mark, the flapper or flush-valve seal is leaking.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
@@ -803,6 +824,8 @@ export const GUIDES: Guide[] = [
       { label: "HomeGuide: Toilet repair cost (written June 26, 2024; checked 2026-12-06)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "Fluidmaster 400A fill valve installation instructions (water level 1/2 in below overflow pipe, C.L. mark 1 in above, 8 turns = 1/2 in, refill tube not down the overflow, valve cycling = tank losing water, debris and seal, no bleach/chlorine drop-ins, supply connector over 5 years; checked 2026-12-13)", url: "https://www.fluidmaster.com/wp-content/uploads/2016/12/400a_installation_instructions_english.pdf" },
       { label: "Fluidmaster 400A quick install guide (top of valve about 3 in above overflow pipe; water about 1/2 in below; checked 2026-12-13)", url: "https://www.fluidmaster.com/wp-content/uploads/2017/12/400A_Instructions_Booklet_FM91623_Grev4_ENGLISH_122017_HR.pdf" },
+      { label: "Korky: How to Fix Toilet Flushing on Its Own (Ghost Flushing; checked 2026-12-18)", url: "https://www.korky.com/toilet-repair-help/how-to-stop-ghost-flushing" },
+      { label: "Korky: How to Fix a Running Toilet (pencil-line tank leak test; checked 2026-12-18)", url: "https://www.korky.com/toilet-repair-help/running-toilet" },
     ],
   },
   {
