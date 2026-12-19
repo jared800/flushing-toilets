@@ -27,6 +27,8 @@ export type MetroContent = {
     links?: { label: string; guideSlug: string }[];
     sources: { label: string; url: string }[];
   };
+  /** Optional second sourced local section (city hub page only). */
+  localGuide2?: MetroContent["localGuide"];
   /** Extra city FAQs; appended to the generic city FAQs (and FAQPage schema). */
   localFaqs?: { question: string; answer: string }[];
 };
@@ -540,7 +542,81 @@ export const METRO_CONTENT: MetroContent[] = [
         question: "How do I tell how old my toilet is?",
         answer: "Salt Lake City Public Utilities suggests checking the underside of the tank lid or inside the tank for the date it was made. A toilet from before 1994 was made before federal low-flow standards, and EPA says older toilets can use as much as 6 gallons per flush, compared with 1.28 gallons or less for a WaterSense labeled model.",
       },
+      {
+        question: "Who is responsible for the sewer lateral in Salt Lake City?",
+        answer: "The property owner. Salt Lake City Code defines a sewer lateral as a building sewer owned by the user, says all building sewers, including the connection to the public sewer, shall be maintained by the property owner, and says each owner will bear and pay for the maintenance and repair of their building or lateral sewer. The city maintains the public sewer mains in the public way, except building sewers.",
+      },
+      {
+        question: "How do I know if a backed-up toilet is a sewer line problem?",
+        answer: "Watch the other drains. If flushing the toilet pushes water up into a basement floor drain, tub or shower, or more than one drain backs up at the same time, the blockage is usually in the main drain line rather than the toilet. Stop using water and have the line checked; in Salt Lake City the property owner is responsible for the sewer lateral.",
+      },
     ],
+    localGuide2: {
+      "id": "sewer-lateral",
+      "heading": "Toilet backing up along with other drains? Who pays for the sewer line in Salt Lake City",
+      "paragraphs": [
+        "Short answer: in Salt Lake City, the property owner is responsible for the sewer lateral, the pipe that carries wastewater from the house to the public sewer main. City code defines a sewer lateral as \"a building sewer owned by the user\" and says all building sewers, including the connection to the public sewer, \"shall be maintained by the property owner.\" The city maintains the public mains in the street, except building sewers.",
+        "That matters when a toilet problem is really a sewer line problem. If flushing the toilet sends water up into a basement floor drain, tub or shower, or more than one drain backs up at once, the blockage is usually in the main drain line rather than the toilet itself, and plunging the toilet again will not fix it. Stop using water and have the line checked.",
+        "Older Salt Lake City neighborhoods still have original clay or cast-iron sewer laterals, and mature trees can send roots into clay pipe. A plumber can usually tell you whether the clog is in the toilet, the branch line or the lateral, and a camera inspection shows roots, bellies or breaks before anyone digs."
+      ],
+      "table": {
+        "head": [
+          "Question",
+          "What Salt Lake City code says",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Who owns the sewer lateral?",
+            "\"A sewer lateral is a building sewer owned by the user.\"",
+            "SLC Code 17.32.110"
+          ],
+          [
+            "Who maintains it?",
+            "\"All building sewers, including the connection to the POTW sewer, shall be maintained by the property owner.\"",
+            "SLC Code 17.48.190"
+          ],
+          [
+            "Who pays for repairs?",
+            "\"Each owner will bear and pay for the maintenance and repair of such owner's building or lateral sewer.\"",
+            "SLC Code 17.48.030"
+          ],
+          [
+            "Who maintains the public main?",
+            "\"All POTW mains, sewers and pipelines located within the public way, except building sewers, shall be maintained by the POTW.\"",
+            "SLC Code 17.40.050"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "label": "Sewer backup vs. toilet clog: how to tell",
+          "guideSlug": "sewer-backup-vs-clog"
+        },
+        {
+          "label": "Why your toilet keeps clogging",
+          "guideSlug": "why-toilet-keeps-clogging"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Salt Lake City Code 17.32.110: Building or sewer lateral (checked 2026-12-19)",
+          "url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-58497"
+        },
+        {
+          "label": "Salt Lake City Code 17.48.190: Maintenance responsibility (checked 2026-12-19)",
+          "url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-58969"
+        },
+        {
+          "label": "Salt Lake City Code 17.48.030: Separate connection for each premises (checked 2026-12-19)",
+          "url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-58937"
+        },
+        {
+          "label": "Salt Lake City Code 17.40.050: Maintenance of sewers (checked 2026-12-19)",
+          "url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-58828"
+        }
+      ]
+    },
     services: {
       "clogged-toilet": {
         headline: "Clogged toilet help in Salt Lake City",

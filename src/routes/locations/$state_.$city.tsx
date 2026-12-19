@@ -222,6 +222,81 @@ function CityPage() {
             </section>
           )}
 
+          {metro?.localGuide2 && (
+            <section
+              id={metro.localGuide2.id}
+              className="rounded-xl border border-border bg-surface p-5 shadow-sm"
+            >
+              <h2 className="font-display text-xl font-semibold text-harbor">
+                {metro.localGuide2.heading}
+              </h2>
+              {metro.localGuide2.paragraphs.map((para) => (
+                <p key={para.slice(0, 40)} className="mt-3 leading-relaxed text-fg">
+                  {para}
+                </p>
+              ))}
+              {metro.localGuide2.table && (
+                <div className="mt-4 overflow-x-auto">
+                  <table className="w-full text-left text-sm">
+                    <thead>
+                      <tr>
+                        {metro.localGuide2.table.head.map((h) => (
+                          <th key={h} className="border-b border-border py-2 pr-3 font-semibold text-harbor">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {metro.localGuide2.table.rows.map((row) => (
+                        <tr key={row[0]}>
+                          {row.map((cell, i) => (
+                            <td key={i} className="border-b border-border py-2 pr-3 align-top text-fg-muted">
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {metro.localGuide2.links && metro.localGuide2.links.length > 0 && (
+                <p className="mt-4 text-sm">
+                  {metro.localGuide2.links.map((l, i) => (
+                    <span key={l.guideSlug}>
+                      {i > 0 && " · "}
+                      <Link
+                        to="/guides/$slug"
+                        params={{ slug: l.guideSlug }}
+                        className="font-semibold text-stream hover:underline"
+                      >
+                        {l.label}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              )}
+              <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-fg-subtle">
+                Sources
+              </p>
+              <ul className="mt-2 space-y-1">
+                {metro.localGuide2.sources.map((s) => (
+                  <li key={s.url} className="text-xs text-fg-muted">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:underline"
+                    >
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {/* City pages are the only pages earning impressions, and until
               2026-08-11 none of them linked to the diagnostic. */}
           <Link

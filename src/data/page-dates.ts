@@ -29,7 +29,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/locations/utah/ogden": "2026-10-25",
   "/locations/utah/orem": "2026-10-25",
   "/locations/utah/provo": "2026-10-25",
-  "/locations/utah/salt-lake-city": "2026-12-14",
+  "/locations/utah/salt-lake-city": "2026-12-19",
   "/locations/utah/sandy": "2026-10-25",
   "/locations/utah/west-jordan": "2026-10-25",
   "/privacy": "2026-10-22",
