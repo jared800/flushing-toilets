@@ -1688,7 +1688,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Sourced national price ranges for installing or replacing a toilet, what's included, the extras that change a quote, and how to get an accurate price.",
     readMinutes: 9,
-    updated: "2026-12-15",
+    updated: "2026-12-20",
     body: [],
     sections: [
       {
@@ -1770,6 +1770,14 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "What standard toilet installation covers — and rough-in checks before you buy",
+        paragraphs: [
+          "Manufacturer installation programs draw a clear line between a basic swap and extra plumbing work. Kohler's Install Services price guide defines standard one- and two-piece toilet installation as installing the parts in the box plus a customer-supplied non-bidet seat, removing and hauling away the old toilet (a $50-$200 value), and installing a wax ring plus a water supply line and shutoff valve if needed.",
+          "What sits outside a standard install quote—and adds extra labor—is any work that modifies your bathroom space: cutting drywall, removing tile, replacing or moving pipes or the water supply line, relocating the toilet to another spot, or adding a valve or plumbing not already present.",
+          "Before you buy a replacement toilet or book an installer, verify your rough-in so the new fixture actually fits the drain without moving pipes. Kohler's Toilet Buying Guide says to measure a floor-mount rough-in from the finished wall—not the baseboard—to the floor bolts attaching the toilet. Twelve inches is the most common rough-in, while 10-inch and 14-inch rough-ins also exist. For wall-hung toilets, measure between the wall studs so the in-wall tank matches either 2x4 or 2x6 framing.",
+        ],
+      },
+      {
         heading: "Repair instead of replace?",
         paragraphs: [
           "If the toilet is running, leaking at the base, or the handle is loose, you may not need a new one. HomeGuide puts typical toilet repair at $130-$300 for parts and labor. Our repair-or-replace guide explains how to decide.",
@@ -1842,6 +1850,16 @@ export const GUIDES: Guide[] = [
         answer:
           "Many homeowners do. It's mostly lifting, leveling and making a good seal. The risks are a cracked bowl from overtightened bolts, a wax ring that doesn't seal, and a seized shut-off valve that breaks. If the flange is damaged or the floor is soft, call a plumber.",
       },
+      {
+        question: "What is usually included in a standard toilet installation?",
+        answer:
+          "Kohler's Install Services guide defines standard one- and two-piece toilet installation as assembling and setting the parts in the box (plus a customer-supplied standard seat), removing and hauling away the old toilet (typically a $50-$200 value), setting a wax ring, and installing a supply line and shutoff valve if needed. Cutting drywall, removing tile, moving pipes or relocating the toilet cost extra.",
+      },
+      {
+        question: "How do I measure my toilet rough-in before buying a replacement?",
+        answer:
+          "Per Kohler's Toilet Buying Guide, measure straight from the finished wall—not the baseboard—to the center of the floor bolts that hold the toilet down. Twelve inches is the most common rough-in, though 10-inch and 14-inch rough-ins also exist. Buying the wrong rough-in prevents a straightforward swap.",
+      },
     ],
     sources: [
       { label: "Angi: How much does toilet installation cost? (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
@@ -1850,6 +1868,8 @@ export const GUIDES: Guide[] = [
       { label: "Salt Lake City Public Utilities: Toilet rebate ending November 1, 2026 (checked 2026-12-15)", url: "https://www.slc.gov/utilities/toilet-rebate/" },
       { label: "HomeGuide: How much does toilet installation cost? (installed cost by type, sealant wait, lifespan; checked 2026-12-01)", url: "https://homeguide.com/costs/toilet-installation-cost" },
       { label: "US EPA WaterSense: Residential toilets (water savings, 1.28 gpf, utility rebates; checked 2026-12-10)", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "Kohler Install Services: Toilets & Faucets Price Guide (standard one- and two-piece toilet install inclusions vs. space-modification exclusions; checked 2026-12-20)", url: "https://www.kohler.com/en/services/installation-services/toilets-faucets-price-guide" },
+      { label: "Kohler Toilet Buying Guide (measuring floor-mount rough-in from finished wall not baseboard: 10, 12, 14 in; wall-hung 2x4 vs. 2x6 studs; checked 2026-12-20)", url: "https://www.kohler.com/en/inspiration/buying-guides/toilets-buying-guide" },
     ],
   },
 ];
