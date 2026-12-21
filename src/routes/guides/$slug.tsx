@@ -142,6 +142,49 @@ function GuidePage() {
                     {p}
                   </p>
                 ))}
+                {section.table && (
+                  <div className="overflow-x-auto pt-1">
+                    <table className="w-full text-left text-sm">
+                      <thead>
+                        <tr>
+                          {section.table.head.map((h) => (
+                            <th key={h} className="border-b border-border py-2 pr-3 font-semibold text-harbor">
+                              {h}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row[0]}>
+                            {row.map((cell, ci) => (
+                              <td key={ci} className="border-b border-border py-2 pr-3 align-top text-fg-muted">
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {section.links && section.links.length > 0 && (
+                  <p className="text-base leading-relaxed text-fg-muted">
+                    Related guides:{" "}
+                    {section.links.map((l, li) => (
+                      <span key={l.guideSlug}>
+                        {li > 0 && " · "}
+                        <Link
+                          to="/guides/$slug"
+                          params={{ slug: l.guideSlug }}
+                          className="font-semibold text-stream hover:underline"
+                        >
+                          {l.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
                 {section.steps && (
                   <ol className="space-y-2 pt-1">
                     {section.steps.map((s, i) => (

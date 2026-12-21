@@ -3,6 +3,10 @@ export type GuideSection = {
   paragraphs: string[];
   /** Optional ordered steps rendered as a numbered list under the heading. */
   steps?: string[];
+  /** Optional comparison table rendered under the paragraphs. */
+  table?: { head: string[]; rows: string[][] };
+  /** Optional links to related guides rendered under the section. */
+  links?: { label: string; guideSlug: string }[];
 };
 
 export type GuideFaq = { question: string; answer: string };
@@ -1518,7 +1522,7 @@ export const GUIDES: Guide[] = [
     answer:
       "If a toilet is overflowing, lift the tank lid and push the flapper down to stop water entering the bowl, then turn the shut-off valve behind the toilet clockwise. Don't flush again. Once the water stops, clear the clog with a flange plunger. If other drains are backing up too, call a plumber.",
     readMinutes: 4,
-    updated: "2026-11-26",
+    updated: "2026-12-21",
     body: [],
     sections: [
       {
@@ -1543,6 +1547,29 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "If the tub, shower or a floor drain backs up when the toilet overflows, the blockage is in the main sewer line. Stop using water in the whole house and call a plumber. Plunging won't fix a main line.",
           "If water has soaked into the floor or is coming through a ceiling below, dry it fast and check for damage. Water that sits under flooring causes rot and mould.",
+        ],
+      },
+      {
+        heading: "Sewage or dirty water on the floor? How to clean up safely after an overflow",
+        paragraphs: [
+          "Short answer: if the water that overflowed came from the bowl, or other drains backed up too, treat it as sewage. The Massachusetts Department of Public Health says that in any flood cleanup, regardless of the source, you should assume pathogens are present. Wear protective gloves, eyewear and boots, keep sewage off your face and eyes, and cover cuts and scrapes.",
+          "Remove standing water with pumps, a wet vac or mopping, then use dehumidifiers and ventilation to dry the area. Wash affected surfaces with a detergent solution to remove sewage contamination, then disinfect and let them dry. For disinfection, the state says surfaces should first be washed with warm soapy water and rinsed; a household bleach solution made with one quarter cup of household bleach to one gallon of water is an effective disinfectant, and bleach should never be used undiluted.",
+          "Throw away anything porous that sewage soaked and that can't be properly cleaned. The state's guide lists food, cosmetics, medicines, stuffed animals, toys, mattresses and pillows, upholstered couches and chairs, carpet padding and cardboard as items to always discard, and foam rubber, large carpets, and books and paper products as items to usually discard. If other drains backed up along with the toilet, the blockage may be in the main line, which is covered in the sewer backup vs. toilet clog guide linked below.",
+        ],
+        table: {
+          head: ["Cleanup step", "What the Massachusetts Department of Public Health advises"],
+          rows: [
+            ["Protect yourself", "Wear protective gloves, eyewear and boots; avoid contact with sewage, especially face and eyes; protect cuts and scrapes."],
+            ["Remove water and dry", "Remove excess water with pumps, wet vacs or mopping; use dehumidifiers and ventilation when available."],
+            ["Clean, then disinfect", "Wash with a detergent solution, then disinfect and let dry. Wash with warm soapy water and rinse before applying disinfectant."],
+            ["Bleach mix", "One quarter cup of household bleach to one gallon of water; never use bleach undiluted."],
+            ["Always discard", "Food, cosmetics, medicines, stuffed animals, toys, mattresses and pillows, upholstered furniture, carpet padding, cardboard."],
+            ["Usually discard", "Foam rubber, large carpets, books and paper products."],
+          ],
+        },
+        links: [
+          { label: "Sewer backup vs. toilet clog: how to tell", guideSlug: "sewer-backup-vs-clog" },
+          { label: "How to unclog a toilet", guideSlug: "how-to-unclog-a-toilet" },
         ],
       },
       {
@@ -1584,6 +1611,16 @@ export const GUIDES: Guide[] = [
           "Don't force it, because an old valve can snap or start leaking. Keep the flapper pushed closed, then shut off the main water valve to the house. Once the emergency is over, have the valve replaced: HomeGuide puts a simple toilet valve replacement at $70 to $150, and the valve part itself at $12 to $60.",
       },
       {
+        question: "How do I disinfect a floor after a toilet overflowed with sewage?",
+        answer:
+          "The Massachusetts Department of Public Health advises removing standing water, washing surfaces with a detergent solution, then disinfecting and letting them dry. Wash with warm soapy water and rinse before disinfecting. A household bleach solution of one quarter cup of bleach to one gallon of water is an effective disinfectant; never use bleach undiluted. Wear gloves, eyewear and boots.",
+      },
+      {
+        question: "What should I throw away after sewage from an overflowing toilet soaked it?",
+        answer:
+          "The Massachusetts guide lists food, cosmetics, medicines, stuffed animals, toys, mattresses and pillows, upholstered couches and chairs, carpet padding and cardboard as items to always discard after sewage contamination, and foam rubber, large carpets, and books and paper products as items to usually discard. Assume anything sewage touched is contaminated.",
+      },
+      {
         question: "Why does my toilet tank keep running and overflow into the bowl?",
         answer:
           "If the bowl isn't clogged but water keeps coming, the float or fill valve is usually set too high or stuck. Lift the float to stop the flow, then adjust or replace it. HomeGuide lists replacing a tank float ball and rod at about $110 with a plumber, and a fill valve replacement at $70 to $150.",
@@ -1591,6 +1628,7 @@ export const GUIDES: Guide[] = [
     ],
     sources: [
       { label: "HomeGuide: Toilet repair cost (June 26, 2024; unclog $100-$275, $50-$200 minimum call-out, valve replacement $70-$150, valve part $12-$60, float ball and rod about $110; checked 2026-11-26)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Massachusetts Department of Public Health: Flooding and Sewage Back-ups Home Care Guide (assume pathogens present; protective gear; remove water and dry; wash with detergent then disinfect; bleach mix of one quarter cup per gallon of water; items to discard; checked 2026-12-21)", url: "https://www.mass.gov/guides/flooding-and-sewage-back-ups-home-care-guide" },
     ],
   },
   {
