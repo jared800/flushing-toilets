@@ -1000,7 +1000,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Four different faults look identical on the floor. Ten minutes with paper towel tells you which one you have.",
     readMinutes: 7,
-    updated: "2026-12-17",
+    updated: "2026-12-22",
     body: [],
     sections: [
       {
@@ -1074,6 +1074,27 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Just installed a toilet and it leaks at the base when flushed? American Standard's three causes",
+        paragraphs: [
+          "Short answer: if a newly installed toilet leaks around the base when you flush, American Standard says the most common cause is a toilet flange that is not level at the floor, which keeps the toilet from sealing properly. The other two causes it lists are a wax ring that did not make a proper seal, and a possible hairline fracture in the ceramic bowl.",
+          "For a flange problem, American Standard says to uninstall the bowl and inspect the flange; if the flange is damaged, it needs to be replaced or repaired before the toilet is reinstalled. For a wax ring that did not seal, it says to uninstall the toilet and install a new wax ring, pressing it firmly against the bottom of the bowl, then seat the bowl down onto the floor against the flange and apply even pressure, in a slight rocking motion, until the toilet is seated level against the floor. A hairline fracture in the bowl cannot be repaired, so the toilet has to be removed and replaced.",
+          "That last cause is easy to miss, because a cracked bowl can leak like a failed seal. Before you buy another wax ring, dry the bowl and look closely around the base and the trap for a thin crack. If the toilet rocks when you push it, see the rocking section above, because movement loosens the seal.",
+        ],
+        table: {
+          head: ["American Standard cause", "What American Standard says to do"],
+          rows: [
+            ["Flange not level at the floor (most common)", "Uninstall the bowl and inspect the flange. If it is damaged, replace or repair it before reinstalling the toilet."],
+            ["Wax ring did not make a proper seal", "Uninstall the toilet and install a new wax ring, pressed firmly against the bottom of the bowl."],
+            ["Seating the toilet", "Seat the bowl down onto the floor against the flange, applying even pressure in a slight rocking motion until it is seated level against the floor."],
+            ["Hairline fracture in the ceramic bowl", "Cannot be repaired; the toilet must be removed and replaced."],
+          ],
+        },
+        links: [
+          { label: "Toilet leaking from the tank", guideSlug: "toilet-leaking-from-tank" },
+          { label: "When to replace vs. repair a toilet", guideSlug: "when-to-replace-vs-repair" },
+        ],
+      },
+      {
         heading: "What fixing the seal costs",
         paragraphs: [
           "Water at the base usually means the wax ring under the toilet has failed. HomeGuide puts the cost to have a plumber pull the toilet, replace the wax ring and reseat it at around $230. Doing it yourself, a flange kit, wax ring and spacers run about $10 to $50.",
@@ -1142,6 +1163,16 @@ export const GUIDES: Guide[] = [
         answer:
           "Often, yes. A supply line that suddenly bursts is the kind of sudden, accidental water damage home insurance is meant for; Washington State's insurance regulator gives a burst supply line under a sink as an example, and the Insurance Information Institute lists accidental discharge of water from a plumbing system as a covered peril. Report it to your insurer quickly and follow its repair instructions. Replacing an old rubber hose with a braided stainless line ahead of time is cheap insurance of its own.",
       },
+      {
+        question: "Why is my newly installed toilet leaking around the base when I flush?",
+        answer:
+          "American Standard says the most common cause is a toilet flange that is not level at the floor, so the toilet cannot seal properly. It also lists a wax ring that did not make a proper seal, and a possible hairline fracture in the ceramic bowl. Pull the toilet, inspect the flange and bowl, and reseat it on a new wax ring.",
+      },
+      {
+        question: "Can a cracked toilet bowl cause a leak at the base?",
+        answer:
+          "Yes. American Standard lists a possible hairline fracture in the ceramic bowl as one cause of leaking around the base of a toilet, and says this cannot be repaired: the toilet has to be removed and replaced. Check the bowl for a thin crack before replacing the wax ring again.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Toilet repair cost (2024; wax ring, flange, reseat, tank and flapper prices; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
@@ -1150,6 +1181,7 @@ export const GUIDES: Guide[] = [
       { label: "Fluidmaster 7513 extra-thick wax ring: instruction sheet (wax at least 70°F, compress with body weight, twist slightly, tighten bolts carefully) and product page (40% more wax for tall flooring; checked 2026-12-12)", url: "https://www.fluidmaster.com/wp-content/uploads/2016/12/7513_installation_instructions_english.pdf" },
       { label: "Washington State Office of the Insurance Commissioner: Leaks, water damage, and mold (sudden and accidental vs gradual leaks, burst supply line example, damage over more than a couple of days treated as maintenance, delayed repairs, limited mold coverage; checked 2026-12-17)", url: "https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold" },
       { label: "Insurance Information Institute: Which disasters are covered by homeowners insurance? (accidental discharge or overflow of water from plumbing or a household appliance is a covered peril; gradual wear and tear and mold excluded; checked 2026-12-17)", url: "https://www-legacy.iii.org/article/which-disasters-are-covered-by-homeowners-insurance" },
+      { label: "American Standard Knowledge Base: How do I fix my toilet I just installed and is leaking around the base when I flush? (flange not level at the floor is most common; inspect and repair or replace a damaged flange; new wax ring pressed firmly to the bowl, seat with even pressure; hairline fracture in the bowl cannot be repaired; checked 2026-12-22)", url: "https://faq.americanstandard-us.com/article/14" },
     ],
   },
   {
