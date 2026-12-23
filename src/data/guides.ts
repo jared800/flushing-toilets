@@ -47,7 +47,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Recurring clogs usually mean something specific is wrong, not just too much paper. Here's how to work out which, in order of likelihood.",
     readMinutes: 7,
-    updated: "2026-11-29",
+    updated: "2026-12-23",
     body: [],
     sections: [
       {
@@ -99,6 +99,26 @@ export const GUIDES: Guide[] = [
           "Stop running water in the house and read our guide to telling a toilet clog from a main sewer line clog. This is the point to call a plumber, who can clear the line from a cleanout and, if it keeps happening, run a camera down it.",
         ],
       },
+      {
+        heading: "How to tell if the toilet itself is underpowered: MaP flush scores",
+        paragraphs: [
+          "If your drain line is clear and nothing improper is being flushed, the fixture's own flush capacity may be the culprit. MaP (Maximum Performance) Testing is an independent, voluntary test-to-failure program that measures how many grams of solid waste (soybean paste and toilet paper) a toilet can completely clear from the bowl in a single flush.",
+          "MaP reports that when testing began in 2003, the average tested toilet cleared 336 grams (12 ounces); by March 2017, the average across 2,500 tank-type models had more than doubled to 882 grams (31 ounces). Over 4,500 tank-type models from 160+ manufacturers (200+ brands) have been tested, with more than 4,300 listed in MaP's free public database—so you can look up a replacement model before buying.",
+        ],
+        table: {
+          head: ["Benchmark (MaP Testing)", "Published figure", "What it means for repeat clogs"],
+          rows: [
+            ["2003 average tested toilet", "336 grams (12 oz) per flush", "Reflects older low-flow designs that struggled with heavier loads."],
+            ["March 2017 average (2,500 tank models)", "882 grams (31 oz) per flush", "Modern high-performing bowls clear more than double the 2003 average in one flush."],
+            ["Public MaP database", "4,500+ tested; 4,300+ published (160+ makers)", "Free lookup lets you verify single-flush performance before paying for an install."],
+            ["What a high MaP score will not fix", "Main-line or vent blockages", "If multiple drains gurgle or back up, clear the drain line first—no bowl fixes a blocked main."],
+          ],
+        },
+        links: [
+          { label: "Toilet installation cost guide", guideSlug: "toilet-installation-cost" },
+          { label: "When to replace vs. repair a toilet", guideSlug: "when-to-replace-vs-repair" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -146,9 +166,20 @@ export const GUIDES: Guide[] = [
         answer:
           "When the problem is in the main line, not the toilet. HomeGuide says snakes and power augers handle clogs from toilet paper, hygiene products and small roots, while hydro jetting costs more but is often needed for large tree roots, compacted sewer sludge, grease and oil. A plumber can run a camera first to see which one you have.",
       },
+      {
+        question: "What is a MaP score for a toilet, and does it help prevent clogs?",
+        answer:
+          "A MaP (Maximum Performance) score is an independent test-to-failure measurement of how many grams of solid waste and toilet paper a toilet clears completely in a single flush. Checking MaP's free public database (over 4,300 tank-type models) helps you pick a replacement toilet that won't struggle with normal loads, though it won't fix a blocked main sewer line or roof vent.",
+      },
+      {
+        question: "How much better do modern low-flow toilets flush than older models?",
+        answer:
+          "MaP Testing reports that the average tested toilet cleared 336 grams (12 ounces) in 2003, while by March 2017 the average across 2,500 tank-type models had more than doubled to 882 grams (31 ounces). Replacing a chronically weak 1990s or early-2000s bowl with a high-scoring modern model often ends weekly clogs.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "MaP Toilet Testing: What is MaP? (independent single-flush solid waste gram test; 2003 average 336 g / 12 oz vs. March 2017 average 882 g / 31 oz across 2,500 tank models; 4,500+ tested, 4,300+ published; checked 2026-12-23)", url: "https://map-testing.com/performance-toilets-testing/" },
       { label: "HomeGuide: Toilet repair cost (plumber cost to unclog a toilet $100-$275; costs rise when the clog is farther down the sewer line; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "HomeGuide: Drain cleaning cost (toilet auger $10-$50, plunger $4-$20 for clogs near the inlet; main line or multiple fixtures $175-$600; hydro jetting $600-$1,400; harsh chemical cleaners vs enzyme cleaners; snakes vs hydro jetting by clog type; checked 2026-11-29)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
     ],
