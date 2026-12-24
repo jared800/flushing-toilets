@@ -419,7 +419,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "The plunger technique most people get wrong, what to do when it fails, and the one product to keep away from your toilet.",
     readMinutes: 9,
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     body: [],
     sections: [
       {
@@ -545,6 +545,26 @@ export const GUIDES: Guide[] = [
           "That is why the plunger and closet auger are worth a proper try first. If both fail, or other drains in the house are slow too, the problem is probably past the toilet and a plumber is the right call.",
         ],
       },
+      {
+        heading: "Stubborn clogs: dish soap, hot (never boiling) water, and when to stop",
+        paragraphs: [
+          "If a first round of plunging doesn't clear a stubborn clog, American Standard's unclogging guide recommends pouring an ample amount of liquid dishwashing soap into the bowl followed by a pot of hot—never boiling—water, letting it sit for about 10 minutes to soften and lubricate the blockage, and then plunging again.",
+          "Never pour boiling water into a porcelain toilet bowl: sudden thermal shock can crack vitreous china or soften the wax ring below. American Standard's knowledge base notes that if a crack or hairline fracture develops in the ceramic tank or bowl, the toilet should be replaced rather than repaired to prevent the crack from spreading, breaking, and leaking water.",
+        ],
+        table: {
+          head: ["Escalation step", "Dwell / work time", "Key safety limit", "Next move if still clogged"],
+          rows: [
+            ["Flange plunger (round 1)", "10–15 firm strokes, 2–3 tries", "Stop flushing if bowl is high; never plunge with chemical drain cleaner in bowl", "Loosen clog with dish soap + hot water"],
+            ["Dish soap + hot water soak", "About 10 minutes (American Standard)", "Hot tap water only—never boiling water (porcelain thermal-shock & wax-ring risk)", "Plunge again after 10-minute soak"],
+            ["Closet auger (toilet snake)", "Feed through trapway slowly, crank clockwise", "Use a rubber-booted toilet auger to avoid scratching or cracking porcelain", "Stop if you hit a hard solid object or feel heavy resistance"],
+            ["Licensed plumber / pull toilet", "Same-day if single bathroom or backing up", "Replace toilet if bowl/tank develops a ceramic crack (American Standard)", "Camera inspect or snake main drain if multiple fixtures are slow"],
+          ],
+        },
+        links: [
+          { label: "Why your toilet keeps clogging", guideSlug: "why-toilet-keeps-clogging" },
+          { label: "When to replace vs. repair a toilet", guideSlug: "when-to-replace-vs-repair" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -642,6 +662,16 @@ export const GUIDES: Guide[] = [
         answer:
           "HomeGuide lists a toilet auger at $10 to $50. Get one with a rubber boot that protects the porcelain; a bare drain snake can scratch or crack the bowl. Renting a larger drain snake, $30 to $80 a day, is only worth it for a main sewer line clog, not a toilet.",
       },
+      {
+        question: "Can you pour boiling water into a clogged toilet?",
+        answer:
+          "No. American Standard specifically advises using hot—not boiling—water when softening a stubborn toilet clog with dish soap. Boiling water can crack vitreous china through thermal shock and can soften the wax ring seal; American Standard notes that a cracked ceramic tank or bowl requires replacing the toilet to prevent spreading and leaks.",
+      },
+      {
+        question: "How long should dish soap and hot water sit in a clogged toilet?",
+        answer:
+          "About 10 minutes. American Standard recommends adding an ample amount of liquid dishwashing soap followed by a pot of hot (not boiling) water, letting it sit for about 10 minutes to loosen the blockage, and then plunging again.",
+      },
     ],
     sources: [
       { label: "Salt Lake City Public Utilities: What not to flush (3P rule: pee, poo, paper; 16-item never-flush list; checked 2026-12-11)", url: "https://www.slc.gov/utilities/wastewaterpretreatment/what-not-to-flush/" },
@@ -650,6 +680,8 @@ export const GUIDES: Guide[] = [
       { label: "HomeGuide: Toilet repair cost (2024; unclog $100-$275, fixed price about $220 for simple jobs, call-out $50-$200; written June 26, 2024; checked 2026-12-04)", url: "https://homeguide.com/costs/toilet-repair-cost" },
       { label: "HomeGuide: Drain cleaning cost (plungers for clogs near the drain inlet, manual snake vs power auger, main line $175-$800, average $200-$500, multiple backed-up drains signal a main line stoppage; DIY tool prices: plunger $4-$20, toilet auger $10-$50, liquid cleaner $5-$70, snake rental $30-$80/day; after-hours rates often 2-3x; written Dec 19, 2025; checked 2026-12-04)", url: "https://homeguide.com/costs/drain-cleaning-cost" },
       { label: "EPA WaterSense: Residential toilets (1.28 gpf or less vs 1.6 gpf federal standard, older toilets up to 6 gpf, 1990s low-flow performance issues, flush-performance test now in ASME A112.19.2/CSA B45.1; checked 2026-12-16)", url: "https://www.epa.gov/watersense/residential-toilets" },
+      { label: "American Standard: How to Unclog a Toilet (dish soap + hot—not boiling—water 10-minute soak before re-plunging; checked 2026-12-24)", url: "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet" },
+      { label: "American Standard Knowledge Base: Crack in the toilet tank or bowl (replace toilet if ceramic tank or bowl develops a crack or hairline fracture to prevent spreading, breaking, and leaks; checked 2026-12-24)", url: "https://faq.americanstandard-us.com/article/1144" },
     ],
   },
   {
