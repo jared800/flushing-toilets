@@ -1736,7 +1736,7 @@ export const GUIDES: Guide[] = [
     answer:
       "A toilet leaking from the tank is usually leaking at the tank bolts, the rubber tank-to-bowl gasket, or the supply line connection, and sometimes through a hairline crack. Dry the tank, run your hand under each bolt and the fill-valve nut, and look for the first drip. Worn bolts and gaskets come as an inexpensive kit.",
     readMinutes: 5,
-    updated: "2026-11-27",
+    updated: "2026-12-25",
     body: [],
     sections: [
       {
@@ -1762,6 +1762,37 @@ export const GUIDES: Guide[] = [
         heading: "If the tank is cracked",
         paragraphs: [
           "A hairline crack that weeps cannot be reliably repaired. Turn the water off and replace the tank or the whole toilet. A crack can split further without warning.",
+        ],
+      },
+      {
+        heading: "Why tank-to-bowl gaskets leak (and why new gaskets still drip)",
+        paragraphs: [
+          "Korky notes that the combined weight of the porcelain tank and water compresses the rubber tank-to-bowl gasket over time. Leaning back against the tank or bumping it while cleaning can shift the tank slightly, loosening the bolts and opening a path for water.",
+          "If you already replaced the gasket and it still drips, Korky highlights two common mistakes: tightening one tank bolt ahead of the other (which tilts the tank and leaves a gap) and installing the wrong gasket size. Alternate sides while tightening—ideally with a partner applying even downward pressure on both sides of the tank—and stop before the porcelain tank touches the bowl.",
+        ],
+        table: {
+          head: ["Leak cause (Korky)", "What happens", "How to stop a repeat leak"],
+          rows: [
+            [
+              "Compressed or aged gasket",
+              "Tank weight and water flatten the rubber seal; tank bolts loosen over time.",
+              "Replace the tank-to-bowl gasket and bolt hardware together rather than only snugging old bolts.",
+            ],
+            [
+              "Unevenly tightened tank bolts",
+              "Tightening one side first tilts the tank and leaves a gap along the seal.",
+              "Alternate sides while a partner presses evenly on both sides of the tank; never overtighten or let porcelain touch porcelain.",
+            ],
+            [
+              "Wrong gasket size or brand fit",
+              "A mismatched rubber ring cannot seal the flush valve spud against the bowl.",
+              "Match the exact size: most toilets use a standard 2-inch or large 3-inch gasket, while some models (such as Mansfield 210/211) require a brand-specific gasket.",
+            ],
+          ],
+        },
+        links: [
+          { label: "Toilet leaking at the base", guideSlug: "toilet-leaking-at-base" },
+          { label: "When to replace vs. repair a toilet", guideSlug: "when-to-replace-vs-repair" },
         ],
       },
       {
@@ -1803,11 +1834,22 @@ export const GUIDES: Guide[] = [
         answer:
           "EPA suggests reading your water meter before and after a two-hour period when no water is being used. If the reading changes at all, you probably have a leak. For the toilet itself, add a few drops of food colouring to the tank and check the bowl after 10 minutes, then flush so the dye doesn't stain.",
       },
+      {
+        question: "Why is my toilet still leaking after I replaced the tank-to-bowl gasket?",
+        answer:
+          "Korky points to two usual culprits: unevenly tightened tank bolts that tilt the tank and leave a gap, or the wrong gasket size for your flush valve. Alternate sides as you tighten while keeping even pressure on both sides of the tank, and confirm whether your toilet takes a standard 2-inch, large 3-inch, or brand-specific gasket (such as Mansfield 210/211).",
+      },
+      {
+        question: "Are toilet tank-to-bowl gaskets universal?",
+        answer:
+          "No. Korky notes that while most toilets use either a standard 2-inch or a large 3-inch tank-to-bowl gasket, certain models require a specific-fit gasket—for example, Mansfield toilets with a 210 or 211 flush valve. Take the old gasket or your tank model number to the hardware store before buying a kit.",
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
       { label: "US EPA WaterSense: Fix a Leak Week (meter and food colouring leak checks; checked 2026-11-27)", url: "https://www.epa.gov/watersense/fix-leak-week" },
       { label: "HomeGuide: Toilet repair cost (2024; call-out $50-$200, valve $70-$150, tank rebuild about $300, tank $30-$260; checked 2026-11-27)", url: "https://homeguide.com/costs/toilet-repair-cost" },
+      { label: "Korky: How to Fix a Leak Between Toilet Tank and Bowl (compressed gasket, alternating bolt tightening without letting tank touch bowl, 2-inch/3-inch/Mansfield 210-211 gasket fit; checked 2026-12-25)", url: "https://www.korky.com/toilet-repair-help/how-to-fix-leak-between-toilet-tank-and-bowl" },
     ],
   },
   {
