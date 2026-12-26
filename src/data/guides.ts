@@ -1256,7 +1256,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Knowing the difference tells you whether to grab the plunger or stop using water and call a plumber, before wastewater spreads.",
     readMinutes: 8,
-    updated: "2026-12-02",
+    updated: "2026-12-26",
     body: [],
     sections: [
       {
@@ -1313,6 +1313,26 @@ export const GUIDES: Guide[] = [
           "If the camera finds damage, HomeGuide puts sewer line repair at $150 to $3,800 on average, and a full sewer line replacement at $2,000 to $10,000 ($50 to $250 per linear foot). These are national averages, not quotes; get the camera footage and a written quote before agreeing to dig.",
         ],
       },
+      {
+        heading: "How to clean and sanitize safely after a sewer backup (CDC ratios)",
+        paragraphs: [
+          "Short answer: If wastewater reaches a floor drain, tub, or bathroom floor, the CDC advises wearing rubber boots, rubber gloves, and goggles before touching anything, washing hard surfaces with soap and warm clean water first, and then sanitizing with unscented household chlorine bleach (5% to 9% sodium hypochlorite). Never mix bleach with ammonia or any other cleaner, and open windows and doors for fresh air.",
+          "Throw away porous items that soaked up sewage, and use the CDC dilution chart below on non-porous surfaces like tile, porcelain, and sealed concrete once the plumber clears the main line.",
+        ],
+        table: {
+          head: ["Cleanup step or surface", "CDC safety / bleach ratio", "How to apply"],
+          rows: [
+            ["Personal protective gear (sewage)", "Rubber boots, rubber gloves, and goggles", "Wear before entering backed-up water or handling wet debris; add an N95 mask when cleaning mold or dust"],
+            ["Pre-wash step", "Soap and warm, clean water", "Wash dirt and organic debris off hard surfaces and rinse with clean water before sanitizing"],
+            ["Hard non-porous floors & sinks", "1 cup (8 oz / 240 mL) bleach per 5 gallons of water", "Apply 5%–9% unscented household bleach solution after washing; allow surfaces to air dry"],
+            ["Mold on hard surfaces", "1 cup (8 oz / 240 mL) bleach per 1 gallon of water", "Wash and scrub rough surfaces with a stiff brush, rinse with clean water, and let air dry"],
+          ],
+        },
+        links: [
+          { label: "Toilet overflowing: what to do first", guideSlug: "toilet-overflowing" },
+          { label: "Toilet leaking at the base", guideSlug: "toilet-leaking-at-base" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1360,12 +1380,24 @@ export const GUIDES: Guide[] = [
         answer:
           "HomeGuide puts a full sewer line replacement at $2,000 to $10,000, or $50 to $250 per linear foot, while spot repairs average $150 to $3,800. These are national averages; get camera footage and a written quote before agreeing to dig.",
       },
+      {
+        question: "What bleach ratio does the CDC recommend after a sewage backup on hard floors?",
+        answer:
+          "After washing with soap and warm clean water and rinsing, the CDC recommends sanitizing non-food hard surfaces such as tile floors and sinks with 1 cup (8 oz / 240 mL) of unscented household bleach (5% to 9% sodium hypochlorite) per 5 gallons of water, then letting the surface air dry. Never mix bleach with ammonia or other cleaners.",
+      },
+      {
+        question: "What safety gear should I wear when cleaning up a sewer backup?",
+        answer:
+          "The CDC specifically advises wearing rubber boots, rubber gloves, and goggles whenever sewage is involved, plus opening windows and doors for ventilation when using bleach indoors.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Emergency plumber cost", url: "https://homeguide.com/costs/emergency-plumber-cost" },
       { label: "Angi: Emergency plumber cost (2026)", url: "https://www.angi.com/articles/emergency-plumber-cost.htm" },
       { label: "HomeGuide: Sewer camera inspection cost (checked 2026-12-02)", url: "https://homeguide.com/costs/sewer-camera-inspection-cost" },
       { label: "HomeGuide: Hydro jetting cost (checked 2026-12-02)", url: "https://homeguide.com/costs/hydro-jetting-cost" },
+      { label: "CDC: Guidelines for Cleaning Safely After a Disaster (checked 2026-12-26)", url: "https://www.cdc.gov/natural-disasters/safety/index.html" },
+      { label: "CDC: How to Safely Clean and Sanitize with Bleach (checked 2026-12-26)", url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html" },
     ],
   },
   // ---------------------------------------------------------------------
