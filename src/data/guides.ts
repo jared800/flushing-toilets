@@ -693,7 +693,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "A running toilet is almost always one of three cheap parts. Here's the test that tells you which, in fifteen minutes.",
     readMinutes: 8,
-    updated: "2026-12-18",
+    updated: "2026-12-27",
     body: [],
     sections: [
       {
@@ -804,6 +804,63 @@ export const GUIDES: Guide[] = [
           "Not sure a toilet is leaking at all? EPA suggests checking your water use in a cold month such as January or February: a family of four using more than 12,000 gallons a month probably has a serious leak somewhere.",
         ],
       },
+      {
+        "heading": "Clean or replace the fill valve? Fluidmaster's maintenance checklist",
+        "paragraphs": [
+          "Short answer: If the dye test shows the flapper is holding but the toilet still runs or keeps refilling, inspect the fill valve before replacing the whole tank assembly. Fluidmaster says mineral buildup on the outside of its fill valve can be cleaned, while a bleached, faded or rusty fill valve should be replaced.",
+          "The checklist below comes from Fluidmaster's maintenance guide for its own fill valves. Check the instructions for your valve's model before taking it apart, and turn off the water supply to the toilet before removing parts."
+        ],
+        "table": {
+          "head": [
+            "What you find or maintain",
+            "Fluidmaster guidance"
+          ],
+          "rows": [
+            [
+              "Bleached or faded discoloration on the fill valve",
+              "Indicates age and wear that could affect function; replace the fill valve"
+            ],
+            [
+              "Rust above the water line, or rust or discoloration on the top cap lever arm",
+              "Replace the fill valve"
+            ],
+            [
+              "Calcium or mineral buildup on the outside",
+              "Clean with vinegar and an old toothbrush, wash with warm soapy water, then rinse with fresh water"
+            ],
+            [
+              "Once a year, or the fill valve will not turn off",
+              "Remove the cap assembly and check the valve body seat for debris; flush debris out twice, then clean and reinstall the seal and cap"
+            ],
+            [
+              "Top cap assembly and master seal",
+              "Replace every 5 years"
+            ],
+            [
+              "Refill tube and refill clip",
+              "Replace every 5 years"
+            ],
+            [
+              "Water supply connector outside the tank",
+              "Replace if worn or over 5 years old, and replace the supply line whenever the entire fill valve is replaced"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Toilet tank not filling",
+            "guideSlug": "toilet-tank-not-filling"
+          },
+          {
+            "label": "What a running toilet costs",
+            "guideSlug": "running-toilet-cost"
+          },
+          {
+            "label": "When to replace vs. repair a toilet",
+            "guideSlug": "when-to-replace-vs-repair"
+          }
+        ]
+      },
     ],
     faqs: [
       {
@@ -884,6 +941,14 @@ export const GUIDES: Guide[] = [
         question: "How can I test for a leaking toilet flapper without food coloring?",
         answer: "Use Korky's pencil-line test: flush and let the tank fill, mark the water level inside the tank with a pencil, shut off the water supply valve behind the toilet, and wait at least 25 minutes. If the water drops below the mark, the flapper or flush-valve seal is leaking.",
       },
+      {
+        "question": "How do I clean mineral buildup off a toilet fill valve?",
+        "answer": "Fluidmaster says to clean calcium and mineral buildup on the outside of its fill valve with vinegar and an old toothbrush, then wash the valve with warm soapy water and rinse it with fresh water."
+      },
+      {
+        "question": "How often should toilet fill valve parts be replaced?",
+        "answer": "Fluidmaster recommends replacing the top cap assembly and master seal every 5 years and the refill tube and refill clip every 5 years. It also recommends replacing the water supply line whenever the entire fill valve is replaced."
+      },
     ],
     sources: [
       { label: "US EPA WaterSense: Residential toilets", url: "https://www.epa.gov/watersense/residential-toilets" },
@@ -893,6 +958,7 @@ export const GUIDES: Guide[] = [
       { label: "Fluidmaster 400A quick install guide (top of valve about 3 in above overflow pipe; water about 1/2 in below; checked 2026-12-13)", url: "https://www.fluidmaster.com/wp-content/uploads/2017/12/400A_Instructions_Booklet_FM91623_Grev4_ENGLISH_122017_HR.pdf" },
       { label: "Korky: How to Fix Toilet Flushing on Its Own (Ghost Flushing; checked 2026-12-18)", url: "https://www.korky.com/toilet-repair-help/how-to-stop-ghost-flushing" },
       { label: "Korky: How to Fix a Running Toilet (pencil-line tank leak test; checked 2026-12-18)", url: "https://www.korky.com/toilet-repair-help/running-toilet" },
+      {"label": "Fluidmaster: How to easily maintain a Fluidmaster Fill Valve (checked 2026-12-27)", "url": "https://fluidmaster.com/toilet-problems/easily-maintain-fluidmaster-fill-valve/"},
     ],
   },
   {
