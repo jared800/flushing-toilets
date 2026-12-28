@@ -23,7 +23,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/locations/arizona": "2026-10-25",
   "/locations/florida": "2026-10-25",
   "/locations/texas": "2026-10-25",
-  "/locations/utah": "2026-10-25",
+  "/locations/utah": "2026-12-28",
   "/locations/utah/american-fork": "2026-10-25",
   "/locations/utah/lehi": "2026-10-25",
   "/locations/utah/ogden": "2026-10-25",
