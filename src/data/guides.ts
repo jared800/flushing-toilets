@@ -1123,13 +1123,13 @@ export const GUIDES: Guide[] = [
   {
     slug: "toilet-leaking-at-base",
     answer:
-      "Water at the base of a toilet comes from one of four places: a failed wax ring, loose closet bolts, a leaking supply line or tank bolts dripping down the outside, or condensation. Dry everything, lay paper towel around the base, and see where it gets wet first before you fix anything.",
+      "A toilet leaking at the base usually has a failed wax ring, loose closet bolts, or water dripping from the supply line or tank; it can also be condensation or a cracked bowl. Dry everything, lay paper towel around the base, and see where it gets wet first before you fix anything.",
     title: "Water around the base of the toilet",
     metaTitle: "Toilet Leaking at the Base? Find the Source Before You Fix It",
     excerpt:
-      "Four different faults look identical on the floor. Ten minutes with paper towel tells you which one you have.",
+      "Find out why your toilet is leaking at the base, how to fix each cause, and what repairs cost, from a new wax ring to a flange or floor repair.",
     readMinutes: 7,
-    updated: "2026-12-22",
+    updated: "2026-12-29",
     body: [],
     sections: [
       {
@@ -1137,6 +1137,68 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           "Water on the floor around a toilet has four common causes, and they need four different fixes ranging from free to a full replacement. Guessing wastes an afternoon, so spend ten minutes identifying it properly.",
           "Dry the floor and the whole toilet completely. Lay dry paper towel all the way around the base and behind it, under the supply line. Then flush once and wait a few minutes. Where the paper wets first is your answer.",
+        ],
+      },
+      {
+        heading: "Toilet leaking at the base: causes, fixes and repair costs",
+        paragraphs: [
+          "Short answer: Angi lists leaky toilet repairs at $100 to $600 (updated July 20, 2026). What you pay depends on where the water starts. Use the table to match what you see to the likely fix, then ask the plumber to quote the seal, the flange and any floor repair separately.",
+          "Sources: Angi toilet repair costs (updated July 20, 2026), HomeGuide toilet repair costs (written June 26, 2024), Kohler and American Standard, all checked December 29, 2026. HomeGuide's figures are older, so use them as a reference and get a current written quote.",
+        ],
+        table: {
+          head: ["What you see", "Likely cause", "Fix", "Published cost"],
+          rows: [
+            [
+              "Water under the base after a flush",
+              "Failed wax ring",
+              "Remove the toilet and install a new seal",
+              "HomeGuide: about $230 for a plumber to replace the wax ring. Angi: $50-$200 for wax ring replacement",
+            ],
+            [
+              "Toilet keeps rocking or leaks again after a new seal",
+              "Damaged or unlevel flange",
+              "Repair or replace the flange before reinstalling the toilet",
+              "HomeGuide: $85-$350 for a plumber; $10-$50 for a flange kit, wax ring and spacers to do it yourself",
+            ],
+            [
+              "Water appears without flushing; outside of tank is damp",
+              "Condensation, which Kohler warns can hide a real leak",
+              "Rule out an actual leak, then improve bathroom ventilation or control humidity",
+              "No seal repair needed if condensation is the only cause",
+            ],
+            [
+              "Toilet is clogged and water is on the floor",
+              "Clog, possibly with a separate seal leak",
+              "Stop flushing and clear the clog; then dry the floor and test again",
+              "Angi: $85-$600 for a clogged toilet. HomeGuide: $100-$275 for a plumber to unclog a toilet",
+            ],
+            [
+              "Cracked bowl or tank",
+              "Cracked ceramic, which Angi says cannot be repaired",
+              "Replace the toilet or damaged part",
+              "HomeGuide: $350-$800 total to replace a toilet, including the fixture",
+            ],
+            [
+              "Water reached the floor under the toilet and damaged tile",
+              "Long-running or heavy leak",
+              "Fix the leak, then replace damaged flooring",
+              "Angi: $9-$20 per square foot to remove and replace damaged tiles",
+            ],
+          ],
+        },
+        links: [
+          {
+            label: "Toilet leaking from the tank",
+            guideSlug: "toilet-leaking-from-tank",
+          },
+          {
+            label: "How to unclog a toilet",
+            guideSlug: "how-to-unclog-a-toilet",
+          },
+          {
+            label: "Toilet installation cost",
+            guideSlug: "toilet-installation-cost",
+          },
         ],
       },
       {
@@ -1302,6 +1364,18 @@ export const GUIDES: Guide[] = [
         answer:
           "Yes. American Standard lists a possible hairline fracture in the ceramic bowl as one cause of leaking around the base of a toilet, and says this cannot be repaired: the toilet has to be removed and replaced. Check the bowl for a thin crack before replacing the wax ring again.",
       },
+      {
+        question: "Why is my toilet leaking at the base without flushing?",
+        answer: "If water collects when nobody has flushed, check for condensation and for drips from the tank or supply line, and also check the bowl for cracks. Kohler says condensation forms when humid air meets a cold tank, in winter as well as summer, and warns that condensation can hide a real leak. Dry everything and watch where the water returns before replacing the wax ring.",
+      },
+      {
+        question: "What should I do if my toilet is clogged and leaking at the base?",
+        answer: "Stop flushing so the bowl doesn't overflow, then clear the clog. Dry the floor and flush once to see whether water still comes out under the base; if it does, check the wax ring and flange. Angi lists $85-$600 to repair a clogged toilet (July 2026), and HomeGuide lists $100-$275 for a plumber to unclog one (2024).",
+      },
+      {
+        question: "Can a toilet leaking at the base leak into the basement or ceiling below?",
+        answer: "Yes. HomeGuide notes that water stains on the ceiling below a toilet are a sign the wax seal may need replacement. Angi says a broken flange lets the toilet rock, which can break the wax seal and allow water to leak into the subfloor, the bathroom floor and the ceiling below. Stop using the toilet, dry the floor and have the seal, flange and flooring checked.",
+      },
     ],
     sources: [
       { label: "HomeGuide: Toilet repair cost (2024; wax ring, flange, reseat, tank and flapper prices; checked 2026-11-29)", url: "https://homeguide.com/costs/toilet-repair-cost" },
@@ -1311,6 +1385,8 @@ export const GUIDES: Guide[] = [
       { label: "Washington State Office of the Insurance Commissioner: Leaks, water damage, and mold (sudden and accidental vs gradual leaks, burst supply line example, damage over more than a couple of days treated as maintenance, delayed repairs, limited mold coverage; checked 2026-12-17)", url: "https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold" },
       { label: "Insurance Information Institute: Which disasters are covered by homeowners insurance? (accidental discharge or overflow of water from plumbing or a household appliance is a covered peril; gradual wear and tear and mold excluded; checked 2026-12-17)", url: "https://www-legacy.iii.org/article/which-disasters-are-covered-by-homeowners-insurance" },
       { label: "American Standard Knowledge Base: How do I fix my toilet I just installed and is leaking around the base when I flush? (flange not level at the floor is most common; inspect and repair or replace a damaged flange; new wax ring pressed firmly to the bowl, seat with even pressure; hairline fracture in the bowl cannot be repaired; checked 2026-12-22)", url: "https://faq.americanstandard-us.com/article/14" },
+      { label: "Angi: How much do toilet repairs cost? (updated July 20, 2026; checked 2026-12-29)", url: "https://www.angi.com/articles/how-much-should-toilet-repairs-cost.htm" },
+      { label: "KOHLER: Condensation on the outside of a toilet tank (checked 2026-12-29)", url: "https://www.kohler.com/en/support/help-and-faq/condensation-on-the-outside-of-a-toilet-tank" },
     ],
   },
   {
@@ -1961,7 +2037,7 @@ export const GUIDES: Guide[] = [
     excerpt:
       "Sourced national price ranges for installing or replacing a toilet, what's included, the extras that change a quote, and how to get an accurate price.",
     readMinutes: 9,
-    updated: "2026-12-20",
+    updated: "2026-12-29",
     body: [],
     sections: [
       {
@@ -1989,6 +2065,45 @@ export const GUIDES: Guide[] = [
           "Damaged flooring under the old toilet, usually from a slow leak: $8-$24 per square foot for bathroom flooring (Angi). HomeGuide puts tile and grout repair at $10-$50 per square foot.",
           "Moving the toilet to a new spot: about $3,000 on average, because the drain and vent have to move too (Angi).",
           "After-hours or emergency service: HomeGuide says this sometimes doubles or triples the cost. If your only toilet is broken, a same-day weekday appointment is much cheaper than a Sunday night.",
+        ],
+      },
+      {
+        heading: "Wall-hung, basement and new-plumbing toilet installation costs",
+        paragraphs: [
+          "Short answer: replacing a toilet in the same spot is usually the cheapest job. A wall-hung toilet, a basement toilet or a toilet that needs new plumbing costs more because the installer has to open walls, add drain or water lines, or pump waste upward.",
+          "Sources: HomeGuide toilet installation cost (written September 22, 2025), HomeGuide basement bathroom cost (written February 6, 2026) and Angi toilet installation cost (updated May 30, 2026), all checked December 29, 2026. Don't add every row together: some installed prices already include part of the work. Ask each installer to itemize the fixture, labor and new plumbing.",
+        ],
+        table: {
+          head: ["Job", "Published cost", "What to confirm in the quote"],
+          rows: [
+            ["Standard replacement", "HomeGuide: $350-$800 for the toilet and installation labor", "Whether the toilet, wax ring, supply line and removal are included"],
+            [
+              "Wall-hung toilet",
+              "HomeGuide: $600-$2,400 installed; toilet alone $300-$1,500",
+              "Whether opening and repairing the wall is included. Angi lists drywall repair at $50-$100 per square foot",
+            ],
+            [
+              "Basement toilet where plumbing is needed",
+              "HomeGuide's basement bathroom guide lists toilet installation at $350-$800 and rough-in plumbing separately at $450-$1,800 (rough-in for the bathroom, not only the toilet)",
+              "Whether the basement already has rough-in plumbing and whether permits are included",
+            ],
+            [
+              "Basement toilet without breaking the concrete",
+              "HomeGuide: upflush (macerating) toilet $1,000-$2,000 installed",
+              "Whether an upflush or macerating system fits the bathroom",
+            ],
+            ["Moving a toilet to a new location", "Angi: about $3,000 on average", "Whether drain, vent and water lines are all included"],
+          ],
+        },
+        links: [
+          {
+            label: "When to replace vs. repair a toilet",
+            guideSlug: "when-to-replace-vs-repair",
+          },
+          {
+            label: "Toilet leaking at the base",
+            guideSlug: "toilet-leaking-at-base",
+          },
         ],
       },
       {
@@ -2133,6 +2248,18 @@ export const GUIDES: Guide[] = [
         answer:
           "Per Kohler's Toilet Buying Guide, measure straight from the finished wall—not the baseboard—to the center of the floor bolts that hold the toilet down. Twelve inches is the most common rough-in, though 10-inch and 14-inch rough-ins also exist. Buying the wrong rough-in prevents a straightforward swap.",
       },
+      {
+        question: "How much does a wall-hung toilet cost to install?",
+        answer: "HomeGuide puts a wall-mounted toilet at $600-$2,400 installed, or $300-$1,500 for the toilet alone (checked December 29, 2026). It costs more than a standard floor toilet because of the work inside the wall. The installation usually takes 4 to 6 hours or more, according to HomeGuide.",
+      },
+      {
+        question: "How much does it cost to install a toilet in a basement?",
+        answer: "HomeGuide's basement bathroom guide (February 6, 2026) lists toilet installation at $350-$800 and rough-in plumbing separately at $450-$1,800 for the bathroom. If you don't want to break the concrete slab, HomeGuide lists an upflush (macerating) toilet at $1,000-$2,000 installed. Tell installers whether the basement already has plumbing so their quotes cover the same work.",
+      },
+      {
+        question: "How much does Lowe's charge to install a toilet?",
+        answer: "Lowe's toilet installation page does not list a fixed price; it says the cost varies by area, toilet type and job complexity (checked December 29, 2026). You add installation to your cart with an eligible toilet. The service includes delivery, removing and hauling away the old toilet, and installing the new one in the existing location, with a one-year labor warranty. A local dump fee may apply, and adding new drain or water lines is not included.",
+      },
     ],
     sources: [
       { label: "Angi: How much does toilet installation cost? (2026)", url: "https://www.angi.com/articles/how-much-does-toilet-installation-cost.htm" },
@@ -2143,6 +2270,8 @@ export const GUIDES: Guide[] = [
       { label: "US EPA WaterSense: Residential toilets (water savings, 1.28 gpf, utility rebates; checked 2026-12-10)", url: "https://www.epa.gov/watersense/residential-toilets" },
       { label: "Kohler Install Services: Toilets & Faucets Price Guide (standard one- and two-piece toilet install inclusions vs. space-modification exclusions; checked 2026-12-20)", url: "https://www.kohler.com/en/services/installation-services/toilets-faucets-price-guide" },
       { label: "Kohler Toilet Buying Guide (measuring floor-mount rough-in from finished wall not baseboard: 10, 12, 14 in; wall-hung 2x4 vs. 2x6 studs; checked 2026-12-20)", url: "https://www.kohler.com/en/inspiration/buying-guides/toilets-buying-guide" },
+      { label: "HomeGuide: How much does it cost to put a bathroom in the basement? (written February 6, 2026; checked 2026-12-29)", url: "https://homeguide.com/costs/cost-to-put-bathroom-in-basement" },
+      { label: "Lowe's: Toilet Installation (checked 2026-12-29)", url: "https://www.lowes.com/l/toilet-installation" },
     ],
   },
 ];
