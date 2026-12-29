@@ -9,7 +9,7 @@
  * Dates before 2026-10-25 come from the git history of each page's files.
  */
 export const PAGE_UPDATED: Record<string, string> = {
-  "/": "2026-10-25",
+  "/": "2026-12-29",
   "/about": "2026-10-22",
   "/contact": "2026-10-22",
   "/diagnostic": "2026-10-25",

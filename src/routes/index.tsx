@@ -15,6 +15,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { STATES } from "@/data/locations";
 import { SERVICES } from "@/data/services";
+import { FaqSection } from "@/components/shared/faq-section";
 import { WhoRunsThis } from "@/components/shared/who-runs-this";
 import { pageUpdated } from "@/data/page-dates";
 
@@ -33,6 +34,49 @@ export const Route = createFileRoute("/")({
     ],
   }),
 });
+
+const HOME_WATER_ROWS = [
+  [
+    "Older, inefficient toilet",
+    "As much as 6 gallons",
+    "Worth comparing against the cost of a replacement before paying for another major repair"
+  ],
+  [
+    "Current federal standard",
+    "1.6 gallons per flush",
+    "The baseline EPA uses to compare water-saving toilets"
+  ],
+  [
+    "EPA WaterSense labeled toilet",
+    "1.28 gallons per flush or less",
+    "20% less water than the federal standard; independently certified for performance and efficiency"
+  ],
+  [
+    "WaterSense dual-flush toilet",
+    "A reduced-flush mode for liquid waste",
+    "EPA says this can save even more water"
+  ],
+  [
+    "Leaking toilet",
+    "Continuous or repeated water loss",
+    "Most toilet leaks are due to an old or worn-out flapper, an inexpensive part to replace"
+  ]
+];
+
+const HOME_WATER_FAQS = [
+  {
+    "question": "Do water-saving toilets flush well?",
+    "answer": "EPA says today's WaterSense labeled toilets perform far better than traditional toilets from the 1980s and 1990s. WaterSense tank-type toilets are independently tested for flushing waste, cleaning the bowl and moving waste through the drain line."
+  },
+  {
+    "question": "Will replacing an old toilet save water?",
+    "answer": "EPA estimates that replacing old, inefficient toilets with WaterSense labeled models reduces the average family's toilet water use by 20 to 60 percent, or nearly 13,000 gallons a year."
+  },
+  {
+    "question": "Should I replace a toilet that is leaking?",
+    "answer": "Not always. EPA says most toilet leaks come from an old or worn-out flapper, which is inexpensive and usually quick to replace."
+  }
+];
 
 function HomePage() {
   return (
@@ -299,6 +343,77 @@ function HomePage() {
                 </p>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="home-toilet-water-use" className="border-b border-border py-14 sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-stream">
+            Repair or replace
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-semibold text-harbor">
+            How much water does an old toilet use compared with a new one?
+          </h2>
+          <p className="mt-4 max-w-4xl leading-relaxed text-fg">
+            <strong>Short answer:</strong> The U.S. Environmental Protection Agency (EPA) says
+            older, inefficient toilets can use as much as 6 gallons per flush, while a WaterSense
+            labeled toilet uses 1.28 gallons or less. Toilets account for nearly 30 percent of an
+            average home's indoor water use. If your toilet leaks, check the flapper before
+            replacing the whole fixture.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-xl border border-border">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-surface">
+                <tr>
+                  <th className="p-3 font-semibold text-harbor">Toilet type or problem</th>
+                  <th className="p-3 font-semibold text-harbor">Water use</th>
+                  <th className="p-3 font-semibold text-harbor">What it means for you</th>
+                </tr>
+              </thead>
+              <tbody>
+                {HOME_WATER_ROWS.map((row) => (
+                  <tr key={row[0]} className="border-t border-border align-top">
+                    <th scope="row" className="p-3 font-semibold text-fg">{row[0]}</th>
+                    <td className="p-3">{row[1]}</td>
+                    <td className="p-3">{row[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            {[
+              { slug: "when-to-replace-vs-repair", label: "When to replace or repair a toilet" },
+              { slug: "running-toilet-cost", label: "What a running toilet costs" },
+              { slug: "toilet-installation-cost", label: "Toilet installation costs" },
+              { slug: "why-is-my-toilet-running", label: "Why a toilet keeps running" },
+            ].map((g) => (
+              <li key={g.slug}>
+                <Link
+                  to="/guides/$slug"
+                  params={{ slug: g.slug }}
+                  className="font-semibold text-stream hover:underline"
+                >
+                  {g.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link to="/services/$service" params={{ service: "toilet-replacement" }} className="font-semibold text-stream hover:underline">
+                Get help replacing a toilet
+              </Link>
+            </li>
+          </ul>
+          <p className="mt-4 text-sm text-fg-muted">
+            Source:{" "}
+            <a href="https://www.epa.gov/watersense/residential-toilets" target="_blank" rel="noopener noreferrer" className="text-stream hover:underline">
+              U.S. EPA WaterSense: Residential Toilets
+            </a>{" "}
+            (checked December 29, 2026).
+          </p>
+          <div className="mt-6">
+            <FaqSection title="Questions about replacing an old toilet" items={HOME_WATER_FAQS} schemaId="home-toilet-water-use" />
           </div>
         </div>
       </section>
