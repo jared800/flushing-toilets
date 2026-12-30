@@ -33,9 +33,52 @@ export const Route = createFileRoute("/services/$service")({
   }),
 });
 
+const INSTALL_MEASURE_ROWS = [
+  [
+    "Rough-in",
+    "From the floor flange bolts to the wall behind the toilet",
+    "Portland Water Bureau says the average rough-in is 12 inches in most homes"
+  ],
+  [
+    "Footprint",
+    "The area covered by the bottom of the toilet on the floor",
+    "If the new toilet covers a smaller area, you may need to patch the floor or replace tiles"
+  ],
+  [
+    "Bowl height",
+    "From the floor to the top rim of the bowl, without the seat",
+    "Typical American toilets are about 15 inches high; comfort models are about 18 inches"
+  ],
+  [
+    "Water use",
+    "The gallons per flush listed for the model",
+    "Federal law limits toilets sold today to 1.6 gallons per flush or less; 1.28-gallon models are widely available"
+  ],
+  [
+    "Existing tank parts",
+    "Whether the old toilet leaks within the tank or around the overflow tube",
+    "A silent leak may come from the flapper or a water level that is too high, and may be repairable"
+  ]
+];
+
+const INSTALL_MEASURE_FAQS = [
+  {
+    "question": "How do I measure my toilet's rough-in?",
+    "answer": "Measure from the bolts that anchor the toilet to the floor to the wall behind the toilet. Portland Water Bureau says the average rough-in is 12 inches in most homes. Compare your measurement with the new toilet's specifications before buying."
+  },
+  {
+    "question": "Will a new toilet cover the same area of the floor?",
+    "answer": "Not always. Portland Water Bureau notes that if the replacement toilet has a smaller footprint, you might need to patch the floor or replace some tiles."
+  },
+  {
+    "question": "How tall is a standard toilet compared with a comfort toilet?",
+    "answer": "Portland Water Bureau says a typical American toilet bowl is about 15 inches from the floor to the rim, not including the seat. Comfort models are about 18 inches to the rim."
+  }
+];
+
 function ServicePage() {
   const { service } = Route.useLoaderData();
-  const faqs = service.faqs ?? serviceFaqs(service);
+  const faqs = [...(service.faqs ?? serviceFaqs(service)), ...(service.slug === "toilet-install" ? INSTALL_MEASURE_FAQS : [])];
   const guides = guidesForService(service.slug);
   const localPages = METRO_CONTENT.filter(
     (m) => m.stateSlug === "utah" && m.services[service.slug],
@@ -98,6 +141,65 @@ function ServicePage() {
               )}
             </section>
           ))}
+          {service.slug === "toilet-install" && (
+            <section id="toilet-install-measurements" className="space-y-3">
+              <h2 className="font-display text-2xl font-semibold text-harbor">
+                What should you measure before installing a new toilet?
+              </h2>
+              <p className="text-base leading-relaxed text-fg">
+                <strong>Short answer:</strong> Measure the rough-in, check the footprint and decide
+                on a bowl height before you buy a replacement toilet. Portland Water Bureau says
+                the average rough-in is 12 inches in most homes, but you should measure your own
+                and compare it with the toilet you plan to buy.
+              </p>
+              <div className="overflow-x-auto rounded-xl border border-border">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-surface">
+                    <tr>
+                      <th className="p-3 font-semibold text-harbor">What to check</th>
+                      <th className="p-3 font-semibold text-harbor">How to check it</th>
+                      <th className="p-3 font-semibold text-harbor">What to know</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {INSTALL_MEASURE_ROWS.map((row) => (
+                      <tr key={row[0]} className="border-t border-border align-top">
+                        <th scope="row" className="p-3 font-semibold text-fg">{row[0]}</th>
+                        <td className="p-3">{row[1]}</td>
+                        <td className="p-3">{row[2]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 pt-2 text-sm">
+                {[
+                  { slug: "toilet-installation-cost", label: "Toilet installation costs" },
+                  { slug: "when-to-replace-vs-repair", label: "When to replace or repair a toilet" },
+                  { slug: "toilet-leaking-at-base", label: "Why a toilet leaks at the base" },
+                  { slug: "running-toilet-cost", label: "What a running toilet costs" },
+                ].map((g) => (
+                  <li key={g.slug}>
+                    <Link to="/guides/$slug" params={{ slug: g.slug }} className="font-semibold text-stream hover:underline">
+                      {g.label}
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link to="/services/$service" params={{ service: "toilet-replacement" }} className="font-semibold text-stream hover:underline">
+                    Get help replacing a toilet
+                  </Link>
+                </li>
+              </ul>
+              <p className="text-sm text-fg-muted">
+                Source:{" "}
+                <a href="https://www.portland.gov/water/water-efficiency-programs/fixatoiletleak" target="_blank" rel="noopener noreferrer" className="text-stream hover:underline">
+                  Portland Water Bureau: How to find and fix a toilet leak
+                </a>{" "}
+                (checked December 30, 2026).
+              </p>
+            </section>
+          )}
           <section>
             <h2 className="font-display text-2xl font-semibold text-harbor">
               Common signs
