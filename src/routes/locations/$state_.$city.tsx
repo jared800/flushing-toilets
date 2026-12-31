@@ -60,12 +60,55 @@ export const Route = createFileRoute("/locations/$state_/$city")({
   }),
 });
 
+const SLC_WEAK_FLUSH_ROWS = [
+  [
+    "Mineral buildup",
+    "Calcium, lime, rust and other debris can block the holes under the bowl rim and the jet hole",
+    "Tell the plumber whether the flush became weaker over time"
+  ],
+  [
+    "Low tank water",
+    "Fluidmaster says a level more than 1 inch below the top of the overflow pipe may not give a good flush",
+    "Check the water level in the tank and note how low it is"
+  ],
+  [
+    "Flapper closes too soon",
+    "If the flapper closes too quickly, not enough water leaves the tank to finish the flush",
+    "Lift the tank lid before a flush and watch whether the flapper drops right away"
+  ],
+  [
+    "Flapper chain",
+    "Fluidmaster says most toilets need only about half an inch of slack in the chain",
+    "Note whether the chain looks very loose or tight"
+  ],
+  [
+    "Adjustable flapper setting",
+    "On adjustable models, the setting controls how long the flapper stays open",
+    "Look for numbers on top of the rubber flapper and record the current setting"
+  ]
+];
+
+const SLC_WEAK_FLUSH_FAQS = [
+  {
+    "question": "Why does my toilet flush weakly even when it is not clogged?",
+    "answer": "Fluidmaster lists mineral buildup in the rim and jet holes, low water in the tank, and a flapper that closes too soon as causes of a weak or incomplete flush."
+  },
+  {
+    "question": "How much slack should a toilet flapper chain have?",
+    "answer": "Fluidmaster says most toilet flapper chains need only about half an inch of slack."
+  },
+  {
+    "question": "Should I put bleach tablets in my toilet tank?",
+    "answer": "Fluidmaster says not to use drop-in tank cleaners containing bleach or chlorine. It warns that they can damage tank components, may cause flooding, and will void the warranty on Fluidmaster products."
+  }
+];
+
 function CityPage() {
   const { state, city, partners, metro } = Route.useLoaderData();
   const description = metro
     ? `${city.blurb} ${metro.heroExtra}`
     : city.blurb;
-  const faqs = [...cityFaqs(city.name, state.abbr), ...(metro?.localFaqs ?? [])];
+  const faqs = [...cityFaqs(city.name, state.abbr), ...(metro?.localFaqs ?? []), ...(state.slug === "utah" && city.slug === "salt-lake-city" ? SLC_WEAK_FLUSH_FAQS : [])];
   // Only link to cities whose pages are indexable (have unique local copy).
   const nearby = nearbyCities(state.slug, city.slug).filter((c) =>
     hasUniqueLocalContent(state.slug, c.slug),
@@ -294,6 +337,77 @@ function CityPage() {
                   </li>
                 ))}
               </ul>
+            </section>
+          )}
+
+          {state.slug === "utah" && city.slug === "salt-lake-city" && (
+            <section
+              id="salt-lake-city-weak-flush"
+              className="rounded-xl border border-border bg-surface p-5 shadow-sm"
+            >
+              <h2 className="font-display text-xl font-semibold text-harbor">
+                Toilet flushing weakly? What to check before calling a Salt Lake City plumber
+              </h2>
+              <p className="mt-3 leading-relaxed text-fg">
+                <strong>Short answer:</strong> A weak flush is not always a clog. Fluidmaster says
+                mineral buildup, a low tank water level or a flapper that closes too soon can all
+                cause an incomplete flush. Checking these points first helps you describe the
+                problem to the plumber.
+              </p>
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <thead>
+                    <tr>
+                      <th className="border-b border-border py-2 pr-3 font-semibold text-harbor">Possible cause</th>
+                      <th className="border-b border-border py-2 pr-3 font-semibold text-harbor">What Fluidmaster explains</th>
+                      <th className="border-b border-border py-2 pr-3 font-semibold text-harbor">What to check or note</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {SLC_WEAK_FLUSH_ROWS.map((row) => (
+                      <tr key={row[0]}>
+                        {row.map((cell, i) => (
+                          <td key={i} className="border-b border-border py-2 pr-3 align-top text-fg-muted">
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 leading-relaxed text-fg">
+                Fluidmaster also warns against putting bleach or chlorine cleaners directly in the
+                tank, because they can damage tank parts. If the toilet still flushes poorly, or if
+                other drains back up too, stop and get professional help.
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                {[
+                  { href: "/guides/toilet-wont-flush", label: "Toilet won't flush" },
+                  { href: "/guides/toilet-tank-not-filling", label: "Toilet tank not filling" },
+                  { href: "/guides/how-to-unclog-a-toilet", label: "How to unclog a toilet" },
+                  { href: "/guides/when-to-replace-vs-repair", label: "When to replace or repair a toilet" },
+                  { href: "/locations/utah/salt-lake-city/clogged-toilet", label: "Clogged toilet help in Salt Lake City" },
+                ].map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} className="font-semibold text-stream hover:underline">
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-xs text-fg-muted">
+                Source:{" "}
+                <a
+                  href="https://fluidmaster.com/toilet-problems/weak-toilet-flush/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Fluidmaster: How to Fix a Weak or Incomplete Toilet Flush
+                </a>{" "}
+                (checked December 31, 2026). The right-hand column lists our suggested checks.
+              </p>
             </section>
           )}
 
