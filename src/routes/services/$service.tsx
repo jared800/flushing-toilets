@@ -76,9 +76,47 @@ const INSTALL_MEASURE_FAQS = [
   }
 ];
 
+const LEAK_TEST_ROWS = [
+  [
+    "Food coloring test",
+    "Put a few drops of food coloring in the toilet tank. If color shows up in the bowl after 10 minutes, the toilet is leaking. Flush right after the test so the dye does not stain the tank."
+  ],
+  [
+    "Water meter test",
+    "Read your water meter before and after a two-hour period when no water is being used. If the reading changes at all, you probably have a leak somewhere."
+  ],
+  [
+    "Winter water use",
+    "In a colder month such as January or February, a family of four using more than 12,000 gallons a month could have serious leaks."
+  ],
+  [
+    "Worn flapper",
+    "The rubber flapper that holds water in the tank wears out. EPA says to check it periodically and replace it at least every five years; a worn flapper can make a toilet flush on its own or silently leak thousands of gallons a year."
+  ],
+  [
+    "Buying a new flapper",
+    "Bring the old flapper, or a photo of it, to the store. Note its width and whether it has a foam float that may also need replacing."
+  ]
+];
+
+const LEAK_TEST_FAQS = [
+  {
+    "question": "How do I test my toilet for a leak with food coloring?",
+    "answer": "EPA WaterSense says to put a few drops of food coloring in the toilet tank and wait 10 minutes. If any color shows up in the bowl, the toilet is leaking. Flush right after the test to avoid staining the tank."
+  },
+  {
+    "question": "How often should a toilet flapper be replaced?",
+    "answer": "EPA WaterSense says the rubber flapper should be checked periodically and replaced at least every five years to keep a good seal."
+  },
+  {
+    "question": "Can a leaking toilet flush on its own?",
+    "answer": "Yes. EPA WaterSense says an old or worn flapper can cause a toilet to flush on its own or silently leak thousands of gallons of water a year."
+  }
+];
+
 function ServicePage() {
   const { service } = Route.useLoaderData();
-  const faqs = [...(service.faqs ?? serviceFaqs(service)), ...(service.slug === "toilet-install" ? INSTALL_MEASURE_FAQS : [])];
+  const faqs = [...(service.faqs ?? serviceFaqs(service)), ...(service.slug === "toilet-install" ? INSTALL_MEASURE_FAQS : []), ...(service.slug === "toilet-leak" ? LEAK_TEST_FAQS : [])];
   const guides = guidesForService(service.slug);
   const localPages = METRO_CONTENT.filter(
     (m) => m.stateSlug === "utah" && m.services[service.slug],
@@ -141,6 +179,68 @@ function ServicePage() {
               )}
             </section>
           ))}
+          {service.slug === "toilet-leak" && (
+            <section id="toilet-leak-dye-test" className="space-y-3">
+              <h2 className="font-display text-2xl font-semibold text-harbor">
+                Is your toilet leaking silently? EPA's 10-minute dye test and other checks
+              </h2>
+              <p className="text-base leading-relaxed text-fg">
+                <strong>Short answer:</strong> Put a few drops of food coloring in the tank and wait
+                10 minutes. If color shows up in the bowl, water is leaking past the flapper. EPA
+                WaterSense says household leaks can waste more than 9,300 gallons a year in an
+                average home, and worn toilet flappers are one of the most common causes.
+              </p>
+              <div className="overflow-x-auto rounded-xl border border-border">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-surface">
+                    <tr>
+                      <th className="p-3 font-semibold text-harbor">Check</th>
+                      <th className="p-3 font-semibold text-harbor">What EPA WaterSense says</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {LEAK_TEST_ROWS.map((row) => (
+                      <tr key={row[0]} className="border-t border-border align-top">
+                        <th scope="row" className="p-3 font-semibold text-fg">{row[0]}</th>
+                        <td className="p-3">{row[1]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-base leading-relaxed text-fg">
+                A silent tank leak wastes water but does not usually damage floors. Water on the floor
+                around the base or dripping from the supply line is different: shut off the valve behind
+                the toilet and get it looked at soon.
+              </p>
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 pt-2 text-sm">
+                {[
+                  { slug: "toilet-leaking-from-tank", label: "Toilet leaking from the tank" },
+                  { slug: "toilet-leaking-at-base", label: "Toilet leaking at the base" },
+                  { slug: "why-is-my-toilet-running", label: "Why a toilet keeps running" },
+                  { slug: "running-toilet-cost", label: "What a running toilet costs" },
+                ].map((g) => (
+                  <li key={g.slug}>
+                    <Link to="/guides/$slug" params={{ slug: g.slug }} className="font-semibold text-stream hover:underline">
+                      {g.label}
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link to="/services/$service" params={{ service: "running-toilet" }} className="font-semibold text-stream hover:underline">
+                    Get help with a running toilet
+                  </Link>
+                </li>
+              </ul>
+              <p className="text-sm text-fg-muted">
+                Source:{" "}
+                <a href="https://www.epa.gov/watersense/fix-leak-week" target="_blank" rel="noopener noreferrer" className="text-stream hover:underline">
+                  EPA WaterSense: Fix a Leak Week
+                </a>{" "}
+                (checked January 1, 2027).
+              </p>
+            </section>
+          )}
           {service.slug === "toilet-install" && (
             <section id="toilet-install-measurements" className="space-y-3">
               <h2 className="font-display text-2xl font-semibold text-harbor">
