@@ -114,9 +114,55 @@ const LEAK_TEST_FAQS = [
   }
 ];
 
+const REPLACEMENT_ROWS = [
+  [
+    "Rough-in",
+    "Most toilets bolt to the floor 12 inches from the wall, not counting the baseboard. Other rough-in sizes exist, so check yours before buying."
+  ],
+  [
+    "Round-front bowl",
+    "A more compact bowl that fits smaller bathrooms and powder rooms."
+  ],
+  [
+    "Elongated bowl",
+    "Extends farther out, with extra room in front for added comfort. Compact elongated models have this shape but fit in the same space as a round-front toilet."
+  ],
+  [
+    "One-piece",
+    "The tank and bowl are joined in a single unit, with no crevice between them to collect dirt."
+  ],
+  [
+    "Two-piece",
+    "A separate tank and bowl are bolted together during installation."
+  ],
+  [
+    "Height",
+    "American Standard describes a traditional rim height of about 15 inches, plus ½ to 1 inch for the seat. Its chair-height toilets have a 16½-inch rim."
+  ],
+  [
+    "Water use and flushing",
+    "EPA WaterSense toilets use 1.28 gallons per flush or less, at least 20% less than the 1.6-gallon federal standard, and are independently certified for performance."
+  ]
+];
+
+const REPLACEMENT_FAQS = [
+  {
+    "question": "Is a round or elongated toilet better for a small bathroom?",
+    "answer": "American Standard says round-front toilets are more compact and suit smaller bathrooms and powder rooms. Elongated toilets offer more room in front, and compact elongated models fit in the same space as a round-front toilet."
+  },
+  {
+    "question": "What is the difference between standard and chair-height toilets?",
+    "answer": "American Standard says a traditional toilet bowl rim is about 15 inches from the floor, with the seat adding another ½ to 1 inch. Its Right Height or Chair Height toilets have a rim 16½ inches from the floor."
+  },
+  {
+    "question": "Do water-saving toilets flush worse than older toilets?",
+    "answer": "EPA says some earlier low-flow toilets from the 1990s had performance problems. WaterSense labeled tank toilets are independently certified to meet the same performance requirements as standard toilets, including tests for clearing waste, cleaning the bowl and transporting waste through the drain line."
+  }
+];
+
 function ServicePage() {
   const { service } = Route.useLoaderData();
-  const faqs = [...(service.faqs ?? serviceFaqs(service)), ...(service.slug === "toilet-install" ? INSTALL_MEASURE_FAQS : []), ...(service.slug === "toilet-leak" ? LEAK_TEST_FAQS : [])];
+  const faqs = [...(service.faqs ?? serviceFaqs(service)), ...(service.slug === "toilet-install" ? INSTALL_MEASURE_FAQS : []), ...(service.slug === "toilet-leak" ? LEAK_TEST_FAQS : []), ...(service.slug === "toilet-replacement" ? REPLACEMENT_FAQS : [])];
   const guides = guidesForService(service.slug);
   const localPages = METRO_CONTENT.filter(
     (m) => m.stateSlug === "utah" && m.services[service.slug],
@@ -238,6 +284,72 @@ function ServicePage() {
                   EPA WaterSense: Fix a Leak Week
                 </a>{" "}
                 (checked January 1, 2027).
+              </p>
+            </section>
+          )}
+          {service.slug === "toilet-replacement" && (
+            <section id="choosing-replacement-toilet" className="space-y-3">
+              <h2 className="font-display text-2xl font-semibold text-harbor">
+                How do you choose a replacement toilet that fits your bathroom?
+              </h2>
+              <p className="text-base leading-relaxed text-fg">
+                <strong>Short answer:</strong> Check the rough-in, the distance from the wall to the
+                bolts that hold the toilet to the floor, before you buy. American Standard says most
+                toilets use a 12-inch rough-in. Then choose the bowl shape, height and water use that
+                suit your bathroom and the people who use it.
+              </p>
+              <div className="overflow-x-auto rounded-xl border border-border">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-surface">
+                    <tr>
+                      <th className="p-3 font-semibold text-harbor">Feature</th>
+                      <th className="p-3 font-semibold text-harbor">What to compare</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {REPLACEMENT_ROWS.map((row) => (
+                      <tr key={row[0]} className="border-t border-border align-top">
+                        <th scope="row" className="p-3 font-semibold text-fg">{row[0]}</th>
+                        <td className="p-3">{row[1]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-base leading-relaxed text-fg">
+                EPA notes that some utilities offer rebates or vouchers for WaterSense labeled toilets,
+                so check with your water provider before buying. A leaking toilet does not always need
+                to be replaced; EPA says most toilet leaks come from old or worn flappers.
+              </p>
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 pt-2 text-sm">
+                {[
+                  { slug: "when-to-replace-vs-repair", label: "Repair or replace your toilet?" },
+                  { slug: "toilet-installation-cost", label: "Toilet installation cost" },
+                  { slug: "toilet-leaking-at-base", label: "Toilet leaking at the base" },
+                  { slug: "why-toilet-keeps-clogging", label: "Why a toilet keeps clogging" },
+                ].map((g) => (
+                  <li key={g.slug}>
+                    <Link to="/guides/$slug" params={{ slug: g.slug }} className="font-semibold text-stream hover:underline">
+                      {g.label}
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link to="/services/$service" params={{ service: "toilet-install" }} className="font-semibold text-stream hover:underline">
+                    Get help with toilet installation
+                  </Link>
+                </li>
+              </ul>
+              <p className="text-sm text-fg-muted">
+                Sources:{" "}
+                <a href="https://www.americanstandard-us.com/blogs/how-to/how-to-choose-a-toilet" target="_blank" rel="noopener noreferrer" className="text-stream hover:underline">
+                  American Standard: How To Choose A Toilet
+                </a>
+                {"; "}
+                <a href="https://www.epa.gov/watersense/residential-toilets" target="_blank" rel="noopener noreferrer" className="text-stream hover:underline">
+                  EPA WaterSense: Residential Toilets
+                </a>{" "}
+                (checked January 2, 2027).
               </p>
             </section>
           )}

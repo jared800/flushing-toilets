@@ -41,7 +41,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   "/services/sewer-backup": "2026-10-22",
   "/services/toilet-install": "2026-12-30",
   "/services/toilet-leak": "2027-01-01",
-  "/services/toilet-replacement": "2026-10-22",
+  "/services/toilet-replacement": "2027-01-02",
   "/terms": "2026-10-22",
 };
 
